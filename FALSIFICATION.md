@@ -1,5 +1,7 @@
 # Falsification Entries: arXiv 2605.08019 ("Reason to Play")
 
+> **Corrections (2026-12-08):** see `CORRECTIONS.md`. Nothing in this dossier's verdicts changed; the corrections concern the neural re-fit provenance, the EMPA CI, one cost figure and rank wording elsewhere in the report.
+
 **Paper:** *Reason to Play: Behavioral and Brain Alignment Between Frontier LRMs and Human Game Learners* ([arXiv:2605.08019v1](https://arxiv.org/abs/2605.08019), 8 May 2026)  
 **Overall verdict:** **FALSIFIED (partial, precisely scoped)** — Table S0/§3.1 DeepSeek V4-Flash results come from a data-export defect (and spread to §3.2, Figs S5/S7/S9/S11 and Table S0a; Fig S23 is probably affected too but could not be verified); two additional descriptive claims ("dramatic and uniform collapse" in C.4; "holding the evaluation protocol constant" in §2) are also falsified on the released replays. The paper's main behavioural ordering (LRMs closer to humans than deep RL) remains supported on the paper's metric.  
 **Main script that shows the problem:** [`scripts/check_lrm_steps.py`](scripts/check_lrm_steps.py) (with [`scripts/check_audit_claims.py`](scripts/check_audit_claims.py), [`scripts/06_controls.py`](scripts/06_controls.py), [`scripts/plot_v4_flash_defect.py`](scripts/plot_v4_flash_defect.py), and [`audit/numerics/01_audit_lrm_and_csv.py`](audit/numerics/01_audit_lrm_and_csv.py))  

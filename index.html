@@ -164,6 +164,11 @@
       <figcaption>Left: released-CSV vs. raw-trace discovery steps for V4-Flash (levels before the resume point are doubled in the CSV; each point is one solved level, 64 in total; the legend <code>n</code> counts solved levels by position relative to the checkpoint-resume level, and 33 of the 37 pre-resume levels are exactly 2&times;). Right: discovery EMD to humans per agent, paper/released value vs. value rebuilt from traces (lower = more human-like; 95% cluster-bootstrap CIs). Script: <a href="scripts/plot_hero.py"><code>scripts/plot_hero.py</code></a>.</figcaption>
     </figure>
 
+    <section id="corrections" class="holds">
+      <h2>Corrections (dated 2026-12-08)</h2>
+      <p>After publication we re-checked this page against the evidence files; no verdict changed. Corrected: (1) the neural re-fit: only the sub-13 pilot, the game-state baseline (n = 21) and the joint model (n = 17) were re-fitted; the Qwen-9B/EZ/DDQN/HRR 21-participant numbers and nested layer selection are re-analysed from the authors' released scores; (2) the EMPA CI is <code>0.508 [0.22, 0.95]</code> with 18 clusters (was <code>[0.31, 0.84]</code> with 3; the released-table EMPA CI has no corrected value); (3) an unsourced rerun cost estimate was withdrawn; (4) V4-Pro is 5th of 8 LRMs on solve rate and 7th of 8 on uncensored EMD; (5) the R1 range is consistent in direction and rough size only; (6) failure-aware 7/8 is a point-estimate count (Holm: 6/8 vs DDQN, 2/8 vs EZ) and Qwen-9B is no better than EZ. Full list with evidence: <a href="CORRECTIONS.md"><code>CORRECTIONS.md</code></a>.</p>
+    </section>
+
     <section class="holds">
       <h2>What holds / what doesn't</h2>
       <table>
@@ -171,8 +176,8 @@
         <tbody>
           <tr>
             <td>LRMs are closer to humans than DDQN / EfficientZero (behavioural ordering)</td>
-            <td><span class="badge v-yes">VERIFIED</span> on the paper's metric: 16/16 Holm-corrected comparisons <code>p &lt; 0.001</code>; 7/8 under failure-aware metrics</td>
-            <td><a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a>, <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
+            <td><span class="badge v-yes">VERIFIED</span> on the paper's metric: 16/16 Holm-corrected comparisons <code>p &lt; 0.001</code>; under failure-aware metrics 7/8 in point estimates, Holm-significant only 6/8 vs DDQN and 2/8 vs EZ</td>
+            <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a> (Holm tests), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling), <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
           </tr>
           <tr class="highlight">
             <td>DeepSeek V4-Flash is the least human-like LRM (EMD <code>0.65</code>)</td>
@@ -182,7 +187,7 @@
           <tr>
             <td>"Most LRMs" are more human-like than the symbolic EMPA agent</td>
             <td><span class="badge v-inc">NOT SUPPORTED</span> 8/8 point estimates are lower, but 0/8 are significant after Holm correction; on failure-aware metrics EMPA beats 6/8 LRMs</td>
-            <td><a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a>, <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
+            <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a> (Holm tests), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling), <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
           </tr>
           <tr>
             <td>DeepSeek V4-Pro is the most human-like LRM</td>
@@ -191,7 +196,7 @@
           </tr>
           <tr>
             <td>LRM representations predict brain activity "an order of magnitude better" than RL agents (abstract, §4.1)</td>
-            <td><span class="badge v-inc">SMALLER THAN IT LOOKS</span> the prediction advantage reproduces, but a 75-number game-state summary with no neural network beats EfficientZero/DDQN by 5–12× on the paper's metric; Qwen-9B keeps about 2× over it (n = 21). The paper itself calls the encoding &ldquo;representational alignment&rdquo; (§4.2), so reading it as evidence of human-like cognition goes beyond the data</td>
+            <td><span class="badge v-inc">SMALLER THAN IT LOOKS</span> the released scores reproduce (one participant re-fitted) and the Qwen-9B-over-RL advantage holds in our re-analysis of the released scores (n = 21, not re-fitted); but a 75-number game-state summary with no neural network (re-fitted by us for all 21 participants) beats EfficientZero/DDQN by 5–12× on the paper's metric; Qwen-9B keeps about 2× over it. The paper itself calls the encoding &ldquo;representational alignment&rdquo; (§4.2), so reading it as evidence of human-like cognition goes beyond the data</td>
             <td><a href="audit/refit/FINDINGS.md"><code>audit/refit/FINDINGS.md</code></a></td>
           </tr>
           <tr>
@@ -231,7 +236,7 @@ modal run modal_app.py</pre>
       <div class="card">
         <span class="badge v-yes">VERIFIED (PAPER METRIC)</span>
         <h3>LRMs beat DDQN &amp; EfficientZero</h3>
-        <p>All 8 LRMs beat DDQN (<code>3.390</code>) and EZ+warmup (<code>3.245</code>) across 16/16 Holm-corrected comparisons (<code>p &lt; 0.001</code>). Under failure-aware metrics 7/8 hold in point estimates (Holm-significant for 6/8 vs DDQN and 2/8 vs EZ); Qwen-9B (11% solved) ties EZ (<code>0.98</code> vs <code>0.96</code>).</p>
+        <p>All 8 LRMs beat DDQN (<code>3.390</code>) and EZ+warmup (<code>3.245</code>) across 16/16 Holm-corrected comparisons (<code>p &lt; 0.001</code>). Under failure-aware metrics 7/8 hold in point estimates (Holm-significant for 6/8 vs DDQN and 2/8 vs EZ); Qwen-9B (11% solved) is no better than EZ (<code>0.98</code> vs <code>0.96</code>).</p>
       </div>
       <div class="card">
         <span class="badge v-no">FALSIFIED (SCOPED)</span>
@@ -241,7 +246,7 @@ modal run modal_app.py</pre>
       <div class="card">
         <span class="badge v-inc">INCONCLUSIVE / OVERCLAIM</span>
         <h3>EMPA, V4-Pro, Ablation &amp; Brain</h3>
-        <p>0/8 LRMs beat EMPA after Holm correction (EMPA beats 6/8 on failure-aware). V4-Pro rank CI is <code>[1, 7]</code> (8/8 on matched frames). Reasoning ablation shifts 7 variables; V4 leaked thinking. fMRI prediction holds (<code>r&approx;0.07–0.10</code>) but a simple game-state summary matches most of the gap to RL agents; the cognitive interpretation goes beyond the data.</p>
+        <p>0/8 LRMs beat EMPA after Holm correction (EMPA beats 6/8 on failure-aware). V4-Pro rank CI is <code>[1, 7]</code> (8/8 on matched frames). Reasoning ablation shifts 7 variables; V4 leaked thinking. fMRI prediction holds (released scores reproduce; group scores 0.04–0.10, consistent in direction and rough size with the paper's <code>r&approx;0.07–0.10</code>) but a simple game-state summary matches most of the gap to RL agents; the cognitive interpretation goes beyond the data.</p>
       </div>
     </div>
 
@@ -264,9 +269,9 @@ modal run modal_app.py</pre>
             <td class="nowrap"><strong>B1</strong></td>
             <td>Every LRM discovery EMD closer to humans than DDQN/EZ (§3.1)</td>
             <td>LRMs 0.28–0.65; DDQN 3.07; EZ 3.22</td>
-            <td>Traces: LRMs 0.30–0.41; DDQN 3.39; EZ 3.25 (16/16 Holm p&lt;0.001). Failure-aware: 7/8 (Qwen-9B 0.98 vs EZ 0.96)</td>
+            <td>Traces: LRMs 0.30–0.41; DDQN 3.39; EZ 3.25 (16/16 Holm p&lt;0.001). Failure-aware: 7/8 in point estimates (Qwen-9B 0.98 is no better than EZ 0.96); Holm-significant 6/8 vs DDQN, 2/8 vs EZ</td>
             <td><span class="badge v-yes">VERIFIED</span> <span class="badge v-neu">METHOD. LIMIT</span></td>
-            <td><a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a>; <a href="audit/behavior-stats/out/inv5_metrics_summary.csv"><code>inv5_metrics</code></a></td>
+            <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a> (Holm tests), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling); <a href="audit/behavior-stats/out/inv5_metrics_summary.csv"><code>inv5_metrics</code></a></td>
           </tr>
           <tr>
             <td class="nowrap"><strong>B2</strong></td>
@@ -296,7 +301,7 @@ modal run modal_app.py</pre>
             <td class="nowrap"><strong>B6</strong></td>
             <td>V4-Pro most human-like LRM (§3.1, Fig 3)</td>
             <td>rank 1</td>
-            <td>Rank 1 (CI [1, 7]); drops to <strong>8/8</strong> matched engine frames (&tau;=&minus;0.64), <strong>7/8</strong> uncensored</td>
+            <td>Rank 1 (CI [1, 7]); drops to <strong>8/8</strong> matched engine frames (&tau;=&minus;0.64), <strong>7th of 8</strong> LRMs uncensored</td>
             <td><span class="badge v-inc">INCONCLUSIVE</span></td>
             <td><a href="audit/behavior-stats/out/inv5_bootstrap_ranks.csv"><code>inv5_ranks.csv</code></a>; <a href="audit/behavior-stats/out/inv6_leave_one_game_out.csv"><code>inv6_logo.csv</code></a></td>
           </tr>
@@ -352,7 +357,7 @@ modal run modal_app.py</pre>
             <td class="nowrap"><strong>M2, A6</strong></td>
             <td>fMRI results reproduce from raw BOLD; 2&times;2 reasoning factorial</td>
             <td>—</td>
-            <td>M2: one-subject Modal pilot reproduces the authors' per-ROI scores (Qwen-9B r = 0.993–0.997); full 21-subject &times; 52-layer re-fit not run. A6: 2&times;2 designed, not run</td>
+            <td>M2: the one-subject (sub-13, 15 fits) Modal pilot reproduces the authors' per-ROI scores (Qwen-9B r = 0.993–0.997); beyond sub-13 only the game-state baseline (n = 21) and the joint model (n = 17) were re-fitted; full 21-subject &times; 52-layer re-fit not run. A6: 2&times;2 designed, not run</td>
             <td><span class="badge v-yes">VERIFIED (1 subject)</span> <span class="badge v-neu">NOT TESTED (full, A6)</span></td>
             <td><a href="audit/ablation-claims/factorial_cost_estimates.csv"><code>factorial_cost_estimates.csv</code></a></td>
           </tr>
@@ -377,7 +382,7 @@ modal run modal_app.py</pre>
           <tr><td>Human</td><td>—</td><td>— (n=711)</td><td>— (n=711)</td><td>1303/1728 (75.4%)</td><td>32 / 32 (23–47)</td></tr>
           <tr><td>DDQN</td><td>3.07</td><td>3.065 [2.71, 3.47]</td><td><strong>3.390 [3.01, 3.82]</strong></td><td>294/792 (37.1%; sampled 225)</td><td>189 / 189</td></tr>
           <tr><td>EfficientZero (+warm)</td><td>3.22</td><td>3.223 [2.32, 4.63]</td><td>3.245 [2.33, 4.65]</td><td>50/99 (50.5%)</td><td>40 / 39 <em>(no warm: 2.386)</em></td></tr>
-          <tr><td>EMPA (EMPA1)</td><td>0.49</td><td>0.487 [0.31, 0.78]</td><td>0.508 [0.31, 0.84]</td><td>104/162 (64.2%)</td><td>34 / 34</td></tr>
+          <tr><td>EMPA (EMPA1)</td><td>0.49</td><td>0.487 [0.31, 0.78] (3-cluster CI, too narrow; no corrected CI)</td><td>0.508 [0.22, 0.95] (corrected 18-cluster CI; the original 3-cluster CI [0.31, 0.84] was too narrow)</td><td>104/162 (64.2%)</td><td>34 / 34</td></tr>
           <tr><td>DeepSeek V4-Pro</td><td>0.28</td><td>0.281 [0.13, 0.57]</td><td>0.302 [0.13, 0.63]</td><td>44/108 (40.7%)</td><td>45–88 / 45.0</td></tr>
           <tr class="highlight"><td><strong>DeepSeek V4-Flash</strong></td><td><strong>0.65</strong></td><td><strong>0.647 [0.35, 1.05]</strong></td><td><strong>0.331 [0.14, 0.77]</strong></td><td>64/108 (59.3%; rel 70/117)</td><td>45–88 / 57.0 (rel 64.5)</td></tr>
           <tr><td>DeepSeek-V3.2</td><td>&lt; 0.49</td><td>0.349 [0.17, 0.73]</td><td>0.371 [0.17, 0.77]</td><td>70/108 (64.8%)</td><td>45–88 / 51.0</td></tr>
@@ -453,13 +458,14 @@ modal run modal_app.py</pre>
     <section>
       <h2>5. fMRI Re-Fit with Simple Baselines (Modal GPU)</h2>
       <ul class="compact">
-        <li><strong>Setup:</strong> 52 fits on Modal A10G GPUs (upstream <code>GroupRidgeCV</code>, <code>--max-level 8 --include-nuisance-bands</code>, seed 23), to test whether the LRM advantage is inflated by choosing the best layer on test data and whether it exceeds what simple, non-neural game features explain.</li>
-        <li><strong>Published numbers reproduce:</strong> re-fitting participant sub-13 matches the authors' per-ROI scores for Qwen3.5-9B (r = 0.993–0.997), EfficientZero (0.93–0.98) and HRR (0.95); EfficientZero layer labels 3, 5, 8 map to the hooks of the same index.</li>
-        <li><strong>Fair layer selection barely matters:</strong> choosing the layer on held-out subjects instead of test data moves Qwen-9B by at most 0.002 r.</li>
+        <li><strong>What was re-fitted (52 fits = 15 + 20 + 17, Modal A10G, upstream <code>GroupRidgeCV</code>, <code>--max-level 8 --include-nuisance-bands</code>, seed 23):</strong> the sub-13 pilot (15 fits; reproduces the released master scores), the 75-number game-state baseline for all 21 participants, and the joint variance-partitioning model for 17 participants.</li>
+        <li><strong>What was re-analysed, not re-fitted (corrected 2026-12-08):</strong> the Qwen-9B, EfficientZero, DDQN and HRR numbers in the 21-subject comparison, the nested layer selection and every Qwen/EZ/DDQN-vs-baseline comparison below come from the authors' released per-layer scores in <code>master_encoding_data.csv</code>. Purpose: to test whether the LRM advantage is inflated by choosing the best layer on test data and whether it exceeds what simple, non-neural game features explain.</li>
+        <li><strong>Released scores reproduce for the one participant we re-fit:</strong> re-fitting participant sub-13 matches the authors' per-ROI scores for Qwen3.5-9B (r = 0.993–0.997), EfficientZero (0.93–0.98) and HRR (0.95); EfficientZero layer labels 3, 5, 8 map to the hooks of the same index.</li>
+        <li><strong>Fair layer selection barely matters:</strong> choosing the layer on held-out subjects instead of test data moves Qwen-9B by at most 0.002 r (re-analysis of released scores).</li>
         <li><strong>A 75-number game-state summary</strong> (sprite counts, avatar position/velocity, nearest objects, score changes; no neural network) beats EfficientZero and DDQN by 5–12× on the paper's metric (n = 21).</li>
         <li><strong>Qwen-9B still beats it, by about 2×</strong>, in all six ROI groups (all 23 ROIs: 0.047 vs 0.022, difference +0.025 [0.021, 0.029], p &lt; 10<sup>&minus;9</sup>) and keeps unique signal in a joint model (n = 17).</li>
         <li><strong>On total prediction accuracy the order flips:</strong> game summary + nuisance (0.066) and EfficientZero + nuisance (0.064) beat Qwen-9B + nuisance (0.048). The paper's metric is the partial score of the model's own feature band.</li>
-        <li><strong>Not run:</strong> the full 21-subject &times; 52-layer re-fit (~$210), and pixel and bag-of-words baselines at n = 21. Details: <a href="audit/refit/FINDINGS.md"><code>audit/refit/FINDINGS.md</code></a>, <a href="audit/refit/COST.md"><code>audit/refit/COST.md</code></a>.</li>
+        <li><strong>Not run:</strong> the full 21-subject &times; 52-layer re-fit of Qwen/EZ/DDQN/HRR (~$210), and pixel and bag-of-words baselines at n = 21 (screened on sub-13 only). Details: <a href="audit/refit/FINDINGS.md"><code>audit/refit/FINDINGS.md</code></a>, <a href="audit/refit/COST.md"><code>audit/refit/COST.md</code></a>.</li>
       </ul>
     </section>
 
@@ -467,7 +473,7 @@ modal run modal_app.py</pre>
       <h2>6. Reproducibility, NOT TESTED Items &amp; Follow-Ups</h2>
       <ul class="compact">
         <li><strong>Smoke test &amp; full rerun:</strong> Run <code>SMOKE=1 ./reproduce.sh</code> (~20s) or <code>./reproduce.sh</code> (~1.5 GB behavioural download + chunked rebuild on 2 vCPU / 3 GB RAM). Pass <code>AUDIT_EXTRAS=1 ./reproduce.sh</code> for the ~570 MB neural CSV, checkpoints, manifest, <code>.alignment.json</code> sidecars, and paper PDF needed by <a href="audit/neural-ez/COMMANDS.md"><code>audit/neural-ez/</code></a> and <a href="audit/numerics/06_extract_pdf_figure_coords.py"><code>06_extract_pdf_figure_coords.py</code></a>.</li>
-        <li><strong>NOT TESTED:</strong> Live LRM API runs (2&times;2 factorial ~$65–90 pilot with a 40-turn history cap (~$200 without) / ~$613–800 full on V3.2; uniform-protocol rerun ~$150–400), RL training from scratch, historical paper-era EZ/EMPA2 provenance, and full 7-LRM fMRI re-fit (~140 GB, 12–30 GPU-h).</li>
+        <li><strong>NOT TESTED:</strong> Live LRM API runs (2&times;2 factorial ~$65–90 pilot with a 40-turn history cap (~$200 without) / ~$613–800 full on V3.2; a uniform-protocol re-run has no sourced estimate: the original LRM runs' own cost records sum to ≈ $2.1k, V4-Pro alone $1,174 by per-step sums), RL training from scratch, historical paper-era EZ/EMPA2 provenance, and full 7-LRM fMRI re-fit (~140 GB, 12–30 GPU-h).</li>
       </ul>
     </section>
 

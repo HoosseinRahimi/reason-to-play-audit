@@ -16,13 +16,27 @@ bootstrap/censoring choices; "holding the evaluation protocol constant" and "dra
 without reasoning" are contradicted by the released run metadata/results; "most LRMs" being closer to humans
 than the symbolic EMPA agent is not supported (0/8 significant after correction); several EfficientZero/DDQN setup
 statements differ from the released training logs. The fMRI predictive numbers reproduce (a one-subject
-GPU re-fit matches the authors' per-ROI scores, and the LRM advantage over RL agents survives nested layer
-selection), but a simple 75-number game-state summary with no neural network already beats the RL agents
+GPU re-fit, sub-13, matches the authors' per-ROI scores; the 21-subject Qwen/EZ/DDQN numbers and the nested layer
+selection are a re-analysis of the authors' released per-layer scores, not a re-fit, and the LRM advantage over RL agents survives nested
+selection), but a simple 75-number game-state summary (which we did re-fit for all 21 subjects) with no neural network already beats the RL agents
 5-12x and Qwen3.5-9B beats that summary by about 2x (21 subjects); on total prediction accuracy the summary
 and EfficientZero beat Qwen3.5-9B. Not run: live LRM API re-runs, RL training from scratch, and the full
-21-subject x 52-layer fMRI re-fit. All findings are stated as discrepancies between documents and artefacts; we make no claim about intent.
+21-subject x 52-layer fMRI re-fit of Qwen/EZ/DDQN/HRR. All findings are stated as discrepancies between documents and artefacts; we make no claim about intent.
 Claim-by-claim table: [`REPORT.md`](REPORT.md) and [`audit/AUDIT_REPORT.md`](audit/AUDIT_REPORT.md);
 falsification dossier: [`FALSIFICATION.md`](FALSIFICATION.md).
+
+## Corrections (2026-12-08)
+
+After publication we corrected statements that were overstated or wrong; no verdict changed. See [`CORRECTIONS.md`](CORRECTIONS.md) for the full table with evidence. In short:
+
+1. **Neural re-fit provenance.** Re-fitted by us on Modal (52 fits = 15 + 20 + 17): the sub-13 pilot (reproduces the released scores), the game-state baseline for all 21 participants, and a joint model for 17. Re-analysed from the authors' released per-layer scores, not re-fitted: Qwen-9B, EfficientZero, DDQN and HRR in the 21-participant comparison and the nested layer selection.
+2. **EMPA CI.** It had been bootstrapped with 3 clusters instead of 18; corrected `0.508 [0.22, 0.95]` (was `[0.307, 0.839]`). The released-table EMPA CI (`[0.31, 0.78]`) is still the 3-cluster value and has no corrected counterpart.
+3. An unsourced rerun cost estimate ("$150-400") was withdrawn (the original runs' own cost records sum to about $2.1k).
+4. V4-Pro is 5th of 8 LRMs on solve rate (not 6th) and 7th of 8 on uncensored discovery EMD.
+5. The consistency check list has 47 checked statement rows (+ 6 test rows), not 63.
+6. The paper's `r ~ 0.07-0.10` in visual areas is consistent in direction and rough size with our group scores (Visual 0.041-0.072, Early Visual 0.060-0.103); VERIFIED means the released scores reproduce.
+7. Qwen-9B's all-ROI mean depends on the layer-selection rule: 0.0478 / 0.0541 / 0.0494 / 0.0471 (best-on-test / per-subject best / single best layer / nested LOSO).
+8. Failure-aware "7/8" is a point-estimate count (Holm-significant 6/8 vs DDQN, 2/8 vs EfficientZero); Qwen-9B is no better than EfficientZero.
 
 ## Links
 
@@ -65,6 +79,7 @@ committed local results (all compared metrics agree to about 1e-12).
 
 | Path | Contents |
 |---|---|
+| `CORRECTIONS.md` | Dated corrections (2026-12-08) to earlier statements, with evidence |
 | `REPORT.md` | Full written report: claim-by-claim verdict table, corrected numbers, statistics, caveats |
 | `FALSIFICATION.md` | The statements that do not hold as written: scripts, evidence and caveats for each (V4-Flash export defect, "uniform collapse", "protocol held constant") |
 | `index.html` | Static landing page used by the HF Space |

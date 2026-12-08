@@ -187,7 +187,9 @@ s = surv["PC_warm"]; s1 = s[s.observed == 1]
 def unit_arrays(m):
     d = s1[s1.model == "Human"] if m == "Human" else sel(s1, m)
     if m == "Human": key = d.instance_id          # subject
-    elif m == "DDQN" or m == "EMPA": key = d.instance_id   # run / (game,trial)
+    elif m == "DDQN": key = d.instance_id                    # run
+    elif m == "EMPA": key = d.game + "|" + d.cohort + "|" + d.instance_id.astype(str)  # (game, cohort, trial) instance; 18 clusters
+    # NOTE (2026-12-08): EMPA was previously keyed by instance_id alone (3 trial labels -> 3 clusters), which made its CI too narrow.
     else: key = d.game + "|" + d.cohort                      # LRM, EZ: game-cohort
     d = d.assign(_u=key.values)
     units = {u: np.log1p(g.discovery_steps.astype(float).values) for u, g in d.groupby("_u")}
@@ -196,7 +198,8 @@ def unit_arrays(m):
 def all_units(m):
     d = raw[raw.model == "Human"] if m == "Human" else sel(raw, m)
     d = d[d.level <= 8]
-    if m == "Human" or m in ("DDQN", "EMPA"): return sorted(d.instance_id.unique())
+    if m == "Human" or m == "DDQN": return sorted(d.instance_id.unique())
+    if m == "EMPA": return sorted((d.game + "|" + d.cohort + "|" + d.instance_id.astype(str)).unique())
     return sorted((d.game + "|" + d.cohort).unique())
 U = {m: unit_arrays(m) for m in ["Human"] + AGENTS}
 UU = {m: all_units(m) for m in ["Human"] + AGENTS}

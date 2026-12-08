@@ -1,5 +1,7 @@
 # Verification: Modal re-run vs the committed local run
 
+> **Note (2026-12-08):** this verification compares the Modal re-run with the committed results as they were on 2026-12-06. Afterwards `scripts/analyze.py` was fixed (EMPA is now bootstrapped over its 18 (game, cohort, trial) clusters, not 3) and the EMPA CI row of `results/rebuilt/bootstrap_emd.csv` was replaced by the corrected interval, so the EMPA `ci_lo`/`ci_hi` rows below no longer match the committed file by design; `modal_run/outputs/` is a verbatim snapshot of the pre-fix run. See `CORRECTIONS.md`.
+
 Question: does `./reproduce.sh` (full mode), run from scratch on Modal CPU, regenerate the committed `space/results/`?
 Local = `space/results/` and `space/figures/` (produced on the 2-CPU sandbox). Modal = `space/modal_run/outputs/`.
 The Modal container started from a copy of `space/` **without** `data/`, `out/`, `results/`, `figures/`, `logs/`, so every output was regenerated (dataset re-downloaded at the pinned revision, upstream re-cloned at the pinned commit via `requirements.txt`).
