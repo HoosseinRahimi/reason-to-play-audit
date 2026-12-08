@@ -1,0 +1,112 @@
+=== 1. Naive i.i.d. vs Cluster Bootstrap CIs (B=2000) ===
+            agent  n_obs  n_clusters  EMD_PC  naive_width       naive_ci  cluster_width     cluster_ci  width_ratio
+             DDQN    185          88   3.390        0.531 [3.131, 3.662]          0.780 [3.020, 3.800]        1.468
+    EfficientZero     33          11   3.245        1.729 [2.382, 4.111]          2.425 [2.261, 4.686]        1.403
+             EMPA     82          18   0.508        0.364 [0.337, 0.701]          0.729 [0.212, 0.942]        2.001
+    DeepSeek-V3.2     70          12   0.371        0.284 [0.256, 0.540]          0.624 [0.167, 0.790]        2.193
+  DeepSeek V4-Pro     44          12   0.302        0.199 [0.226, 0.425]          0.505 [0.125, 0.630]        2.531
+DeepSeek V4-Flash     64          12   0.331        0.286 [0.223, 0.509]          0.637 [0.144, 0.780]        2.227
+       Qwen3.5-9B     12          12   0.308        0.263 [0.292, 0.555]          0.498 [0.196, 0.694]        1.892
+      Qwen3.5-27B     51          12   0.413        0.328 [0.275, 0.602]          0.595 [0.178, 0.774]        1.817
+      Qwen3.5-35B     38          12   0.398        0.265 [0.294, 0.559]          0.551 [0.195, 0.746]        2.083
+     Qwen3.5-122B     38          12   0.340        0.401 [0.209, 0.609]          0.647 [0.141, 0.788]        1.615
+     Qwen3.5-397B     59          12   0.378        0.315 [0.238, 0.553]          0.576 [0.154, 0.730]        1.826
+
+=== 1b. Capability Curve @ 1600 steps: Trajectory-level SEM vs Cluster SEM ===
+            agent  n_traj  mean_lvl_1600  naive_sem     cluster_unit  cluster_sem  sem_inflation
+            Human     192          3.052      0.158     subject (32)        0.184          1.168
+             DDQN      88          0.784      0.098         game (6)        0.397          4.069
+    EfficientZero      12          0.000      0.000 game-cohort (12)        0.000            NaN
+             EMPA      18          4.111      0.820 game-cohort (12)        0.980          1.195
+    DeepSeek-V3.2      12          5.583      0.733 game-cohort (12)        0.733          1.000
+  DeepSeek V4-Pro      12          3.167      0.824 game-cohort (12)        0.824          1.000
+DeepSeek V4-Flash      12          5.250      0.653 game-cohort (12)        0.653          1.000
+       Qwen3.5-9B      12          0.667      0.284 game-cohort (12)        0.284          1.000
+      Qwen3.5-27B      12          4.083      0.811 game-cohort (12)        0.811          1.000
+      Qwen3.5-35B      12          3.000      0.461 game-cohort (12)        0.461          1.000
+     Qwen3.5-122B      12          3.000      0.426 game-cohort (12)        0.426          1.000
+     Qwen3.5-397B      12          4.750      0.740 game-cohort (12)        0.740          1.000
+
+=== 2. Alternative Aggregations & Subsets (EMD log1p) ===
+            agent  is_lrm  EMD_pooled_PC  EMD_macro_12gc  EMD_macro_7games  EMD_macro_levels  EMD_level0_only  EMD_B1_4games  EMD_vgfmri4_only  EMD_common_cells
+             DDQN   False          3.390           3.519             3.649             4.335            3.086          3.342             3.205             3.288
+    EfficientZero   False          3.245           3.461             3.610             2.888            6.516          2.685             3.046             3.277
+             EMPA   False          0.508           0.957             0.945             0.560            0.794          0.632             0.375             0.561
+    DeepSeek-V3.2    True          0.371           0.734             0.674             0.463            0.322          0.506             0.173             0.355
+  DeepSeek V4-Pro    True          0.302           0.588             0.522             0.442            0.234          0.360             0.241             0.344
+DeepSeek V4-Flash    True          0.331           0.813             0.770             0.474            0.206          0.432             0.176             0.364
+       Qwen3.5-9B    True          0.308           0.627             0.663             0.571            0.348          0.385             0.183             0.321
+      Qwen3.5-27B    True          0.413           0.677             0.666             0.514            0.366          0.532             0.185             0.384
+      Qwen3.5-35B    True          0.398           0.776             0.727             0.484            0.505          0.513             0.205             0.497
+     Qwen3.5-122B    True          0.340           0.889             0.854             0.555            0.259          0.337             0.262             0.512
+     Qwen3.5-397B    True          0.378           0.701             0.657             0.542            0.340          0.460             0.212             0.406
+
+Summary across aggregations (LRMs < EMPA / V4-Pro LRM rank / Best LRM):
+  EMD_pooled_PC       : LRMs<EMPA = 8/8 | V4-Pro rank = 1/8 | Best = DeepSeek V4-Pro (0.302) vs EMPA (0.508)
+  EMD_macro_12gc      : LRMs<EMPA = 8/8 | V4-Pro rank = 1/8 | Best = DeepSeek V4-Pro (0.588) vs EMPA (0.957)
+  EMD_macro_7games    : LRMs<EMPA = 8/8 | V4-Pro rank = 1/8 | Best = DeepSeek V4-Pro (0.522) vs EMPA (0.945)
+  EMD_macro_levels    : LRMs<EMPA = 7/8 | V4-Pro rank = 1/8 | Best = DeepSeek V4-Pro (0.442) vs EMPA (0.560)
+  EMD_level0_only     : LRMs<EMPA = 8/8 | V4-Pro rank = 2/8 | Best = DeepSeek V4-Flash (0.206) vs EMPA (0.794)
+  EMD_B1_4games       : LRMs<EMPA = 8/8 | V4-Pro rank = 2/8 | Best = Qwen3.5-122B (0.337) vs EMPA (0.632)
+  EMD_vgfmri4_only    : LRMs<EMPA = 8/8 | V4-Pro rank = 7/8 | Best = DeepSeek-V3.2 (0.173) vs EMPA (0.375)
+  EMD_common_cells    : LRMs<EMPA = 8/8 | V4-Pro rank = 2/8 | Best = Qwen3.5-9B (0.321) vs EMPA (0.561)
+
+=== 3. Leave-One-Out Sensitivity ===
+Leave-One-Game-Out (7 games) min-max EMD & V4-Pro rank / LRMs<EMPA:
+  drop avoidgeorge  : LRMs<EMPA=8/8, V4-Pro rank=1/8 (0.327), best=DeepSeek V4-Pro (0.327), EMPA=0.455
+  drop bait         : LRMs<EMPA=8/8, V4-Pro rank=1/8 (0.317), best=DeepSeek V4-Pro (0.317), EMPA=0.592
+  drop chase        : LRMs<EMPA=8/8, V4-Pro rank=2/8 (0.390), best=DeepSeek V4-Flash (0.379), EMPA=0.578
+  drop helper       : LRMs<EMPA=8/8, V4-Pro rank=1/8 (0.201), best=DeepSeek V4-Pro (0.201), EMPA=0.385
+  drop lemmings     : LRMs<EMPA=8/8, V4-Pro rank=3/8 (0.285), best=DeepSeek V4-Flash (0.231), EMPA=0.412
+  drop plaqueattack : LRMs<EMPA=8/8, V4-Pro rank=3/8 (0.290), best=Qwen3.5-122B (0.244), EMPA=0.460
+  drop zelda        : LRMs<EMPA=8/8, V4-Pro rank=1/8 (0.336), best=DeepSeek V4-Pro (0.336), EMPA=0.758
+
+Leave-One-Participant-Out (32 humans) EMD ranges [min, max]:
+  DDQN                : [3.240, 3.404]
+  EfficientZero       : [3.096, 3.260]
+  EMPA                : [0.361, 0.523]
+  DeepSeek-V3.2       : [0.222, 0.386]
+  DeepSeek V4-Pro     : [0.179, 0.313]
+  DeepSeek V4-Flash   : [0.183, 0.345]
+  Qwen3.5-9B          : [0.192, 0.319]
+  Qwen3.5-27B         : [0.264, 0.428]
+  Qwen3.5-35B         : [0.258, 0.409]
+  Qwen3.5-122B        : [0.192, 0.355]
+  Qwen3.5-397B        : [0.229, 0.393]
+
+Single-Observation & Single-Cluster Leave-One-Out Influence:
+            agent  n_obs  EMD_PC  LOO_obs_min  LOO_obs_max  max_1obs_shift  LOO_cluster_min  LOO_cluster_max  max_1cluster_shift most_influential_cluster
+             DDQN    185   3.390        3.368        3.403           0.022            3.347            3.424               0.043                 xd6emha0
+    EfficientZero     33   3.245        3.109        3.349           0.136            2.945            3.717               0.473            chase|vgfmri4
+             EMPA     82   0.508        0.481        0.527           0.028            0.462            0.576               0.068    zelda|vgfmri4|trial16
+    DeepSeek-V3.2     70   0.371        0.345        0.395           0.026            0.323            0.433               0.062             bait|vgfmri4
+  DeepSeek V4-Pro     44   0.302        0.294        0.329           0.027            0.273            0.376               0.074            chase|vgfmri3
+DeepSeek V4-Flash     64   0.331        0.308        0.357           0.026            0.277            0.407               0.076            zelda|vgfmri4
+       Qwen3.5-9B     12   0.308        0.291        0.363           0.055            0.293            0.378               0.070            chase|vgfmri4
+      Qwen3.5-27B     51   0.413        0.376        0.434           0.038            0.376            0.453               0.040            zelda|vgfmri3
+      Qwen3.5-35B     38   0.398        0.388        0.420           0.022            0.364            0.434               0.036            zelda|vgfmri4
+     Qwen3.5-122B     38   0.340        0.274        0.386           0.067            0.263            0.429               0.089            zelda|vgfmri4
+     Qwen3.5-397B     59   0.378        0.356        0.408           0.030            0.332            0.422               0.046         lemmings|vgfmri3
+
+=== 4. Joint Game-Cohort Bootstrap & Holm-Bonferroni P-values (B=2000) ===
+
+Joint Game-Cohort Bootstrap: LRMs vs EMPA (with Holm-Bonferroni across 8 models):
+       metric               llm reference  diff_point  joint_ci_lo  joint_ci_hi  excludes_0  p_boot_two_sided  p_holm_8tests  sig_holm_05
+       EMD_PC     DeepSeek-V3.2      EMPA     -0.1376      -0.4522       0.0717       False             0.267            1.0        False
+       EMD_PC   DeepSeek V4-Pro      EMPA     -0.2059      -0.6005       0.0728       False             0.192            1.0        False
+       EMD_PC DeepSeek V4-Flash      EMPA     -0.1776      -0.4521       0.0540       False             0.163            1.0        False
+       EMD_PC        Qwen3.5-9B      EMPA     -0.2004      -0.5316       0.1837       False             0.394            1.0        False
+       EMD_PC       Qwen3.5-27B      EMPA     -0.0949      -0.4023       0.0896       False             0.299            1.0        False
+       EMD_PC       Qwen3.5-35B      EMPA     -0.1100      -0.4147       0.0671       False             0.279            1.0        False
+       EMD_PC      Qwen3.5-122B      EMPA     -0.1677      -0.4885       0.1214       False             0.361            1.0        False
+       EMD_PC      Qwen3.5-397B      EMPA     -0.1301      -0.4974       0.0872       False             0.258            1.0        False
+EMD_cens_1125     DeepSeek-V3.2      EMPA      0.4368      -0.3214       0.8310       False             0.314            1.0        False
+EMD_cens_1125   DeepSeek V4-Pro      EMPA     -0.1134      -0.6981       0.4807       False             0.774            1.0        False
+EMD_cens_1125 DeepSeek V4-Flash      EMPA      0.2926      -0.4296       0.6441       False             0.537            1.0        False
+EMD_cens_1125        Qwen3.5-9B      EMPA      0.7404      -0.2534       1.1015       False             0.137            1.0        False
+EMD_cens_1125       Qwen3.5-27B      EMPA     -0.0059      -0.6724       0.3259       False             0.726            1.0        False
+EMD_cens_1125       Qwen3.5-35B      EMPA      0.0718      -0.7668       0.3428       False             0.827            1.0        False
+EMD_cens_1125      Qwen3.5-122B      EMPA      0.0690      -0.8091       0.2615       False             0.917            1.0        False
+EMD_cens_1125      Qwen3.5-397B      EMPA      0.1761      -0.5242       0.5365       False             0.887            1.0        False
+
+Among 28 LRM-vs-LRM pairs on EMD_PC: unadjusted CI excludes 0 = 0/28; Holm-Bonferroni p<0.05 = 0/28

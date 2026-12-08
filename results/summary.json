@@ -1,0 +1,129 @@
+{
+ "arms": {
+  "rebuilt": "episode table rebuilt from the raw gameplay traces (csbotos/reason-to-play@0c674c3)",
+  "released": "the authors' released retained-episode-table.csv, same analysis code"
+ },
+ "metric": "discovery EMD to humans, EMD_PC_warm (lower = closer to humans)",
+ "paper_reported": {
+  "DDQN": 3.07,
+  "DeepSeek V4-Flash": 0.65,
+  "DeepSeek V4-Pro": 0.28,
+  "EMPA": 0.49,
+  "EfficientZero": 3.22
+ },
+ "rows": [
+  {
+   "agent": "DDQN",
+   "arm": "rebuilt",
+   "emd": 3.389506
+  },
+  {
+   "agent": "EfficientZero",
+   "arm": "rebuilt",
+   "emd": 3.24494
+  },
+  {
+   "agent": "EMPA",
+   "arm": "rebuilt",
+   "emd": 0.508197
+  },
+  {
+   "agent": "DeepSeek-V3.2",
+   "arm": "rebuilt",
+   "emd": 0.370609
+  },
+  {
+   "agent": "DeepSeek V4-Pro",
+   "arm": "rebuilt",
+   "emd": 0.302327
+  },
+  {
+   "agent": "DeepSeek V4-Flash",
+   "arm": "rebuilt",
+   "emd": 0.330639
+  },
+  {
+   "agent": "Qwen3.5-9B",
+   "arm": "rebuilt",
+   "emd": 0.307795
+  },
+  {
+   "agent": "Qwen3.5-27B",
+   "arm": "rebuilt",
+   "emd": 0.413247
+  },
+  {
+   "agent": "Qwen3.5-35B",
+   "arm": "rebuilt",
+   "emd": 0.398181
+  },
+  {
+   "agent": "Qwen3.5-122B",
+   "arm": "rebuilt",
+   "emd": 0.340499
+  },
+  {
+   "agent": "Qwen3.5-397B",
+   "arm": "rebuilt",
+   "emd": 0.378056
+  },
+  {
+   "agent": "DDQN",
+   "arm": "released",
+   "emd": 3.065446
+  },
+  {
+   "agent": "EfficientZero",
+   "arm": "released",
+   "emd": 3.223276
+  },
+  {
+   "agent": "EMPA",
+   "arm": "released",
+   "emd": 0.486532
+  },
+  {
+   "agent": "DeepSeek-V3.2",
+   "arm": "released",
+   "emd": 0.348944
+  },
+  {
+   "agent": "DeepSeek V4-Pro",
+   "arm": "released",
+   "emd": 0.280663
+  },
+  {
+   "agent": "DeepSeek V4-Flash",
+   "arm": "released",
+   "emd": 0.646665
+  },
+  {
+   "agent": "Qwen3.5-9B",
+   "arm": "released",
+   "emd": 0.286131
+  },
+  {
+   "agent": "Qwen3.5-27B",
+   "arm": "released",
+   "emd": 0.391583
+  },
+  {
+   "agent": "Qwen3.5-35B",
+   "arm": "released",
+   "emd": 0.376516
+  },
+  {
+   "agent": "Qwen3.5-122B",
+   "arm": "released",
+   "emd": 0.318835
+  },
+  {
+   "agent": "Qwen3.5-397B",
+   "arm": "released",
+   "emd": 0.356391
+  }
+ ],
+ "scores": [
+  "emd"
+ ]
+}

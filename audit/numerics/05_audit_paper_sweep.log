@@ -1,0 +1,38 @@
+=== 1. FIGURE S4 & S5 INSET CHECK (plots.py KM FinalScoreAnnotator values) ===
+-- released --
+  qwen/qwen3.5-9b             :   12/ 108 =  11.1% (round=11)
+  DDQN                        :  155/ 792 =  19.6% (round=20)
+  EfficientZero               :   33/ 108 =  30.6% (round=31)
+  qwen/qwen3.5-122b-a10b      :   38/ 108 =  35.2% (round=35)
+  qwen/qwen3.5-35b-a3b        :   38/ 108 =  35.2% (round=35)
+  deepseek/deepseek-v4-pro    :   44/ 108 =  40.7% (round=41)
+  Human                       :  711/1728 =  41.1% (round=41)
+  qwen/qwen3.5-27b            :   51/ 108 =  47.2% (round=47)
+  EMPA                        :   82/ 162 =  50.6% (round=51)
+  qwen/qwen3.5-397b-a17b      :   59/ 108 =  54.6% (round=55)
+  deepseek/deepseek-v4-flash  :   70/ 117 =  59.8% (round=60)
+  deepseek/deepseek-v3.2      :   70/ 108 =  64.8% (round=65)
+-- rebuilt_warm --
+  qwen/qwen3.5-9b             :   12/ 108 =  11.1% (round=11)
+  DDQN                        :  185/ 792 =  23.4% (round=23)
+  EfficientZero               :   33/ 108 =  30.6% (round=31)
+  qwen/qwen3.5-122b-a10b      :   38/ 108 =  35.2% (round=35)
+  qwen/qwen3.5-35b-a3b        :   38/ 108 =  35.2% (round=35)
+  deepseek/deepseek-v4-pro    :   44/ 108 =  40.7% (round=41)
+  Human                       :  711/1728 =  41.1% (round=41)
+  qwen/qwen3.5-27b            :   51/ 108 =  47.2% (round=47)
+  EMPA                        :   82/ 162 =  50.6% (round=51)
+  qwen/qwen3.5-397b-a17b      :   59/ 108 =  54.6% (round=55)
+  deepseek/deepseek-v4-flash  :   64/ 108 =  59.3% (round=59)
+  deepseek/deepseek-v3.2      :   70/ 108 =  64.8% (round=65)
+
+=== 2. C.4 ACTION-ONLY PER-(GAME, COHORT) CHECK (Figure S16) ===
+Action-only game-cohort pairs >= 44% (out of 96): [(55.55555555555556, 5, 'deepseek/deepseek-v4-pro', 'zelda', 'vgfmri4'), (44.44444444444444, 4, 'deepseek/deepseek-v4-pro', 'zelda', 'vgfmri3'), (44.44444444444444, 4, 'deepseek/deepseek-v4-flash', 'bait', 'vgfmri4')]
+Max action-only solve rate on any game-cohort: 55.6%
+Copied-reasoning >80% on bait/zelda: 10 pairs -> [('deepseek/deepseek-v3.2', 'bait', 'vgfmri4', '9/9=100.0%'), ('deepseek/deepseek-v3.2', 'zelda', 'vgfmri3', '9/9=100.0%'), ('deepseek/deepseek-v3.2', 'zelda', 'vgfmri4', '9/9=100.0%'), ('deepseek/deepseek-v4-flash', 'bait', 'vgfmri4', '9/9=100.0%'), ('deepseek/deepseek-v4-flash', 'zelda', 'vgfmri4', '9/9=100.0%'), ('deepseek/deepseek-v4-pro', 'bait', 'vgfmri4', '9/9=100.0%')]...
+
+=== 3. DDQN EPISODE-HISTORY.JSON VS RELEASED CSV ===
+DDQN runs: 88, total episodes: 170546, games: {'vgfmri4_avoidgeorge': 18, 'vgfmri4_bait': 18, 'vgfmri4_chase': 18, 'vgfmri4_helper': 13, 'vgfmri4_lemmings': 13, 'vgfmri4_zelda': 8}, keys=['run_id', 'sweep_id', 'game_raw', 'seed', 'episodes']
+Released DDQN rows: 472, instances: 88, total episodes: 32818
+
+=== 4. C.5 V3.2 MINIMAL ZELDA TRACE CHECK ===

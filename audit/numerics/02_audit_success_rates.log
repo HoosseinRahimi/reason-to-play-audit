@@ -1,0 +1,74 @@
+=== 1. VERIFYING TABLE S0a (released CSV, all levels, uncensored, reached denominator) ===
+  Human                     : calc_AVG=(75.73% -> 76%,   72.86 -> 73) | paper_AVG=(76, 73)
+  EMPA 2.0                  : calc_AVG=(62.96% -> 63%,  151.14 -> 151) | paper_AVG=(54, 312)
+  EfficientZero             : calc_AVG=(79.62% -> 80%,  173.07 -> 173) | paper_AVG=(80, 173)
+  DDQN                      : calc_AVG=(46.89% -> 47%, 4656.75 -> 4657) | paper_AVG=(47, 4657)
+  qwen/qwen3.5-9b           : calc_AVG=(49.52% -> 50%,   61.20 -> 61) | paper_AVG=(50, 61)
+  qwen/qwen3.5-27b          : calc_AVG=(76.20% -> 76%,   66.79 -> 67) | paper_AVG=(76, 67)
+  qwen/qwen3.5-35b-a3b      : calc_AVG=(75.04% -> 75%,   73.93 -> 74) | paper_AVG=(75, 74)
+  qwen/qwen3.5-122b-a10b    : calc_AVG=(74.79% -> 75%,   69.36 -> 69) | paper_AVG=(75, 69)
+  qwen/qwen3.5-397b-a17b    : calc_AVG=(80.40% -> 80%,   78.50 -> 78) | paper_AVG=(80, 78)
+  deepseek/deepseek-v3.2    : calc_AVG=(86.92% -> 87%,   70.71 -> 71) | paper_AVG=(87, 71)
+  deepseek/deepseek-v4-flash: calc_AVG=(81.64% -> 82%,  120.86 -> 121) | paper_AVG=(82, 121)
+  deepseek/deepseek-v4-pro  : calc_AVG=(85.48% -> 85%,   65.21 -> 65) | paper_AVG=(85, 65)
+Non-EMPA cell mismatches in Table S0a vs released CSV (all levels, uncensored, reached): 0
+
+Wrote audit2/numerics/solve_rates_all_definitions.csv (120 rows)
+
+=== 2. HEADLINE LRM & BASELINE SOLVE RATES (Rebuilt vs Released) ===
+  released_all_uncens    | Human                               | avail=1303/1728 ( 75.4%) | reached=1403/1857 ( 75.5%) | macro7_reach= 75.7%
+  released_all_uncens    | DDQN                                | avail= 225/ 792 ( 28.4%) | reached= 225/ 472 ( 47.7%) | macro7_reach= 46.9%
+  released_all_uncens    | EfficientZero                       | avail=  50/ 108 ( 46.3%) | reached=  77/  99 ( 77.8%) | macro7_reach= 79.6%
+  released_all_uncens    | EMPA                                | avail= 104/ 162 ( 64.2%) | reached= 104/ 162 ( 64.2%) | macro7_reach= 63.0%
+  released_all_uncens    | qwen/qwen3.5-9b (CR-elab)           | avail=  12/ 108 ( 11.1%) | reached=  12/  21 ( 57.1%) | macro7_reach= 49.5%
+  released_all_uncens    | qwen/qwen3.5-27b (CR-elab)          | avail=  51/ 108 ( 47.2%) | reached=  51/  61 ( 83.6%) | macro7_reach= 76.2%
+  released_all_uncens    | qwen/qwen3.5-35b-a3b (CR-elab)      | avail=  38/ 108 ( 35.2%) | reached=  38/  48 ( 79.2%) | macro7_reach= 75.0%
+  released_all_uncens    | qwen/qwen3.5-122b-a10b (CR-elab)    | avail=  38/ 108 ( 35.2%) | reached=  38/  48 ( 79.2%) | macro7_reach= 74.8%
+  released_all_uncens    | qwen/qwen3.5-397b-a17b (CR-elab)    | avail=  59/ 108 ( 54.6%) | reached=  59/  67 ( 88.1%) | macro7_reach= 80.4%
+  released_all_uncens    | deepseek/deepseek-v3.2 (CR-elab)    | avail=  70/ 108 ( 64.8%) | reached=  70/  76 ( 92.1%) | macro7_reach= 86.9%
+  released_all_uncens    | deepseek/deepseek-v4-flash (CR-elab) | avail=  70/ 117 ( 59.8%) | reached=  70/  80 ( 87.5%) | macro7_reach= 81.6%
+  released_all_uncens    | deepseek/deepseek-v4-pro (CR-elab)  | avail=  44/ 108 ( 40.7%) | reached=  44/  49 ( 89.8%) | macro7_reach= 85.5%
+  rebuilt_08_uncens      | Human                               | avail=1303/1728 ( 75.4%) | reached=1303/1713 ( 76.1%) | macro7_reach= 76.9%
+  rebuilt_08_uncens      | DDQN                                | avail= 294/ 792 ( 37.1%) | reached= 294/ 472 ( 62.3%) | macro7_reach= 60.1%
+  rebuilt_08_uncens      | EfficientZero                       | avail=  50/ 108 ( 46.3%) | reached=  50/  67 ( 74.6%) | macro7_reach= 72.5%
+  rebuilt_08_uncens      | EMPA                                | avail= 104/ 162 ( 64.2%) | reached= 104/ 162 ( 64.2%) | macro7_reach= 63.0%
+  rebuilt_08_uncens      | qwen/qwen3.5-9b (CR-elab)           | avail=  12/ 108 ( 11.1%) | reached=  12/  20 ( 60.0%) | macro7_reach= 52.4%
+  rebuilt_08_uncens      | qwen/qwen3.5-27b (CR-elab)          | avail=  51/ 108 ( 47.2%) | reached=  51/  61 ( 83.6%) | macro7_reach= 76.2%
+  rebuilt_08_uncens      | qwen/qwen3.5-35b-a3b (CR-elab)      | avail=  38/ 108 ( 35.2%) | reached=  38/  48 ( 79.2%) | macro7_reach= 75.0%
+  rebuilt_08_uncens      | qwen/qwen3.5-122b-a10b (CR-elab)    | avail=  38/ 108 ( 35.2%) | reached=  38/  48 ( 79.2%) | macro7_reach= 74.8%
+  rebuilt_08_uncens      | qwen/qwen3.5-397b-a17b (CR-elab)    | avail=  59/ 108 ( 54.6%) | reached=  59/  67 ( 88.1%) | macro7_reach= 80.4%
+  rebuilt_08_uncens      | deepseek/deepseek-v3.2 (CR-elab)    | avail=  70/ 108 ( 64.8%) | reached=  70/  76 ( 92.1%) | macro7_reach= 86.9%
+  rebuilt_08_uncens      | deepseek/deepseek-v4-flash (CR-elab) | avail=  64/ 108 ( 59.3%) | reached=  64/  73 ( 87.7%) | macro7_reach= 82.0%
+  rebuilt_08_uncens      | deepseek/deepseek-v4-pro (CR-elab)  | avail=  44/ 108 ( 40.7%) | reached=  44/  49 ( 89.8%) | macro7_reach= 85.5%
+  rebuilt_08_cens        | Human                               | avail= 711/1728 ( 41.1%) | reached= 711/1713 ( 41.5%) | macro7_reach= 42.7%
+  rebuilt_08_cens        | DDQN                                | avail= 185/ 792 ( 23.4%) | reached= 185/ 472 ( 39.2%) | macro7_reach= 36.9%
+  rebuilt_08_cens        | EfficientZero                       | avail=  33/ 108 ( 30.6%) | reached=  33/  67 ( 49.2%) | macro7_reach= 42.2%
+  rebuilt_08_cens        | EMPA                                | avail=  82/ 162 ( 50.6%) | reached=  82/ 162 ( 50.6%) | macro7_reach= 46.6%
+  rebuilt_08_cens        | qwen/qwen3.5-9b (CR-elab)           | avail=  12/ 108 ( 11.1%) | reached=  12/  20 ( 60.0%) | macro7_reach= 52.4%
+  rebuilt_08_cens        | qwen/qwen3.5-27b (CR-elab)          | avail=  51/ 108 ( 47.2%) | reached=  51/  61 ( 83.6%) | macro7_reach= 76.2%
+  rebuilt_08_cens        | qwen/qwen3.5-35b-a3b (CR-elab)      | avail=  38/ 108 ( 35.2%) | reached=  38/  48 ( 79.2%) | macro7_reach= 75.0%
+  rebuilt_08_cens        | qwen/qwen3.5-122b-a10b (CR-elab)    | avail=  38/ 108 ( 35.2%) | reached=  38/  48 ( 79.2%) | macro7_reach= 74.8%
+  rebuilt_08_cens        | qwen/qwen3.5-397b-a17b (CR-elab)    | avail=  59/ 108 ( 54.6%) | reached=  59/  67 ( 88.1%) | macro7_reach= 80.4%
+  rebuilt_08_cens        | deepseek/deepseek-v3.2 (CR-elab)    | avail=  70/ 108 ( 64.8%) | reached=  70/  76 ( 92.1%) | macro7_reach= 86.9%
+  rebuilt_08_cens        | deepseek/deepseek-v4-flash (CR-elab) | avail=  64/ 108 ( 59.3%) | reached=  64/  73 ( 87.7%) | macro7_reach= 82.0%
+  rebuilt_08_cens        | deepseek/deepseek-v4-pro (CR-elab)  | avail=  44/ 108 ( 40.7%) | reached=  44/  49 ( 89.8%) | macro7_reach= 85.5%
+
+=== 3. ACTION-ONLY SOLVE RATES (C.4 p.29 & Fig S16) ===
+  rebuilt_08_uncens      | qwen/qwen3.5-9b (AO-elab)           | avail=  17/ 108 ( 15.7%) | reached=  17/  29 ( 58.6%)
+  rebuilt_08_uncens      | qwen/qwen3.5-27b (AO-elab)          | avail=  19/ 108 ( 17.6%) | reached=  19/  31 ( 61.3%)
+  rebuilt_08_uncens      | qwen/qwen3.5-35b-a3b (AO-elab)      | avail=  14/ 108 ( 13.0%) | reached=  14/  25 ( 56.0%)
+  rebuilt_08_uncens      | qwen/qwen3.5-122b-a10b (AO-elab)    | avail=  17/ 108 ( 15.7%) | reached=  17/  29 ( 58.6%)
+  rebuilt_08_uncens      | qwen/qwen3.5-397b-a17b (AO-elab)    | avail=  20/ 108 ( 18.5%) | reached=  20/  32 ( 62.5%)
+  rebuilt_08_uncens      | deepseek/deepseek-v3.2 (AO-elab)    | avail=  19/ 108 ( 17.6%) | reached=  19/  30 ( 63.3%)
+  rebuilt_08_uncens      | deepseek/deepseek-v4-flash (AO-elab) | avail=  26/ 108 ( 24.1%) | reached=  26/  37 ( 70.3%)
+  rebuilt_08_uncens      | deepseek/deepseek-v4-pro (AO-elab)  | avail=  33/ 108 ( 30.6%) | reached=  33/  43 ( 76.7%)
+  rebuilt_08_cens        | qwen/qwen3.5-9b (AO-elab)           | avail=  17/ 108 ( 15.7%) | reached=  17/  29 ( 58.6%)
+  rebuilt_08_cens        | qwen/qwen3.5-27b (AO-elab)          | avail=  19/ 108 ( 17.6%) | reached=  19/  31 ( 61.3%)
+  rebuilt_08_cens        | qwen/qwen3.5-35b-a3b (AO-elab)      | avail=  14/ 108 ( 13.0%) | reached=  14/  25 ( 56.0%)
+  rebuilt_08_cens        | qwen/qwen3.5-122b-a10b (AO-elab)    | avail=  17/ 108 ( 15.7%) | reached=  17/  29 ( 58.6%)
+  rebuilt_08_cens        | qwen/qwen3.5-397b-a17b (AO-elab)    | avail=  20/ 108 ( 18.5%) | reached=  20/  32 ( 62.5%)
+  rebuilt_08_cens        | deepseek/deepseek-v3.2 (AO-elab)    | avail=  19/ 108 ( 17.6%) | reached=  19/  30 ( 63.3%)
+  rebuilt_08_cens        | deepseek/deepseek-v4-flash (AO-elab) | avail=  26/ 108 ( 24.1%) | reached=  26/  37 ( 70.3%)
+  rebuilt_08_cens        | deepseek/deepseek-v4-pro (AO-elab)  | avail=  33/ 108 ( 30.6%) | reached=  33/  43 ( 76.7%)
+
+Wrote audit2/numerics/table_s0a_rebuilt_08_uncensored.csv

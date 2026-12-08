@@ -1,0 +1,71 @@
+Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 41 packages in 647ms
+   Building reason-to-play @ file://./upstream
+Downloading pillow (6.8MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading scikit-learn (8.7MiB)
+Downloading fonttools (6.4MiB)
+Downloading scipy (33.7MiB)
+Downloading matplotlib (9.4MiB)
+Downloading numpy (15.0MiB)
+Downloading hf-xet (4.1MiB)
+Downloading pandas (11.5MiB)
+Downloading nilearn (11.0MiB)
+Downloading nibabel (3.2MiB)
+ Downloaded kiwisolver
+ Downloaded nibabel
+ Downloaded hf-xet
+ Downloaded fonttools
+ Downloaded pillow
+ Downloaded scikit-learn
+ Downloaded matplotlib
+ Downloaded nilearn
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded scipy
+      Built reason-to-play @ file://./upstream
+Prepared 41 packages in 4.32s
+Installed 41 packages in 210ms
+ + anyio==4.16.0
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpickle==3.1.3
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + filelock==4.3.3
+ + fonttools==4.69.1
+ + fsspec==2026.9.0
+ + h11==0.16.0
+ + hf-xet==1.8.0
+ + himalaya==0.4.11
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + huggingface-hub==1.33.0
+ + idna==3.21
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + kiwisolver==1.5.1
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + narwhals==2.30.0
+ + nibabel==5.5.0
+ + nilearn==0.14.1
+ + numpy==2.5.5
+ + packaging==26.4
+ + pandas==3.1.2
+ + pillow==13.0.0
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + pyyaml==6.0.4
+ + reason-to-play==0.1.0 (from file://./upstream)
+ + requests==2.34.2
+ + scikit-learn==1.9.1
+ + scipy==1.18.1
+ + threadpoolctl==3.8.0
+ + tqdm==4.70.1
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + urllib3==2.8.0

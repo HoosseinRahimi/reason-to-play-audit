@@ -1,0 +1,212 @@
+=== 1. EXECUTION MEDIANS & EMDs ACROSS DEFINITIONS ===
+
+-- Variant: released_lvl08_allpostwins (Human n=2311, med=32.0) --
+  DDQN                                                   : n= 7670, med=189.0 (105.0-398.0), EMD=2.034
+  EMPA                                                   : n= 1761, med= 34.0 ( 24.0- 57.0), EMD=0.274
+  EfficientZero                                          : n=32379, med= 39.0 ( 27.0- 60.0), EMD=0.366
+  Human                                                  : n= 2311, med= 32.0 ( 23.0- 47.0), EMD=0.000
+  deepseek/deepseek-v3.2|copied-reasoning|elaborate      : n=   68, med= 51.0 ( 34.5- 74.5), EMD=0.565
+  deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : n=   70, med= 64.5 ( 51.0-113.5), EMD=0.883
+  deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : n=   38, med= 45.0 ( 30.0- 57.0), EMD=0.368
+  qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : n=   37, med= 53.0 ( 31.0- 79.0), EMD=0.538
+  qwen/qwen3.5-27b|copied-reasoning|elaborate            : n=   51, med= 50.0 ( 32.0- 63.0), EMD=0.494
+  qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : n=   36, med= 63.0 ( 36.0- 72.5), EMD=0.640
+  qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : n=   61, med= 51.0 ( 36.0- 75.0), EMD=0.538
+  qwen/qwen3.5-9b|copied-reasoning|elaborate             : n=    8, med= 44.5 ( 24.8- 85.8), EMD=0.493
+  [Check per-game macro exec median for released_lvl08_allpostwins]:
+    DDQN                                                   : macro7_med=544.1 (per-game meds=[1131.0, 1042.5, 189.0, 398.0, 105.0, 399.0])
+    EMPA                                                   : macro7_med=111.8 (per-game meds=[25.0, 34.0, 60.0, 401.0, 108.0, 117.5, 37.0])
+    EfficientZero                                          : macro7_med=34.2 (per-game meds=[31.0, 30.0, 29.0, 42.0, 54.0, 19.0])
+    Human                                                  : macro7_med=41.0 (per-game meds=[31.0, 24.0, 38.0, 40.0, 49.0, 81.0, 24.0])
+    deepseek/deepseek-v3.2|copied-reasoning|elaborate      : macro7_med=66.5 (per-game meds=[38.5, 79.0, 39.5, 51.0, 81.5, 76.0, 100.0])
+    deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : macro7_med=101.6 (per-game meds=[67.5, 114.0, 51.0, 56.0, 200.0, 92.0, 131.0])
+    deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : macro7_med=55.9 (per-game meds=[35.0, 40.5, 45.0, 62.0, 53.0, 100.0])
+    qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : macro7_med=62.1 (per-game meds=[51.0, 37.0, 79.0, 46.0, 33.0, 89.0, 100.0])
+    qwen/qwen3.5-27b|copied-reasoning|elaborate            : macro7_med=61.9 (per-game meds=[39.0, 48.0, 35.0, 70.5, 38.5, 102.0, 100.0])
+    qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : macro7_med=69.6 (per-game meds=[66.0, 75.5, 49.0, 34.0, 67.5, 100.0, 95.0])
+    qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : macro7_med=65.7 (per-game meds=[51.0, 44.0, 43.5, 85.0, 79.0, 100.0, 57.5])
+    qwen/qwen3.5-9b|copied-reasoning|elaborate             : macro7_med=55.2 (per-game meds=[77.0, 21.5, 67.0])
+
+-- Variant: released_alllvls_allpostwins (Human n=2368, med=32.0) --
+  DDQN                                                   : n= 7670, med=189.0 (105.0-398.0), EMD=2.052
+  EMPA                                                   : n= 1761, med= 34.0 ( 24.0- 57.0), EMD=0.292
+  EfficientZero                                          : n=57201, med= 40.0 ( 32.0- 59.0), EMD=0.420
+  Human                                                  : n= 2368, med= 32.0 ( 23.0- 47.0), EMD=0.000
+  deepseek/deepseek-v3.2|copied-reasoning|elaborate      : n=   68, med= 51.0 ( 34.5- 74.5), EMD=0.583
+  deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : n=   70, med= 64.5 ( 51.0-113.5), EMD=0.901
+  deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : n=   38, med= 45.0 ( 30.0- 57.0), EMD=0.386
+  qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : n=   37, med= 53.0 ( 31.0- 79.0), EMD=0.556
+  qwen/qwen3.5-27b|copied-reasoning|elaborate            : n=   51, med= 50.0 ( 32.0- 63.0), EMD=0.512
+  qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : n=   36, med= 63.0 ( 36.0- 72.5), EMD=0.658
+  qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : n=   61, med= 51.0 ( 36.0- 75.0), EMD=0.556
+  qwen/qwen3.5-9b|copied-reasoning|elaborate             : n=    8, med= 44.5 ( 24.8- 85.8), EMD=0.508
+
+-- Variant: released_lvl08_trunc2win (Human n=938, med=43.0) --
+  DDQN                                                   : n=  315, med=398.0 (328.5-691.0), EMD=2.456
+  EMPA                                                   : n=   97, med= 75.0 ( 37.0-131.0), EMD=0.705
+  EfficientZero                                          : n=  158, med= 91.0 ( 50.5-131.5), EMD=0.766
+  Human                                                  : n=  938, med= 43.0 ( 28.2- 62.0), EMD=0.000
+  deepseek/deepseek-v3.2|copied-reasoning|elaborate      : n=   68, med= 51.0 ( 34.5- 74.5), EMD=0.284
+  deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : n=   70, med= 64.5 ( 51.0-113.5), EMD=0.599
+  deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : n=   38, med= 45.0 ( 30.0- 57.0), EMD=0.165
+  qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : n=   37, med= 53.0 ( 31.0- 79.0), EMD=0.254
+  qwen/qwen3.5-27b|copied-reasoning|elaborate            : n=   51, med= 50.0 ( 32.0- 63.0), EMD=0.210
+  qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : n=   36, med= 63.0 ( 36.0- 72.5), EMD=0.357
+  qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : n=   61, med= 51.0 ( 36.0- 75.0), EMD=0.257
+  qwen/qwen3.5-9b|copied-reasoning|elaborate             : n=    8, med= 44.5 ( 24.8- 85.8), EMD=0.385
+
+-- Variant: rebuilt_lvl08_allpostwins (Human n=2311, med=32.0) --
+  DDQN                                                   : n=34842, med=189.0 (105.0-398.0), EMD=1.946
+  EMPA                                                   : n= 1761, med= 34.0 ( 24.0- 57.0), EMD=0.308
+  EfficientZero                                          : n=32379, med= 39.0 ( 27.0- 60.0), EMD=0.400
+  Human                                                  : n= 2311, med= 32.0 ( 23.0- 47.0), EMD=0.000
+  deepseek/deepseek-v3.2|copied-reasoning|elaborate      : n=   68, med= 51.0 ( 34.5- 74.5), EMD=0.600
+  deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : n=   68, med= 57.0 ( 33.0- 76.0), EMD=0.626
+  deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : n=   38, med= 45.0 ( 30.0- 57.0), EMD=0.402
+  qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : n=   37, med= 53.0 ( 31.0- 79.0), EMD=0.572
+  qwen/qwen3.5-27b|copied-reasoning|elaborate            : n=   51, med= 50.0 ( 32.0- 63.0), EMD=0.529
+  qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : n=   36, med= 63.0 ( 36.0- 72.5), EMD=0.675
+  qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : n=   61, med= 51.0 ( 36.0- 75.0), EMD=0.573
+  qwen/qwen3.5-9b|copied-reasoning|elaborate             : n=    8, med= 44.5 ( 24.8- 85.8), EMD=0.527
+  [Check per-game macro exec median for rebuilt_lvl08_allpostwins]:
+    DDQN                                                   : macro7_med=532.8 (per-game meds=[398.0, 1138.0, 968.0, 189.0, 105.0, 399.0])
+    EMPA                                                   : macro7_med=111.8 (per-game meds=[401.0, 37.0, 25.0, 60.0, 108.0, 117.5, 34.0])
+    EfficientZero                                          : macro7_med=34.2 (per-game meds=[19.0, 42.0, 54.0, 30.0, 29.0, 31.0])
+    Human                                                  : macro7_med=41.0 (per-game meds=[38.0, 49.0, 31.0, 24.0, 24.0, 40.0, 81.0])
+    deepseek/deepseek-v3.2|copied-reasoning|elaborate      : macro7_med=66.5 (per-game meds=[100.0, 39.5, 76.0, 51.0, 79.0, 81.5, 38.5])
+    deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : macro7_med=68.4 (per-game meds=[100.0, 37.0, 49.0, 60.0, 79.0, 119.0, 35.0])
+    deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : macro7_med=55.9 (per-game meds=[100.0, 40.5, 53.0, 45.0, 62.0, 35.0])
+    qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : macro7_med=62.1 (per-game meds=[100.0, 33.0, 46.0, 51.0, 79.0, 89.0, 37.0])
+    qwen/qwen3.5-27b|copied-reasoning|elaborate            : macro7_med=61.9 (per-game meds=[100.0, 38.5, 39.0, 48.0, 70.5, 102.0, 35.0])
+    qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : macro7_med=69.6 (per-game meds=[100.0, 49.0, 66.0, 67.5, 75.5, 95.0, 34.0])
+    qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : macro7_med=65.7 (per-game meds=[100.0, 43.5, 57.5, 51.0, 79.0, 85.0, 44.0])
+    qwen/qwen3.5-9b|copied-reasoning|elaborate             : macro7_med=55.2 (per-game meds=[21.5, 77.0, 67.0])
+
+-- Variant: rebuilt_alllvls_allpostwins (Human n=2311, med=32.0) --
+  DDQN                                                   : n=34842, med=189.0 (105.0-398.0), EMD=1.946
+  EMPA                                                   : n= 1761, med= 34.0 ( 24.0- 57.0), EMD=0.308
+  EfficientZero                                          : n=57201, med= 40.0 ( 32.0- 59.0), EMD=0.437
+  Human                                                  : n= 2311, med= 32.0 ( 23.0- 47.0), EMD=0.000
+  deepseek/deepseek-v3.2|copied-reasoning|elaborate      : n=   68, med= 51.0 ( 34.5- 74.5), EMD=0.600
+  deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : n=   68, med= 57.0 ( 33.0- 76.0), EMD=0.626
+  deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : n=   38, med= 45.0 ( 30.0- 57.0), EMD=0.402
+  qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : n=   37, med= 53.0 ( 31.0- 79.0), EMD=0.572
+  qwen/qwen3.5-27b|copied-reasoning|elaborate            : n=   51, med= 50.0 ( 32.0- 63.0), EMD=0.529
+  qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : n=   36, med= 63.0 ( 36.0- 72.5), EMD=0.675
+  qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : n=   61, med= 51.0 ( 36.0- 75.0), EMD=0.573
+  qwen/qwen3.5-9b|copied-reasoning|elaborate             : n=    8, med= 44.5 ( 24.8- 85.8), EMD=0.527
+
+-- Variant: rebuilt_lvl08_trunc2win (Human n=938, med=43.0) --
+  DDQN                                                   : n=  774, med=398.0 (297.0-539.0), EMD=2.323
+  EMPA                                                   : n=   97, med= 75.0 ( 37.0-131.0), EMD=0.727
+  EfficientZero                                          : n=  158, med= 91.0 ( 50.5-131.5), EMD=0.788
+  Human                                                  : n=  938, med= 43.0 ( 28.2- 62.0), EMD=0.000
+  deepseek/deepseek-v3.2|copied-reasoning|elaborate      : n=   68, med= 51.0 ( 34.5- 74.5), EMD=0.306
+  deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : n=   68, med= 57.0 ( 33.0- 76.0), EMD=0.328
+  deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : n=   38, med= 45.0 ( 30.0- 57.0), EMD=0.186
+  qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : n=   37, med= 53.0 ( 31.0- 79.0), EMD=0.275
+  qwen/qwen3.5-27b|copied-reasoning|elaborate            : n=   51, med= 50.0 ( 32.0- 63.0), EMD=0.232
+  qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : n=   36, med= 63.0 ( 36.0- 72.5), EMD=0.378
+  qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : n=   61, med= 51.0 ( 36.0- 75.0), EMD=0.278
+  qwen/qwen3.5-9b|copied-reasoning|elaborate             : n=    8, med= 44.5 ( 24.8- 85.8), EMD=0.407
+
+-- Variant: rebuilt_lvl08_censored_only (Human n=1804, med=30.0) --
+  DDQN                                                   : n=31591, med=177.0 (105.0-225.0), EMD=1.993
+  EMPA                                                   : n= 1700, med= 34.0 ( 24.0- 55.0), EMD=0.391
+  EfficientZero                                          : n=24845, med= 36.0 ( 25.0- 58.0), EMD=0.448
+  Human                                                  : n= 1804, med= 30.0 ( 20.0- 43.0), EMD=0.000
+  deepseek/deepseek-v3.2|copied-reasoning|elaborate      : n=   68, med= 51.0 ( 34.5- 74.5), EMD=0.718
+  deepseek/deepseek-v4-flash|copied-reasoning|elaborate  : n=   68, med= 57.0 ( 33.0- 76.0), EMD=0.744
+  deepseek/deepseek-v4-pro|copied-reasoning|elaborate    : n=   38, med= 45.0 ( 30.0- 57.0), EMD=0.517
+  qwen/qwen3.5-122b-a10b|copied-reasoning|elaborate      : n=   37, med= 53.0 ( 31.0- 79.0), EMD=0.691
+  qwen/qwen3.5-27b|copied-reasoning|elaborate            : n=   51, med= 50.0 ( 32.0- 63.0), EMD=0.647
+  qwen/qwen3.5-35b-a3b|copied-reasoning|elaborate        : n=   36, med= 63.0 ( 36.0- 72.5), EMD=0.793
+  qwen/qwen3.5-397b-a17b|copied-reasoning|elaborate      : n=   61, med= 51.0 ( 36.0- 75.0), EMD=0.691
+  qwen/qwen3.5-9b|copied-reasoning|elaborate             : n=    8, med= 44.5 ( 24.8- 85.8), EMD=0.620
+
+=== 2. HUMAN CLUSTERING, ZERO-KEYPRESS, MISSINGNESS & 4-GAME SUBSET EFFECTS ===
+
+-- PC_rebuilt_all12: Human n_disc=711, med=52.0 --
+  DDQN                        : n=185, EMD_pooled=3.390, EMD_subj_eq_wt=3.335
+  EfficientZero               : n= 33, EMD_pooled=3.245, EMD_subj_eq_wt=3.191
+  EMPA                        : n= 82, EMD_pooled=0.508, EMD_subj_eq_wt=0.454
+  deepseek/deepseek-v4-pro    : n= 44, EMD_pooled=0.302, EMD_subj_eq_wt=0.257
+  deepseek/deepseek-v4-flash  : n= 64, EMD_pooled=0.331, EMD_subj_eq_wt=0.277
+  deepseek/deepseek-v3.2      : n= 70, EMD_pooled=0.371, EMD_subj_eq_wt=0.317
+  qwen/qwen3.5-9b             : n= 12, EMD_pooled=0.308, EMD_subj_eq_wt=0.263
+  qwen/qwen3.5-27b            : n= 51, EMD_pooled=0.413, EMD_subj_eq_wt=0.359
+  qwen/qwen3.5-35b-a3b        : n= 38, EMD_pooled=0.398, EMD_subj_eq_wt=0.349
+  qwen/qwen3.5-122b-a10b      : n= 38, EMD_pooled=0.340, EMD_subj_eq_wt=0.286
+  qwen/qwen3.5-397b-a17b      : n= 59, EMD_pooled=0.378, EMD_subj_eq_wt=0.324
+
+-- PC_clamp0to1: Human n_disc=711, med=52.0 --
+  DDQN                        : n=185, EMD_pooled=3.368, EMD_subj_eq_wt=3.321
+  EfficientZero               : n= 33, EMD_pooled=3.223, EMD_subj_eq_wt=3.177
+  EMPA                        : n= 82, EMD_pooled=0.487, EMD_subj_eq_wt=0.440
+  deepseek/deepseek-v4-pro    : n= 44, EMD_pooled=0.281, EMD_subj_eq_wt=0.243
+  deepseek/deepseek-v4-flash  : n= 64, EMD_pooled=0.309, EMD_subj_eq_wt=0.263
+  deepseek/deepseek-v3.2      : n= 70, EMD_pooled=0.349, EMD_subj_eq_wt=0.303
+  qwen/qwen3.5-9b             : n= 12, EMD_pooled=0.286, EMD_subj_eq_wt=0.249
+  qwen/qwen3.5-27b            : n= 51, EMD_pooled=0.392, EMD_subj_eq_wt=0.345
+  qwen/qwen3.5-35b-a3b        : n= 38, EMD_pooled=0.377, EMD_subj_eq_wt=0.335
+  qwen/qwen3.5-122b-a10b      : n= 38, EMD_pooled=0.319, EMD_subj_eq_wt=0.272
+  qwen/qwen3.5-397b-a17b      : n= 59, EMD_pooled=0.356, EMD_subj_eq_wt=0.310
+
+-- PC_drop_zero_wins: Human n_disc=687, med=53.0 --
+  DDQN                        : n=185, EMD_pooled=3.278, EMD_subj_eq_wt=3.291
+  EfficientZero               : n= 33, EMD_pooled=3.133, EMD_subj_eq_wt=3.146
+  EMPA                        : n= 82, EMD_pooled=0.396, EMD_subj_eq_wt=0.409
+  deepseek/deepseek-v4-pro    : n= 44, EMD_pooled=0.200, EMD_subj_eq_wt=0.209
+  deepseek/deepseek-v4-flash  : n= 64, EMD_pooled=0.219, EMD_subj_eq_wt=0.232
+  deepseek/deepseek-v3.2      : n= 70, EMD_pooled=0.259, EMD_subj_eq_wt=0.272
+  qwen/qwen3.5-9b             : n= 12, EMD_pooled=0.208, EMD_subj_eq_wt=0.215
+  qwen/qwen3.5-27b            : n= 51, EMD_pooled=0.301, EMD_subj_eq_wt=0.314
+  qwen/qwen3.5-35b-a3b        : n= 38, EMD_pooled=0.289, EMD_subj_eq_wt=0.302
+  qwen/qwen3.5-122b-a10b      : n= 38, EMD_pooled=0.229, EMD_subj_eq_wt=0.242
+  qwen/qwen3.5-397b-a17b      : n= 59, EMD_pooled=0.266, EMD_subj_eq_wt=0.279
+
+-- PC_drop_sub01: Human n_disc=674, med=55.0 --
+  DDQN                        : n=185, EMD_pooled=3.240, EMD_subj_eq_wt=3.246
+  EfficientZero               : n= 33, EMD_pooled=3.096, EMD_subj_eq_wt=3.101
+  EMPA                        : n= 82, EMD_pooled=0.361, EMD_subj_eq_wt=0.366
+  deepseek/deepseek-v4-pro    : n= 44, EMD_pooled=0.179, EMD_subj_eq_wt=0.183
+  deepseek/deepseek-v4-flash  : n= 64, EMD_pooled=0.183, EMD_subj_eq_wt=0.189
+  deepseek/deepseek-v3.2      : n= 70, EMD_pooled=0.222, EMD_subj_eq_wt=0.227
+  qwen/qwen3.5-9b             : n= 12, EMD_pooled=0.192, EMD_subj_eq_wt=0.193
+  qwen/qwen3.5-27b            : n= 51, EMD_pooled=0.264, EMD_subj_eq_wt=0.270
+  qwen/qwen3.5-35b-a3b        : n= 38, EMD_pooled=0.258, EMD_subj_eq_wt=0.265
+  qwen/qwen3.5-122b-a10b      : n= 38, EMD_pooled=0.192, EMD_subj_eq_wt=0.197
+  qwen/qwen3.5-397b-a17b      : n= 59, EMD_pooled=0.229, EMD_subj_eq_wt=0.235
+
+-- PC_4games_B1: Human n_disc=464, med=48.0 --
+  DDQN                        : n=144, EMD_pooled=3.342, EMD_subj_eq_wt=3.311
+  EfficientZero               : n= 23, EMD_pooled=2.685, EMD_subj_eq_wt=2.654
+  EMPA                        : n= 49, EMD_pooled=0.632, EMD_subj_eq_wt=0.601
+  deepseek/deepseek-v4-pro    : n= 37, EMD_pooled=0.360, EMD_subj_eq_wt=0.320
+  deepseek/deepseek-v4-flash  : n= 43, EMD_pooled=0.432, EMD_subj_eq_wt=0.401
+  deepseek/deepseek-v3.2      : n= 47, EMD_pooled=0.506, EMD_subj_eq_wt=0.475
+  qwen/qwen3.5-9b             : n= 11, EMD_pooled=0.385, EMD_subj_eq_wt=0.345
+  qwen/qwen3.5-27b            : n= 31, EMD_pooled=0.532, EMD_subj_eq_wt=0.501
+  qwen/qwen3.5-35b-a3b        : n= 29, EMD_pooled=0.513, EMD_subj_eq_wt=0.480
+  qwen/qwen3.5-122b-a10b      : n= 21, EMD_pooled=0.337, EMD_subj_eq_wt=0.304
+  qwen/qwen3.5-397b-a17b      : n= 42, EMD_pooled=0.460, EMD_subj_eq_wt=0.428
+
+-- PC_human_incl_9_11: Human n_disc=711, med=52.0 --
+  DDQN                        : n=185, EMD_pooled=3.390, EMD_subj_eq_wt=3.335
+  EfficientZero               : n= 33, EMD_pooled=3.245, EMD_subj_eq_wt=3.191
+  EMPA                        : n= 82, EMD_pooled=0.508, EMD_subj_eq_wt=0.454
+  deepseek/deepseek-v4-pro    : n= 44, EMD_pooled=0.302, EMD_subj_eq_wt=0.257
+  deepseek/deepseek-v4-flash  : n= 64, EMD_pooled=0.331, EMD_subj_eq_wt=0.277
+  deepseek/deepseek-v3.2      : n= 70, EMD_pooled=0.371, EMD_subj_eq_wt=0.317
+  qwen/qwen3.5-9b             : n= 12, EMD_pooled=0.308, EMD_subj_eq_wt=0.263
+  qwen/qwen3.5-27b            : n= 51, EMD_pooled=0.413, EMD_subj_eq_wt=0.359
+  qwen/qwen3.5-35b-a3b        : n= 38, EMD_pooled=0.398, EMD_subj_eq_wt=0.349
+  qwen/qwen3.5-122b-a10b      : n= 38, EMD_pooled=0.340, EMD_subj_eq_wt=0.286
+  qwen/qwen3.5-397b-a17b      : n= 59, EMD_pooled=0.378, EMD_subj_eq_wt=0.324
+
+=== 3. HUMAN 0-KEYPRESS EPISODES IN EXECUTION & DISCOVERY (REBUILT vs RELEASED) ===
+Total human execution wins (lvl<=8): 2311, with 0 keypresses: 115 (5.0%)
+Top subjects with 0-step execution wins: [('sub-01', 64), ('sub-23', 8), ('sub-02', 7), ('sub-25', 6), ('sub-04', 5), ('sub-15', 5), ('sub-21', 5), ('sub-29', 5), ('sub-06', 3), ('sub-20', 3)]
+Human exec median: all=32.0, drop_0step=33.0, drop_sub01=33.0
+Discovery obs per subject (n=32): min=12, med=22.0, max=37, sum=711
+Execution wins per subject (n=32): min=40, med=70.5, max=130, sum=2311

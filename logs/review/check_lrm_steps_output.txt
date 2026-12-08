@@ -1,0 +1,224 @@
+=== 1. DUPLICATE RUN CHECK IN RELEASED CSV (all LRM conditions) ===
+DUPLICATE RUN: ('deepseek/deepseek-v4-flash', 'copied-reasoning', 'elaborate', 'zelda', 'vgfmri3') -> instance_ids=['93n9qn3u', 'z8u8dz54']
+  instance_id=93n9qn3u, n_levels=7, data_source=['s3://ds004323-derivatives/llm_generative_gameplay/']
+    levels=[(0, [49, 45], ['win', 'win']), (1, [15, 35, 35], ['loss', 'win', 'win']), (2, [31, 26], ['win', 'win']), (3, [54, 54], ['win', 'win']), (4, [57, 57], ['win', 'win']), (5, [12, 23, 51, 51], ['loss', 'loss', 'win', 'win']), (6, [46], ['incomplete'])]
+  instance_id=z8u8dz54, n_levels=7, data_source=['wandb:dpag-rl/llm-vgdl']
+    levels=[(0, [49, 45], ['win', 'win']), (1, [15, 35, 35], ['loss', 'win', 'win']), (2, [31, 26], ['win', 'win']), (3, [54, 54], ['win', 'win']), (4, [57, 57], ['win', 'win']), (5, [12, 23, 51, 51], ['loss', 'loss', 'win', 'win']), (6, [1], ['incomplete'])]
+
+=== 2. STREAMING 193 RAW LRM REPLAY FILES ===
+
+======================================================================
+CONDITION: copied-reasoning / elaborate (HEADLINE)
+======================================================================
+Model: deepseek/deepseek-v3.2       | runs: tr=12 rel=12 | solved_lvls: tr=70 rel=70 both=70 | disc exact match: 70/70 (100.0%) | raw-row exact: 76/76
+  released/trace discovery ratios (n=70): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 70}
+  [DUP] deepseek/deepseek-v4-flash ('zelda', 'vgfmri3'): 2 instances ['93n9qn3u', 'z8u8dz54'], identical_rows=False
+Model: deepseek/deepseek-v4-flash   | runs: tr=12 rel=12 | solved_lvls: tr=64 rel=64 both=64 | disc exact match: 25/64 (39.1%) | raw-row exact: 28/73
+  released/trace discovery ratios (n=64): min=0.3785, Q1=1.0000, med=2.0000, Q3=2.0000, max=2.4779
+  ratio counts (rounded 6dp): {0.378549: 1, 1.0: 25, 1.177419: 1, 1.9375: 1, 2.0: 33, 2.027778: 1, 2.149425: 1, 2.477876: 1}
+  Disagreements (45 levels):
+    avoidgeorge_vgfmri4 L0 (resumed_at=1, from_steps=251): disc tr=100 rel=200 (ratio=2.0000) | tot tr=200 rel=400 (ratio=2.0000)
+      tr_steps=[100, 100] tr_out=['win', 'win']
+      rel_steps=[200, 200] rel_out=['win', 'win']
+    avoidgeorge_vgfmri4 L1 (resumed_at=1, from_steps=251): disc tr=None rel=None (ratio=n/a) | tot tr=135 rel=135 (ratio=1.0000)
+      tr_steps=[3, 4, 7, 4, 28, 5, 10, 12, 11, 13, 17, 10, 11] tr_out=['loss', 'loss', 'loss', 'loss', 'loss', 'incomplete', 'loss', 'loss', 'loss', 'loss', 'loss', 'loss', 'loss']
+      rel_steps=[13, 16, 18, 17, 45, 15, 11] rel_out=['loss', 'loss', 'loss', 'loss', 'loss', 'loss', 'loss']
+    bait_vgfmri3 L0 (resumed_at=5, from_steps=541): disc tr=27 rel=54 (ratio=2.0000) | tot tr=43 rel=86 (ratio=2.0000)
+      tr_steps=[27, 16] tr_out=['win', 'win']
+      rel_steps=[54, 32] rel_out=['win', 'win']
+    bait_vgfmri3 L1 (resumed_at=5, from_steps=541): disc tr=36 rel=72 (ratio=2.0000) | tot tr=72 rel=144 (ratio=2.0000)
+      tr_steps=[36, 36] tr_out=['win', 'win']
+      rel_steps=[72, 72] rel_out=['win', 'win']
+    bait_vgfmri3 L2 (resumed_at=5, from_steps=541): disc tr=57 rel=114 (ratio=2.0000) | tot tr=114 rel=228 (ratio=2.0000)
+      tr_steps=[57, 57] tr_out=['win', 'win']
+      rel_steps=[114, 114] rel_out=['win', 'win']
+    bait_vgfmri3 L3 (resumed_at=5, from_steps=541): disc tr=40 rel=80 (ratio=2.0000) | tot tr=64 rel=128 (ratio=2.0000)
+      tr_steps=[16, 24, 24] tr_out=['loss', 'win', 'win']
+      rel_steps=[32, 48, 48] rel_out=['loss', 'win', 'win']
+    bait_vgfmri3 L4 (resumed_at=5, from_steps=541): disc tr=66 rel=132 (ratio=2.0000) | tot tr=132 rel=264 (ratio=2.0000)
+      tr_steps=[66, 66] tr_out=['win', 'win']
+      rel_steps=[132, 132] rel_out=['win', 'win']
+    bait_vgfmri3 L5 (resumed_at=5, from_steps=541): disc tr=72 rel=146 (ratio=2.0278) | tot tr=262 rel=262 (ratio=1.0000)
+      tr_steps=[72, 44, 74, 72] tr_out=['win', 'incomplete', 'win', 'win']
+      rel_steps=[146, 116] rel_out=['win', 'win']
+    bait_vgfmri4 L0 (resumed_at=7, from_steps=551): disc tr=27 rel=54 (ratio=2.0000) | tot tr=54 rel=108 (ratio=2.0000)
+      tr_steps=[27, 27] tr_out=['win', 'win']
+      rel_steps=[54, 54] rel_out=['win', 'win']
+    bait_vgfmri4 L1 (resumed_at=7, from_steps=551): disc tr=36 rel=72 (ratio=2.0000) | tot tr=72 rel=144 (ratio=2.0000)
+      tr_steps=[36, 36] tr_out=['win', 'win']
+      rel_steps=[72, 72] rel_out=['win', 'win']
+    bait_vgfmri4 L2 (resumed_at=7, from_steps=551): disc tr=31 rel=62 (ratio=2.0000) | tot tr=61 rel=122 (ratio=2.0000)
+      tr_steps=[31, 30] tr_out=['win', 'win']
+      rel_steps=[62, 60] rel_out=['win', 'win']
+    bait_vgfmri4 L3 (resumed_at=7, from_steps=551): disc tr=42 rel=84 (ratio=2.0000) | tot tr=72 rel=144 (ratio=2.0000)
+      tr_steps=[12, 30, 30] tr_out=['loss', 'win', 'win']
+      rel_steps=[24, 60, 60] rel_out=['loss', 'win', 'win']
+    bait_vgfmri4 L4 (resumed_at=7, from_steps=551): disc tr=26 rel=52 (ratio=2.0000) | tot tr=52 rel=104 (ratio=2.0000)
+      tr_steps=[26, 26] tr_out=['win', 'win']
+      rel_steps=[52, 52] rel_out=['win', 'win']
+    bait_vgfmri4 L5 (resumed_at=7, from_steps=551): disc tr=42 rel=84 (ratio=2.0000) | tot tr=79 rel=158 (ratio=2.0000)
+      tr_steps=[42, 37] tr_out=['win', 'win']
+      rel_steps=[84, 74] rel_out=['win', 'win']
+    bait_vgfmri4 L6 (resumed_at=7, from_steps=551): disc tr=52 rel=104 (ratio=2.0000) | tot tr=108 rel=216 (ratio=2.0000)
+      tr_steps=[52, 56] tr_out=['win', 'win']
+      rel_steps=[104, 112] rel_out=['win', 'win']
+    bait_vgfmri4 L7 (resumed_at=7, from_steps=551): disc tr=244 rel=244 (ratio=1.0000) | tot tr=338 rel=338 (ratio=1.0000)
+      tr_steps=[53, 191, 94] tr_out=['incomplete', 'win', 'win']
+      rel_steps=[244, 94] rel_out=['win', 'win']
+    chase_vgfmri3 L0 (resumed_at=3, from_steps=521): disc tr=11 rel=22 (ratio=2.0000) | tot tr=22 rel=33 (ratio=1.5000)
+      tr_steps=[11, 11] tr_out=['win', 'win']
+      rel_steps=[22, 11] rel_out=['win', 'win']
+    chase_vgfmri3 L3 (resumed_at=3, from_steps=521): disc tr=317 rel=120 (ratio=0.3785) | tot tr=688 rel=688 (ratio=1.0000)
+      tr_steps=[32, 150, 47, 88, 110, 146, 115] tr_out=['loss', 'loss', 'incomplete', 'win', 'loss', 'win', 'win']
+      rel_steps=[120, 260, 193, 115] rel_out=['win', 'loss', 'win', 'win']
+    chase_vgfmri4 L0 (resumed_at=3, from_steps=501): disc tr=22 rel=44 (ratio=2.0000) | tot tr=44 rel=88 (ratio=2.0000)
+      tr_steps=[22, 22] tr_out=['win', 'win']
+      rel_steps=[44, 44] rel_out=['win', 'win']
+    chase_vgfmri4 L1 (resumed_at=3, from_steps=501): disc tr=69 rel=138 (ratio=2.0000) | tot tr=97 rel=194 (ratio=2.0000)
+      tr_steps=[69, 28] tr_out=['win', 'win']
+      rel_steps=[138, 56] rel_out=['win', 'win']
+    chase_vgfmri4 L2 (resumed_at=3, from_steps=501): disc tr=23 rel=46 (ratio=2.0000) | tot tr=46 rel=92 (ratio=2.0000)
+      tr_steps=[23, 23] tr_out=['win', 'win']
+      rel_steps=[46, 46] rel_out=['win', 'win']
+    chase_vgfmri4 L3 (resumed_at=3, from_steps=501): disc tr=113 rel=280 (ratio=2.4779) | tot tr=597 rel=597 (ratio=1.0000)
+      tr_steps=[113, 113, 88, 167, 116] tr_out=['win', 'loss', 'incomplete', 'win', 'win']
+      rel_steps=[280, 229, 88] rel_out=['win', 'win', 'incomplete']
+    helper_vgfmri3 L0 (resumed_at=3, from_steps=481): disc tr=57 rel=114 (ratio=2.0000) | tot tr=114 rel=228 (ratio=2.0000)
+      tr_steps=[57, 57] tr_out=['win', 'win']
+      rel_steps=[114, 114] rel_out=['win', 'win']
+    helper_vgfmri3 L1 (resumed_at=3, from_steps=481): disc tr=63 rel=126 (ratio=2.0000) | tot tr=126 rel=252 (ratio=2.0000)
+      tr_steps=[63, 63] tr_out=['win', 'win']
+      rel_steps=[126, 126] rel_out=['win', 'win']
+    helper_vgfmri3 L2 (resumed_at=3, from_steps=481): disc tr=85 rel=170 (ratio=2.0000) | tot tr=122 rel=244 (ratio=2.0000)
+      tr_steps=[48, 37, 37] tr_out=['loss', 'win', 'win']
+      rel_steps=[96, 74, 74] rel_out=['loss', 'win', 'win']
+    helper_vgfmri3 L3 (resumed_at=3, from_steps=481): disc tr=80 rel=155 (ratio=1.9375) | tot tr=269 rel=269 (ratio=1.0000)
+      tr_steps=[80, 39, 75, 75] tr_out=['win', 'incomplete', 'win', 'win']
+      rel_steps=[155, 114] rel_out=['win', 'win']
+    helper_vgfmri4 L0 (resumed_at=3, from_steps=431): disc tr=66 rel=132 (ratio=2.0000) | tot tr=126 rel=252 (ratio=2.0000)
+      tr_steps=[66, 60] tr_out=['win', 'win']
+      rel_steps=[132, 120] rel_out=['win', 'win']
+    helper_vgfmri4 L1 (resumed_at=3, from_steps=431): disc tr=47 rel=94 (ratio=2.0000) | tot tr=95 rel=190 (ratio=2.0000)
+      tr_steps=[47, 48] tr_out=['win', 'win']
+      rel_steps=[94, 96] rel_out=['win', 'win']
+    helper_vgfmri4 L2 (resumed_at=3, from_steps=431): disc tr=37 rel=74 (ratio=2.0000) | tot tr=66 rel=132 (ratio=2.0000)
+      tr_steps=[37, 29] tr_out=['win', 'win']
+      rel_steps=[74, 58] rel_out=['win', 'win']
+    helper_vgfmri4 L3 (resumed_at=3, from_steps=431): disc tr=87 rel=187 (ratio=2.1494) | tot tr=340 rel=340 (ratio=1.0000)
+      tr_steps=[87, 57, 100, 96] tr_out=['win', 'incomplete', 'win', 'win']
+      rel_steps=[187, 153] rel_out=['win', 'win']
+    lemmings_vgfmri3 L0 (resumed_at=2, from_steps=361): disc tr=79 rel=158 (ratio=2.0000) | tot tr=158 rel=316 (ratio=2.0000)
+      tr_steps=[79, 79] tr_out=['win', 'win']
+      rel_steps=[158, 158] rel_out=['win', 'win']
+    lemmings_vgfmri3 L1 (resumed_at=2, from_steps=361): disc tr=84 rel=168 (ratio=2.0000) | tot tr=168 rel=336 (ratio=2.0000)
+      tr_steps=[84, 84] tr_out=['win', 'win']
+      rel_steps=[168, 168] rel_out=['win', 'win']
+    lemmings_vgfmri3 L2 (resumed_at=2, from_steps=361): disc tr=163 rel=163 (ratio=1.0000) | tot tr=261 rel=261 (ratio=1.0000)
+      tr_steps=[35, 128, 98] tr_out=['incomplete', 'win', 'win']
+      rel_steps=[163, 98] rel_out=['win', 'win']
+    lemmings_vgfmri4 L0 (resumed_at=2, from_steps=381): disc tr=62 rel=73 (ratio=1.1774) | tot tr=124 rel=135 (ratio=1.0887)
+      tr_steps=[62, 62] tr_out=['win', 'win']
+      rel_steps=[73, 62] rel_out=['win', 'win']
+    lemmings_vgfmri4 L2 (resumed_at=2, from_steps=381): disc tr=185 rel=185 (ratio=1.0000) | tot tr=254 rel=254 (ratio=1.0000)
+      tr_steps=[113, 72, 69] tr_out=['incomplete', 'win', 'win']
+      rel_steps=[185, 69] rel_out=['win', 'win']
+    plaqueattack_vgfmri3 L0 (resumed_at=2, from_steps=401): disc tr=93 rel=186 (ratio=2.0000) | tot tr=212 rel=424 (ratio=2.0000)
+      tr_steps=[93, 119] tr_out=['win', 'win']
+      rel_steps=[186, 238] rel_out=['win', 'win']
+    plaqueattack_vgfmri3 L1 (resumed_at=2, from_steps=401): disc tr=71 rel=142 (ratio=2.0000) | tot tr=142 rel=284 (ratio=2.0000)
+      tr_steps=[71, 71] tr_out=['win', 'win']
+      rel_steps=[142, 142] rel_out=['win', 'win']
+    plaqueattack_vgfmri3 L2 (resumed_at=2, from_steps=401): disc tr=170 rel=170 (ratio=1.0000) | tot tr=274 rel=274 (ratio=1.0000)
+      tr_steps=[47, 123, 104] tr_out=['incomplete', 'win', 'win']
+      rel_steps=[170, 104] rel_out=['win', 'win']
+    zelda_vgfmri4 L0 (resumed_at=6, from_steps=431): disc tr=37 rel=74 (ratio=2.0000) | tot tr=66 rel=132 (ratio=2.0000)
+      tr_steps=[37, 29] tr_out=['win', 'win']
+      rel_steps=[74, 58] rel_out=['win', 'win']
+    zelda_vgfmri4 L1 (resumed_at=6, from_steps=431): disc tr=25 rel=50 (ratio=2.0000) | tot tr=50 rel=100 (ratio=2.0000)
+      tr_steps=[25, 25] tr_out=['win', 'win']
+      rel_steps=[50, 50] rel_out=['win', 'win']
+    zelda_vgfmri4 L2 (resumed_at=6, from_steps=431): disc tr=27 rel=54 (ratio=2.0000) | tot tr=54 rel=108 (ratio=2.0000)
+      tr_steps=[27, 27] tr_out=['win', 'win']
+      rel_steps=[54, 54] rel_out=['win', 'win']
+    zelda_vgfmri4 L3 (resumed_at=6, from_steps=431): disc tr=38 rel=76 (ratio=2.0000) | tot tr=76 rel=152 (ratio=2.0000)
+      tr_steps=[38, 38] tr_out=['win', 'win']
+      rel_steps=[76, 76] rel_out=['win', 'win']
+    zelda_vgfmri4 L4 (resumed_at=6, from_steps=431): disc tr=69 rel=138 (ratio=2.0000) | tot tr=102 rel=204 (ratio=2.0000)
+      tr_steps=[20, 16, 33, 33] tr_out=['loss', 'loss', 'win', 'win']
+      rel_steps=[40, 32, 66, 66] rel_out=['loss', 'loss', 'win', 'win']
+    zelda_vgfmri4 L5 (resumed_at=6, from_steps=431): disc tr=34 rel=68 (ratio=2.0000) | tot tr=67 rel=134 (ratio=2.0000)
+      tr_steps=[34, 33] tr_out=['win', 'win']
+      rel_steps=[68, 66] rel_out=['win', 'win']
+    zelda_vgfmri4 L6 (resumed_at=6, from_steps=431): disc tr=43 rel=43 (ratio=1.0000) | tot tr=70 rel=70 (ratio=1.0000)
+      tr_steps=[16, 27, 27] tr_out=['incomplete', 'win', 'win']
+      rel_steps=[43, 27] rel_out=['win', 'win']
+Model: deepseek/deepseek-v4-pro     | runs: tr=12 rel=12 | solved_lvls: tr=44 rel=44 both=44 | disc exact match: 44/44 (100.0%) | raw-row exact: 49/49
+  released/trace discovery ratios (n=44): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 44}
+Model: qwen/qwen3.5-122b-a10b       | runs: tr=12 rel=12 | solved_lvls: tr=38 rel=38 both=38 | disc exact match: 38/38 (100.0%) | raw-row exact: 48/48
+  released/trace discovery ratios (n=38): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 38}
+Model: qwen/qwen3.5-27b             | runs: tr=12 rel=12 | solved_lvls: tr=51 rel=51 both=51 | disc exact match: 51/51 (100.0%) | raw-row exact: 61/61
+  released/trace discovery ratios (n=51): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 51}
+Model: qwen/qwen3.5-35b-a3b         | runs: tr=12 rel=12 | solved_lvls: tr=38 rel=38 both=38 | disc exact match: 38/38 (100.0%) | raw-row exact: 48/48
+  released/trace discovery ratios (n=38): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 38}
+Model: qwen/qwen3.5-397b-a17b       | runs: tr=12 rel=12 | solved_lvls: tr=59 rel=59 both=59 | disc exact match: 59/59 (100.0%) | raw-row exact: 67/67
+  released/trace discovery ratios (n=59): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 59}
+Model: qwen/qwen3.5-9b              | runs: tr=12 rel=12 | solved_lvls: tr=12 rel=12 both=12 | disc exact match: 12/12 (100.0%) | raw-row exact: 20/21
+  released/trace discovery ratios (n=12): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 12}
+  Disagreements (1 levels):
+    bait_vgfmri4 L2 (resumed_at=None, from_steps=None): disc tr=None rel=None (ratio=n/a) | tot tr=None rel=1 (ratio=n/a)
+      tr_steps=None tr_out=None
+      rel_steps=[1] rel_out=['incomplete']
+
+======================================================================
+CONDITION: action-only / elaborate
+======================================================================
+Model: deepseek/deepseek-v3.2       | runs: tr=12 rel=12 | solved_lvls: tr=19 rel=19 both=19 | disc exact match: 19/19 (100.0%) | raw-row exact: 30/30
+  released/trace discovery ratios (n=19): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 19}
+Model: deepseek/deepseek-v4-flash   | runs: tr=12 rel=12 | solved_lvls: tr=26 rel=26 both=26 | disc exact match: 26/26 (100.0%) | raw-row exact: 37/37
+  released/trace discovery ratios (n=26): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 26}
+Model: deepseek/deepseek-v4-pro     | runs: tr=12 rel=12 | solved_lvls: tr=33 rel=33 both=33 | disc exact match: 33/33 (100.0%) | raw-row exact: 43/43
+  released/trace discovery ratios (n=33): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 33}
+Model: qwen/qwen3.5-122b-a10b       | runs: tr=12 rel=12 | solved_lvls: tr=17 rel=17 both=17 | disc exact match: 17/17 (100.0%) | raw-row exact: 29/29
+  released/trace discovery ratios (n=17): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 17}
+Model: qwen/qwen3.5-27b             | runs: tr=12 rel=12 | solved_lvls: tr=19 rel=19 both=19 | disc exact match: 19/19 (100.0%) | raw-row exact: 31/31
+  released/trace discovery ratios (n=19): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 19}
+Model: qwen/qwen3.5-35b-a3b         | runs: tr=12 rel=12 | solved_lvls: tr=14 rel=14 both=14 | disc exact match: 14/14 (100.0%) | raw-row exact: 25/25
+  released/trace discovery ratios (n=14): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 14}
+Model: qwen/qwen3.5-397b-a17b       | runs: tr=12 rel=12 | solved_lvls: tr=20 rel=20 both=20 | disc exact match: 20/20 (100.0%) | raw-row exact: 32/32
+  released/trace discovery ratios (n=20): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 20}
+Model: qwen/qwen3.5-9b              | runs: tr=12 rel=12 | solved_lvls: tr=17 rel=17 both=17 | disc exact match: 17/17 (100.0%) | raw-row exact: 29/29
+  released/trace discovery ratios (n=17): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 17}
+
+======================================================================
+CONDITION: copied-reasoning / minimal
+======================================================================
+  [WARN] deepseek/deepseek-v3.2 ('bait', 'vgfmri4'): present in released, missing in traces
+  [WARN] deepseek/deepseek-v3.2 ('lemmings', 'vgfmri4'): present in released, missing in traces
+Model: deepseek/deepseek-v3.2       | runs: tr=1 rel=3 | solved_lvls: tr=9 rel=9 both=9 | disc exact match: 9/9 (100.0%) | raw-row exact: 9/9
+  released/trace discovery ratios (n=9): min=1.0000, Q1=1.0000, med=1.0000, Q3=1.0000, max=1.0000
+  ratio counts (rounded 6dp): {1.0: 9}
+
+=== 4. RESUMPTION METADATA SUMMARY (copied-reasoning/elaborate) ===
+  deepseek/deepseek-v3.2      : 0/12 resumed: []
+  deepseek/deepseek-v4-flash  : 11/12 resumed: [(('avoidgeorge', 'vgfmri4'), 1, 251), (('bait', 'vgfmri3'), 5, 541), (('bait', 'vgfmri4'), 7, 551), (('chase', 'vgfmri3'), 3, 521), (('chase', 'vgfmri4'), 3, 501), (('helper', 'vgfmri3'), 3, 481), (('helper', 'vgfmri4'), 3, 431), (('lemmings', 'vgfmri3'), 2, 361), (('lemmings', 'vgfmri4'), 2, 381), (('plaqueattack', 'vgfmri3'), 2, 401), (('zelda', 'vgfmri4'), 6, 431)]
+  deepseek/deepseek-v4-pro    : 0/12 resumed: []
+  qwen/qwen3.5-122b-a10b      : 0/12 resumed: []
+  qwen/qwen3.5-27b            : 0/12 resumed: []
+  qwen/qwen3.5-35b-a3b        : 0/12 resumed: []
+  qwen/qwen3.5-397b-a17b      : 0/12 resumed: []
+  qwen/qwen3.5-9b             : 0/12 resumed: []

@@ -1,0 +1,1925 @@
+{
+  "ez_configs": [
+    {
+      "checkpoint": "data2/checkpoints/efficientzero/avoidGeorge_vgfmri4/seed-00/run-2026-01-13T221301/models/model_120000.p",
+      "game": "vgfmri4_avoidgeorge",
+      "obs_shape": [
+        3,
+        96,
+        96
+      ],
+      "gray_scale": false,
+      "image_based": true,
+      "n_stack": 4,
+      "n_skip": 4,
+      "initial_level": 9,
+      "curriculum_levels": [
+        9,
+        10,
+        11,
+        12,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "curriculum_force_advance_steps": 20000,
+      "curriculum_win_threshold": 0.7,
+      "num_simulations": 32,
+      "training_steps": 200000,
+      "lr": 0.001,
+      "discount": 0.988053892081,
+      "batch_size": 256,
+      "num_blocks": 1,
+      "num_channels": 64,
+      "reduced_channels": 16,
+      "fc_layers": [
+        32
+      ],
+      "down_sample": true,
+      "action_embedding": true,
+      "action_embedding_dim": 16,
+      "value_prefix": true,
+      "lstm_hidden_size": 512,
+      "n_params": 7835080,
+      "sd_keys": 189,
+      "loaded_ok": true
+    },
+    {
+      "checkpoint": "data2/checkpoints/efficientzero/bait_vgfmri4/seed-00/run-2026-01-13T221718/models/model_180000.p",
+      "game": "vgfmri4_bait",
+      "obs_shape": [
+        3,
+        96,
+        96
+      ],
+      "gray_scale": false,
+      "image_based": true,
+      "n_stack": 4,
+      "n_skip": 4,
+      "initial_level": 9,
+      "curriculum_levels": [
+        9,
+        10,
+        11,
+        12,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "curriculum_force_advance_steps": 20000,
+      "curriculum_win_threshold": 0.7,
+      "num_simulations": 32,
+      "training_steps": 200000,
+      "lr": 0.001,
+      "discount": 0.988053892081,
+      "batch_size": 256,
+      "num_blocks": 1,
+      "num_channels": 64,
+      "reduced_channels": 16,
+      "fc_layers": [
+        32
+      ],
+      "down_sample": true,
+      "action_embedding": true,
+      "action_embedding_dim": 16,
+      "value_prefix": true,
+      "lstm_hidden_size": 512,
+      "n_params": 7835080,
+      "sd_keys": 189,
+      "loaded_ok": true
+    },
+    {
+      "checkpoint": "data2/checkpoints/efficientzero/chase_vgfmri4/seed-00/run-2026-01-13T221718/models/model_190000.p",
+      "game": "vgfmri4_chase",
+      "obs_shape": [
+        3,
+        96,
+        96
+      ],
+      "gray_scale": false,
+      "image_based": true,
+      "n_stack": 4,
+      "n_skip": 4,
+      "initial_level": 9,
+      "curriculum_levels": [
+        9,
+        10,
+        11,
+        12,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "curriculum_force_advance_steps": 20000,
+      "curriculum_win_threshold": 0.7,
+      "num_simulations": 32,
+      "training_steps": 200000,
+      "lr": 0.001,
+      "discount": 0.988053892081,
+      "batch_size": 256,
+      "num_blocks": 1,
+      "num_channels": 64,
+      "reduced_channels": 16,
+      "fc_layers": [
+        32
+      ],
+      "down_sample": true,
+      "action_embedding": true,
+      "action_embedding_dim": 16,
+      "value_prefix": true,
+      "lstm_hidden_size": 512,
+      "n_params": 7835080,
+      "sd_keys": 189,
+      "loaded_ok": true
+    },
+    {
+      "checkpoint": "data2/checkpoints/efficientzero/helper_vgfmri4/seed-00/run-2026-01-13T221718/models/model_180000.p",
+      "game": "vgfmri4_helper",
+      "obs_shape": [
+        3,
+        96,
+        96
+      ],
+      "gray_scale": false,
+      "image_based": true,
+      "n_stack": 4,
+      "n_skip": 4,
+      "initial_level": 9,
+      "curriculum_levels": [
+        9,
+        10,
+        11,
+        12,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "curriculum_force_advance_steps": 20000,
+      "curriculum_win_threshold": 0.7,
+      "num_simulations": 32,
+      "training_steps": 200000,
+      "lr": 0.001,
+      "discount": 0.988053892081,
+      "batch_size": 256,
+      "num_blocks": 1,
+      "num_channels": 64,
+      "reduced_channels": 16,
+      "fc_layers": [
+        32
+      ],
+      "down_sample": true,
+      "action_embedding": true,
+      "action_embedding_dim": 16,
+      "value_prefix": true,
+      "lstm_hidden_size": 512,
+      "n_params": 7835080,
+      "sd_keys": 189,
+      "loaded_ok": true
+    },
+    {
+      "checkpoint": "data2/checkpoints/efficientzero/lemmings_vgfmri4/seed-00/run-2026-01-14T005423/models/model_180000.p",
+      "game": "vgfmri4_lemmings",
+      "obs_shape": [
+        3,
+        96,
+        96
+      ],
+      "gray_scale": false,
+      "image_based": true,
+      "n_stack": 4,
+      "n_skip": 4,
+      "initial_level": 9,
+      "curriculum_levels": [
+        9,
+        10,
+        11,
+        12,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "curriculum_force_advance_steps": 20000,
+      "curriculum_win_threshold": 0.7,
+      "num_simulations": 32,
+      "training_steps": 200000,
+      "lr": 0.001,
+      "discount": 0.988053892081,
+      "batch_size": 256,
+      "num_blocks": 1,
+      "num_channels": 64,
+      "reduced_channels": 16,
+      "fc_layers": [
+        32
+      ],
+      "down_sample": true,
+      "action_embedding": true,
+      "action_embedding_dim": 16,
+      "value_prefix": true,
+      "lstm_hidden_size": 512,
+      "n_params": 7835080,
+      "sd_keys": 189,
+      "loaded_ok": true
+    },
+    {
+      "checkpoint": "data2/checkpoints/efficientzero/zelda_vgfmri4/seed-00/run-2026-01-14T025209/models/model_180000.p",
+      "game": "vgfmri4_zelda",
+      "obs_shape": [
+        3,
+        96,
+        96
+      ],
+      "gray_scale": false,
+      "image_based": true,
+      "n_stack": 4,
+      "n_skip": 4,
+      "initial_level": 9,
+      "curriculum_levels": [
+        9,
+        10,
+        11,
+        12,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "curriculum_force_advance_steps": 20000,
+      "curriculum_win_threshold": 0.7,
+      "num_simulations": 32,
+      "training_steps": 200000,
+      "lr": 0.001,
+      "discount": 0.988053892081,
+      "batch_size": 256,
+      "num_blocks": 1,
+      "num_channels": 64,
+      "reduced_channels": 16,
+      "fc_layers": [
+        32
+      ],
+      "down_sample": true,
+      "action_embedding": true,
+      "action_embedding_dim": 16,
+      "value_prefix": true,
+      "lstm_hidden_size": 512,
+      "n_params": 7835080,
+      "sd_keys": 189,
+      "loaded_ok": true
+    }
+  ],
+  "ez_15_trace_layers": {
+    "representation.downsample_net.resblocks1.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          32,
+          48,
+          48
+        ]
+      ],
+      "flat_dim": 73728
+    },
+    "representation.downsample_net.resblocks2.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.resblocks3.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          12,
+          12
+        ]
+      ],
+      "flat_dim": 9216
+    },
+    "representation.resblocks.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "value_policy.resblocks.0": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "value_policy.fc_values.0.0": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "value_policy.fc_values.0.1": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "value_policy.fc_values.0.3": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          601
+        ]
+      ],
+      "flat_dim": 601
+    },
+    "value_policy.fc_policy.0": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "value_policy.fc_policy.1": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "value_policy.fc_policy.3": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          6
+        ]
+      ],
+      "flat_dim": 6
+    },
+    "dynamics.resblocks.0": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "reward.fc.0": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "reward.fc.1": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "reward.fc.3": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          601
+        ]
+      ],
+      "flat_dim": 601
+    }
+  },
+  "ez_all_traceable_hooks": {
+    "representation.downsample_net.conv1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          32,
+          48,
+          48
+        ]
+      ],
+      "flat_dim": 73728
+    },
+    "representation.downsample_net.bn1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          32,
+          48,
+          48
+        ]
+      ],
+      "flat_dim": 73728
+    },
+    "representation.downsample_net.resblocks1.0.conv1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          32,
+          48,
+          48
+        ]
+      ],
+      "flat_dim": 73728
+    },
+    "representation.downsample_net.resblocks1.0.bn1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          32,
+          48,
+          48
+        ]
+      ],
+      "flat_dim": 73728
+    },
+    "representation.downsample_net.resblocks1.0.conv2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          32,
+          48,
+          48
+        ]
+      ],
+      "flat_dim": 73728
+    },
+    "representation.downsample_net.resblocks1.0.bn2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          32,
+          48,
+          48
+        ]
+      ],
+      "flat_dim": 73728
+    },
+    "representation.downsample_net.resblocks1.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          32,
+          48,
+          48
+        ]
+      ],
+      "flat_dim": 73728
+    },
+    "representation.downsample_net.downsample_block.conv1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.downsample_block.bn1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.downsample_block.conv2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.downsample_block.bn2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.conv2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.downsample_block": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.resblocks2.0.conv1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.resblocks2.0.bn1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.resblocks2.0.conv2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.resblocks2.0.bn2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.resblocks2.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          24,
+          24
+        ]
+      ],
+      "flat_dim": 36864
+    },
+    "representation.downsample_net.resblocks3.0.conv1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          12,
+          12
+        ]
+      ],
+      "flat_dim": 9216
+    },
+    "representation.downsample_net.resblocks3.0.bn1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          12,
+          12
+        ]
+      ],
+      "flat_dim": 9216
+    },
+    "representation.downsample_net.resblocks3.0.conv2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          12,
+          12
+        ]
+      ],
+      "flat_dim": 9216
+    },
+    "representation.downsample_net.resblocks3.0.bn2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          12,
+          12
+        ]
+      ],
+      "flat_dim": 9216
+    },
+    "representation.downsample_net.resblocks3.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          12,
+          12
+        ]
+      ],
+      "flat_dim": 9216
+    },
+    "representation.downsample_net": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "representation.resblocks.0.conv1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "representation.resblocks.0.bn1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "representation.resblocks.0.conv2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "representation.resblocks.0.bn2": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "representation.resblocks.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "value_policy.resblocks.0.conv1": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "value_policy.resblocks.0.bn1": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "value_policy.resblocks.0.conv2": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "value_policy.resblocks.0.bn2": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "value_policy.resblocks.0": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "value_policy.conv1x1_values.0": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          16,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 576
+    },
+    "value_policy.bn_values.0": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          16,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 576
+    },
+    "value_policy.fc_values.0.0": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "value_policy.fc_values.0.1": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "value_policy.fc_values.0.3": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          601
+        ]
+      ],
+      "flat_dim": 601
+    },
+    "value_policy.conv1x1_policy": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          16,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 576
+    },
+    "value_policy.bn_policy": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          16,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 576
+    },
+    "value_policy.fc_policy.0": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "value_policy.fc_policy.1": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "value_policy.fc_policy.3": {
+      "phases": [
+        "initial",
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          6
+        ]
+      ],
+      "flat_dim": 6
+    },
+    "projection.layer.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "flat_dim": 1024
+    },
+    "projection.layer.1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "flat_dim": 1024
+    },
+    "projection.layer.3": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "flat_dim": 1024
+    },
+    "projection.layer.4": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "flat_dim": 1024
+    },
+    "projection.layer.6": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "flat_dim": 1024
+    },
+    "projection.layer.7": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "flat_dim": 1024
+    },
+    "projection_head.layer.0": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          256
+        ]
+      ],
+      "flat_dim": 256
+    },
+    "projection_head.layer.1": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          256
+        ]
+      ],
+      "flat_dim": 256
+    },
+    "projection_head.layer.3": {
+      "phases": [
+        "initial"
+      ],
+      "shapes": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "flat_dim": 1024
+    },
+    "dynamics.conv1x1": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          16,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 576
+    },
+    "dynamics.ln": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          16,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 576
+    },
+    "dynamics.conv": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "dynamics.bn": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "dynamics.resblocks.0.conv1": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "dynamics.resblocks.0.bn1": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "dynamics.resblocks.0.conv2": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "dynamics.resblocks.0.bn2": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "dynamics.resblocks.0": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          64,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 2304
+    },
+    "reward.conv1x1_reward": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          16,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 576
+    },
+    "reward.bn_reward": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          16,
+          6,
+          6
+        ]
+      ],
+      "flat_dim": 576
+    },
+    "reward.lstm": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          1,
+          512
+        ],
+        [
+          1,
+          1,
+          512
+        ],
+        [
+          1,
+          1,
+          512
+        ]
+      ],
+      "flat_dim": [
+        512,
+        512,
+        512
+      ]
+    },
+    "reward.bn_reward_sum": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          512
+        ]
+      ],
+      "flat_dim": 512
+    },
+    "reward.fc.0": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "reward.fc.1": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "flat_dim": 32
+    },
+    "reward.fc.3": {
+      "phases": [
+        "recurrent"
+      ],
+      "shapes": [
+        [
+          1,
+          601
+        ]
+      ],
+      "flat_dim": 601
+    }
+  },
+  "ez_named_modules": [
+    [
+      "representation_model",
+      "RepresentationNetwork"
+    ],
+    [
+      "representation_model.downsample_net",
+      "DownSample"
+    ],
+    [
+      "representation_model.downsample_net.conv1",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.bn1",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks1",
+      "ModuleList"
+    ],
+    [
+      "representation_model.downsample_net.resblocks1.0",
+      "ResidualBlock"
+    ],
+    [
+      "representation_model.downsample_net.resblocks1.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks1.0.bn1",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks1.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks1.0.bn2",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.conv2",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.downsample_block",
+      "ResidualBlock"
+    ],
+    [
+      "representation_model.downsample_net.downsample_block.conv1",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.downsample_block.bn1",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.downsample_block.conv2",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.downsample_block.bn2",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks2",
+      "ModuleList"
+    ],
+    [
+      "representation_model.downsample_net.resblocks2.0",
+      "ResidualBlock"
+    ],
+    [
+      "representation_model.downsample_net.resblocks2.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks2.0.bn1",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks2.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks2.0.bn2",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.pooling1",
+      "AvgPool2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks3",
+      "ModuleList"
+    ],
+    [
+      "representation_model.downsample_net.resblocks3.0",
+      "ResidualBlock"
+    ],
+    [
+      "representation_model.downsample_net.resblocks3.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks3.0.bn1",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks3.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "representation_model.downsample_net.resblocks3.0.bn2",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.downsample_net.pooling2",
+      "AvgPool2d"
+    ],
+    [
+      "representation_model.resblocks",
+      "ModuleList"
+    ],
+    [
+      "representation_model.resblocks.0",
+      "ResidualBlock"
+    ],
+    [
+      "representation_model.resblocks.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "representation_model.resblocks.0.bn1",
+      "BatchNorm2d"
+    ],
+    [
+      "representation_model.resblocks.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "representation_model.resblocks.0.bn2",
+      "BatchNorm2d"
+    ],
+    [
+      "dynamics_model",
+      "DynamicsNetwork"
+    ],
+    [
+      "dynamics_model.conv1x1",
+      "Conv2d"
+    ],
+    [
+      "dynamics_model.ln",
+      "LayerNorm"
+    ],
+    [
+      "dynamics_model.conv",
+      "Conv2d"
+    ],
+    [
+      "dynamics_model.bn",
+      "BatchNorm2d"
+    ],
+    [
+      "dynamics_model.resblocks",
+      "ModuleList"
+    ],
+    [
+      "dynamics_model.resblocks.0",
+      "ResidualBlock"
+    ],
+    [
+      "dynamics_model.resblocks.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "dynamics_model.resblocks.0.bn1",
+      "BatchNorm2d"
+    ],
+    [
+      "dynamics_model.resblocks.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "dynamics_model.resblocks.0.bn2",
+      "BatchNorm2d"
+    ],
+    [
+      "reward_prediction_model",
+      "SupportLSTMNetwork"
+    ],
+    [
+      "reward_prediction_model.conv1x1_reward",
+      "Conv2d"
+    ],
+    [
+      "reward_prediction_model.bn_reward",
+      "BatchNorm2d"
+    ],
+    [
+      "reward_prediction_model.lstm",
+      "LSTM"
+    ],
+    [
+      "reward_prediction_model.bn_reward_sum",
+      "BatchNorm1d"
+    ],
+    [
+      "reward_prediction_model.fc",
+      "Sequential"
+    ],
+    [
+      "reward_prediction_model.fc.0",
+      "Linear"
+    ],
+    [
+      "reward_prediction_model.fc.1",
+      "BatchNorm1d"
+    ],
+    [
+      "reward_prediction_model.fc.2",
+      "ELU"
+    ],
+    [
+      "reward_prediction_model.fc.3",
+      "Linear"
+    ],
+    [
+      "reward_prediction_model.fc.4",
+      "Identity"
+    ],
+    [
+      "value_policy_model",
+      "ValuePolicyNetwork"
+    ],
+    [
+      "value_policy_model.resblocks",
+      "ModuleList"
+    ],
+    [
+      "value_policy_model.resblocks.0",
+      "ResidualBlock"
+    ],
+    [
+      "value_policy_model.resblocks.0.conv1",
+      "Conv2d"
+    ],
+    [
+      "value_policy_model.resblocks.0.bn1",
+      "BatchNorm2d"
+    ],
+    [
+      "value_policy_model.resblocks.0.conv2",
+      "Conv2d"
+    ],
+    [
+      "value_policy_model.resblocks.0.bn2",
+      "BatchNorm2d"
+    ],
+    [
+      "value_policy_model.conv1x1_values",
+      "ModuleList"
+    ],
+    [
+      "value_policy_model.conv1x1_values.0",
+      "Conv2d"
+    ],
+    [
+      "value_policy_model.conv1x1_policy",
+      "Conv2d"
+    ],
+    [
+      "value_policy_model.bn_values",
+      "ModuleList"
+    ],
+    [
+      "value_policy_model.bn_values.0",
+      "BatchNorm2d"
+    ],
+    [
+      "value_policy_model.bn_policy",
+      "BatchNorm2d"
+    ],
+    [
+      "value_policy_model.fc_values",
+      "ModuleList"
+    ],
+    [
+      "value_policy_model.fc_values.0",
+      "Sequential"
+    ],
+    [
+      "value_policy_model.fc_values.0.0",
+      "Linear"
+    ],
+    [
+      "value_policy_model.fc_values.0.1",
+      "BatchNorm1d"
+    ],
+    [
+      "value_policy_model.fc_values.0.2",
+      "ELU"
+    ],
+    [
+      "value_policy_model.fc_values.0.3",
+      "Linear"
+    ],
+    [
+      "value_policy_model.fc_values.0.4",
+      "Identity"
+    ],
+    [
+      "value_policy_model.fc_policy",
+      "Sequential"
+    ],
+    [
+      "value_policy_model.fc_policy.0",
+      "Linear"
+    ],
+    [
+      "value_policy_model.fc_policy.1",
+      "BatchNorm1d"
+    ],
+    [
+      "value_policy_model.fc_policy.2",
+      "ELU"
+    ],
+    [
+      "value_policy_model.fc_policy.3",
+      "Linear"
+    ],
+    [
+      "value_policy_model.fc_policy.4",
+      "Identity"
+    ],
+    [
+      "projection_model",
+      "ProjectionNetwork"
+    ],
+    [
+      "projection_model.layer",
+      "Sequential"
+    ],
+    [
+      "projection_model.layer.0",
+      "Linear"
+    ],
+    [
+      "projection_model.layer.1",
+      "BatchNorm1d"
+    ],
+    [
+      "projection_model.layer.2",
+      "ReLU"
+    ],
+    [
+      "projection_model.layer.3",
+      "Linear"
+    ],
+    [
+      "projection_model.layer.4",
+      "BatchNorm1d"
+    ],
+    [
+      "projection_model.layer.5",
+      "ReLU"
+    ],
+    [
+      "projection_model.layer.6",
+      "Linear"
+    ],
+    [
+      "projection_model.layer.7",
+      "BatchNorm1d"
+    ],
+    [
+      "projection_head_model",
+      "ProjectionHeadNetwork"
+    ],
+    [
+      "projection_head_model.layer",
+      "Sequential"
+    ],
+    [
+      "projection_head_model.layer.0",
+      "Linear"
+    ],
+    [
+      "projection_head_model.layer.1",
+      "BatchNorm1d"
+    ],
+    [
+      "projection_head_model.layer.2",
+      "ReLU"
+    ],
+    [
+      "projection_head_model.layer.3",
+      "Linear"
+    ]
+  ],
+  "ddqn_state_dict": {
+    "cnn.0.weight": [
+      32,
+      24,
+      3,
+      3
+    ],
+    "cnn.0.bias": [
+      32
+    ],
+    "cnn.1.weight": [
+      32
+    ],
+    "cnn.1.bias": [
+      32
+    ],
+    "cnn.1.running_mean": [
+      32
+    ],
+    "cnn.1.running_var": [
+      32
+    ],
+    "cnn.1.num_batches_tracked": [],
+    "cnn.3.weight": [
+      64,
+      32,
+      3,
+      3
+    ],
+    "cnn.3.bias": [
+      64
+    ],
+    "cnn.4.weight": [
+      64
+    ],
+    "cnn.4.bias": [
+      64
+    ],
+    "cnn.4.running_mean": [
+      64
+    ],
+    "cnn.4.running_var": [
+      64
+    ],
+    "cnn.4.num_batches_tracked": [],
+    "classifier.0.weight": [
+      512,
+      1024
+    ],
+    "classifier.0.bias": [
+      512
+    ],
+    "classifier.2.weight": [
+      6,
+      512
+    ],
+    "classifier.2.bias": [
+      6
+    ]
+  }
+}

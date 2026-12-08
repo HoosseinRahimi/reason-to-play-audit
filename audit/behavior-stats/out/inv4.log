@@ -1,0 +1,64 @@
+=== 1. Streaming 193 LRM replays ===
+Scanned 193 LRM runs, 550 solved LRM level rows (peak RSS 185.3 MB)
+Copied-reasoning/elaborate runs: 96, action-only/elaborate: 96, other: 1
+
+LRM Copied-Reasoning/Elaborate Run Metadata Summary:
+      short_model  runs  resumed_runs api_budget_vals  max_tokens_vals  total_steps_sum  total_wins_sum  total_losses_sum  input_tok_M  output_tok_M  reasoning_tok_M  cost_usd  wall_active_h  wall_active_med_min  parse_retries  llm_calls  saturated_steps  truncations  wait_actions  reset_actions  crashes  reasoning_chars_total  reasoning_chars_per_step  wait_pct
+DeepSeek V4-Flash    12            11           180.0            16384            10967           120.0              44.0      1828.89          3.05             2.57    202.23         121.09               640.95            172      11780                0         1216           894              2        0                9061347                    826.24      8.15
+  DeepSeek V4-Pro    12             0     180.0,360.0      16384,65536              717            18.0               1.0       100.26          0.29             0.21    163.03          60.51               412.53             52       4917               19          465           292              0        4               10878356                  15172.04     40.73
+    DeepSeek-V3.2    12             0            45.0 8192,16384,32768            12008           138.0              50.0       324.64          6.55             5.79     99.88          49.23               245.72            254      12262               36         2362           784              0        0               15924548                   1326.16      6.53
+     Qwen3.5-122B    12             0            45.0       8192,16384             7041            59.0              44.0       350.47          5.02             4.23    122.38          21.68                89.92             22       8475               33         1187           299              0        0               17078329                   2425.55      4.25
+      Qwen3.5-27B    12             0            45.0 8192,16384,65536             8154            86.0              54.0       349.33          8.70             6.95     93.89          38.16               135.75            102      10370              129         1485           546              1        0               26866478                   3294.88      6.70
+      Qwen3.5-35B    12             0            45.0       8192,16384             5896            47.0              23.0       331.87          2.38             1.81     68.18          15.50                62.92            101       8343               38         1116           136              0        4                8942301                   1516.67      2.31
+     Qwen3.5-397B    12             0            45.0       8192,16384            11913           120.0              59.0       659.84          5.61             4.15    332.42          33.27               195.34             25      11932               17         2039          1290              0        0               11535823                    968.34     10.83
+       Qwen3.5-9B    12             0            45.0  4096,8192,16384                0             0.0               0.0         0.00          0.00             0.00      0.00           6.61                 3.46            163       2067               70          309             7              0        8                5224793                       inf       inf
+
+LRM Action-Only/Elaborate Summary:
+      short_model  runs  steps  out_tok_M  reas_tok_M  cost_usd
+DeepSeek V4-Flash    12  11831      5.193       5.115    63.061
+  DeepSeek V4-Pro    12   8760      8.588       8.516   263.639
+    DeepSeek-V3.2    12  12039      0.079       0.000    61.209
+     Qwen3.5-122B    12  12493      0.076       0.000   163.007
+      Qwen3.5-27B    12  12015      0.074       0.000   125.261
+      Qwen3.5-35B    12  12434      0.084       0.000    91.834
+     Qwen3.5-397B    12  12369      0.083       0.000   240.980
+       Qwen3.5-9B    12   8100      0.057       0.000    47.140
+
+=== 2. Streaming 192 Human replays ===
+Human plays (non-practice, L0-8): 6652, level discovery rows: 1303, PC observed: 711 (peak RSS 506.0 MB)
+Human level total duration (s) median/IQR: 47.013723611831665 [44.10615873 49.49948001]
+Human frames/keydown median/IQR (plays with keydowns>0): 30.333333333333332 [18.16666667 49.66666667]
+
+=== 3. Computing Budget-Sensitivity Discovery EMDs ===
+
+Discovery EMD & Medians Across Budget Definitions:
+            agent  is_lrm  n_disc  EMD_PC_native  EMD_engine_frames  EMD_4frame_equiv  EMD_keydown_vs_nonwait  EMD_episodes_to_win  EMD_game_seconds_20Hz  EMD_real_wall_seconds  EMD_cum_run_steps  med_native_steps  med_frames  med_episodes  med_wall_s  med_out_tokens  med_reas_tokens  med_cost_usd
+             DDQN   False     185          3.390              1.557             1.552                     NaN                0.753                  1.522                    NaN              2.862            1364.0      1364.0           1.0         NaN             NaN              NaN           NaN
+    EfficientZero   False      33          3.245              1.798             1.789                     NaN                1.111                  1.748                    NaN              5.688             427.0       427.0           2.0         NaN             NaN              NaN           NaN
+             EMPA   False      82          0.508              1.327             1.288                     NaN                0.014                  1.128                    NaN              0.841              74.5        74.5           1.0         NaN             NaN              NaN           NaN
+    DeepSeek-V3.2    True      70          0.371              0.162             0.151                   2.101                0.079                  0.150                  3.275              0.679              57.0       226.0           1.0     499.371         33482.5          31383.5         0.444
+  DeepSeek V4-Pro    True      44          0.302              0.339             0.325                   1.877                0.025                  0.313                  4.762              0.268              53.5       212.0           1.0    2075.353         38957.5          28970.0         4.955
+DeepSeek V4-Flash    True      64          0.331              0.157             0.144                   2.059                0.044                  0.143                  5.089              0.537              61.0       242.0           1.0    2771.536         16589.5          12757.5         0.453
+       Qwen3.5-9B    True      12          0.308              0.299             0.288                   1.939                0.078                  0.278                  3.284              0.623              53.5       213.0           1.0     577.535         88968.0          76299.5         0.218
+      Qwen3.5-27B    True      51          0.413              0.098             0.090                   2.125                0.069                  0.092                  3.112              0.733              64.0       252.0           1.0     193.739         43897.0          33326.0         0.717
+      Qwen3.5-35B    True      38          0.398              0.176             0.171                   2.098                0.028                  0.166                  2.735              0.312              68.0       270.0           1.0     267.544         11210.5           7534.5         0.324
+     Qwen3.5-122B    True      38          0.340              0.238             0.224                   2.098                0.034                  0.216                  3.058              0.214              58.0       230.0           1.0     487.322         29558.5          22310.5         0.772
+     Qwen3.5-397B    True      59          0.378              0.101             0.092                   2.076                0.058                  0.091                  3.192              0.583              72.0       286.0           1.0     594.758         25796.0          19097.0         1.225
+
+LRM Rankings (1=closest to human) and Kendall tau vs PC_native:
+  EMD_PC_native             : tau vs PC = +1.000 (p=0.000), top1 = DeepSeek V4-Pro
+  EMD_engine_frames         : tau vs PC = -0.643 (p=0.031), top1 = Qwen3.5-27B
+  EMD_4frame_equiv          : tau vs PC = -0.643 (p=0.031), top1 = Qwen3.5-27B
+  EMD_keydown_vs_nonwait    : tau vs PC = +0.714 (p=0.014), top1 = DeepSeek V4-Pro
+  EMD_episodes_to_win       : tau vs PC = +0.143 (p=0.720), top1 = DeepSeek V4-Pro
+  EMD_real_wall_seconds     : tau vs PC = -0.571 (p=0.061), top1 = Qwen3.5-35B
+  EMD_cum_run_steps         : tau vs PC = +0.286 (p=0.399), top1 = Qwen3.5-122B
+            agent  R_PC_native  R_engine_frames  R_4frame_equiv  R_keydown_vs_nonwait  R_episodes_to_win  R_real_wall_seconds  R_cum_run_steps
+    DeepSeek-V3.2            5                4               4                     7                  8                    5                7
+  DeepSeek V4-Pro            1                8               8                     1                  1                    7                2
+DeepSeek V4-Flash            3                3               3                     3                  4                    8                4
+       Qwen3.5-9B            2                7               7                     2                  7                    6                6
+      Qwen3.5-27B            8                1               1                     8                  6                    3                8
+      Qwen3.5-35B            7                5               5                     5                  2                    1                3
+     Qwen3.5-122B            4                6               6                     6                  3                    2                1
+     Qwen3.5-397B            6                2               2                     4                  5                    4                5

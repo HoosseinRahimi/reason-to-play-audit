@@ -1,0 +1,10 @@
+# data and large intermediates are re-created by ./reproduce.sh
+/data/
+/out/
+/upstream/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.token
+.DS_Store

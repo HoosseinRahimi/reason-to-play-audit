@@ -1,0 +1,16 @@
+subject,job_idx,model,layer,layer_idx,wall_seconds,actual_backend,n_volumes,n_valid_volumes,n_features_main_raw,wb_mean_r_main,wb_mean_r_full
+sub-13,0,qwen35_9b,llm_qwen35_9b__all__main_layer_1,1,548.773,torch_cuda,1470,1378,4096,0.013449,0.019475
+sub-13,1,qwen35_9b,llm_qwen35_9b__all__main_layer_11,11,546.035,torch_cuda,1470,1378,4096,0.034268,0.031376
+sub-13,2,qwen35_9b,llm_qwen35_9b__all__main_layer_16,16,549.558,torch_cuda,1470,1378,4096,0.037283,0.034064
+sub-13,3,qwen35_9b,llm_qwen35_9b__all__main_layer_27,27,554.003,torch_cuda,1470,1378,4096,0.028666,0.025683
+sub-13,0,ez,ez_representation_resblocks_0,3,531.717,torch_cuda,1470,1470,2304,0.001332,0.050477
+sub-13,1,ez,ez_value_policy_fc_values_0_0,5,436.485,torch_cuda,1470,1470,32,-0.000204,0.051259
+sub-13,2,ez,ez_value_policy_fc_policy_0,8,441.063,torch_cuda,1470,1470,32,-0.002248,0.050944
+sub-13,3,ddqn,conv1,0,534.502,torch_cuda,1470,1470,8064,-0.003054,0.051132
+sub-13,0,ddqn,conv2,1,534.662,torch_cuda,1470,1470,16128,-0.002293,0.050773
+sub-13,1,ddqn,fc1,2,526.522,torch_cuda,1470,1470,256,0.000766,0.050893
+sub-13,2,hrr,hrr,0,447.387,torch_cuda,1470,1232,348,0.00132,0.048346
+sub-13,3,base_nuisance_reward,base_nuisance_reward,0,430.29,torch_cuda,1470,1470,13,0.019374,0.053377
+sub-13,0,base_gamestate_summary,base_gamestate_summary,0,483.656,torch_cuda,1470,1470,75,0.020229,0.053343
+sub-13,1,base_sprite_grid,base_sprite_grid,0,514.228,torch_cuda,1470,1470,1638,0.0047,0.049609
+sub-13,2,base_bow_text,base_bow_text,0,513.937,torch_cuda,1470,1470,512,0.00511,0.051115

@@ -1,0 +1,13 @@
+                         agent  n_instances  slots  solved  solve_rate_avail  reached  solve_rate_reached  n_disc  disc_
+0                        Human          192   1728    1303             0.754     1713               0.761    1303       
+1                         DDQN           88    792     225             0.284      472               0.477     225       
+2                EfficientZero           12    108      50             0.463       67               0.746      50       
+3                         EMPA           18    162     104             0.642      162               0.642     104       
+4       deepseek/deepseek-v3.2           12    108      70             0.648       76               0.921      70       
+5     deepseek/deepseek-v4-pro           12    108      44             0.407       49               0.898      44       
+6   deepseek/deepseek-v4-flash           13    117      70             0.598       80               0.875      70       
+7              qwen/qwen3.5-9b           12    108      12             0.111       21               0.571      12       
+8             qwen/qwen3.5-27b           12    108      51             0.472       61               0.836      51       
+9         qwen/qwen3.5-35b-a3b           12    108      38             0.352       48               0.792      38       
+10      qwen/qwen3.5-122b-a10b           12    108      38             0.352       48               0.792      38       
+11      qwen/qwen3.5-397b-a17b           12    108      59             0.546       67               0.881      59       

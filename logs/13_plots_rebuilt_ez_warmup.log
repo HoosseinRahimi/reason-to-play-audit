@@ -1,0 +1,22 @@
+Loaded 3153 raw episode items
+Exclusions ['empa2']: 3153 -> 3153 items
+Computing survival table from raw episodes...
+Survival table: 4527 rows, 1561 won
+
+Plotting discovery_curriculum_combined...
+  EMD vs Human (discovery_steps):
+    DeepSeek V4-Pro           0.3023
+    Qwen3.5-35B               0.3982
+    EMPA                      0.5082
+    EfficientZero             3.2449
+    DDQN                      3.3895
+  EMD vs Human (discovery_steps):
+    DeepSeek V4-Pro           0.3023
+    Qwen3.5-9B                0.3078
+    DeepSeek V4-Flash         0.3306
+    Qwen3.5-122B              0.3405
+    DeepSeek-V3.2             0.3706
+    Qwen3.5-397B              0.3781
+    Qwen3.5-35B               0.3982
+    Qwen3.5-27B               0.4132
+  Saved out/figures_rebuilt_ez_warmup/behavioural_discovery_curriculum_combined.pdf

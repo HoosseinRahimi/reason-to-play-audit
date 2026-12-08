@@ -1,0 +1,382 @@
+{
+  "total_files": 193,
+  "counts_by_condition": {
+    "action-only|elaborate": 96,
+    "copied-reasoning|elaborate": 96,
+    "copied-reasoning|minimal": 1
+  },
+  "meta_values": {
+    "action-only|backend": [
+      "'openrouter'"
+    ],
+    "action-only|rationale_mode": [
+      "'action-only'"
+    ],
+    "action-only|suggestion_level": [
+      "'elaborate'"
+    ],
+    "action-only|advancement_strategy": [
+      "'blocked_curricula'"
+    ],
+    "action-only|temperature": [
+      "0.5"
+    ],
+    "action-only|top_p": [
+      "0.95"
+    ],
+    "action-only|max_tokens": [
+      "16384",
+      "4096"
+    ],
+    "action-only|run_token_budget": [
+      "5000000"
+    ],
+    "action-only|api_budget": [
+      "45.0",
+      "None"
+    ],
+    "action-only|seed": [
+      "0"
+    ],
+    "action-only|max_levels": [
+      "9"
+    ],
+    "action-only|start_level": [
+      "0"
+    ],
+    "copied-reasoning|backend": [
+      "'openrouter'"
+    ],
+    "copied-reasoning|rationale_mode": [
+      "'copied-reasoning'"
+    ],
+    "copied-reasoning|suggestion_level": [
+      "'elaborate'",
+      "'minimal'"
+    ],
+    "copied-reasoning|advancement_strategy": [
+      "'blocked_curricula'"
+    ],
+    "copied-reasoning|temperature": [
+      "0.5"
+    ],
+    "copied-reasoning|top_p": [
+      "0.95"
+    ],
+    "copied-reasoning|max_tokens": [
+      "16384",
+      "32768",
+      "4096",
+      "65536",
+      "8192"
+    ],
+    "copied-reasoning|run_token_budget": [
+      "5000000"
+    ],
+    "copied-reasoning|api_budget": [
+      "180.0",
+      "360.0",
+      "45.0",
+      "None"
+    ],
+    "copied-reasoning|seed": [
+      "0"
+    ],
+    "copied-reasoning|max_levels": [
+      "9"
+    ],
+    "copied-reasoning|start_level": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "system_prompts": {
+    "action-only|elaborate|16384|978e9401a963": {
+      "rationale_mode": "action-only",
+      "suggestion_level": "elaborate",
+      "max_tokens": 16384,
+      "sha256_12": "978e9401a963",
+      "len_chars": 2235,
+      "preview": "# VGDL Game Agent\n\nYou are playing a grid-based video game through a multi-turn conversation. Your goal is to win by discovering the rules through trial and error.\n\n## Mode: action-only\n\nOn every turn you emit just the next action. You do NOT write a rationale. Any reasoning you do lives in the forw"
+    },
+    "copied-reasoning|elaborate|16384|c0a7a034ef7e": {
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "max_tokens": 16384,
+      "sha256_12": "c0a7a034ef7e",
+      "len_chars": 2996,
+      "preview": "# VGDL Game Agent\n\nYou are playing a grid-based video game through a multi-turn conversation. Your goal is to win by discovering the rules through trial and error.\n\n## Mode: copied-reasoning\n\nOn every turn you think through the situation using your native reasoning, then emit only the action. The hi"
+    },
+    "copied-reasoning|elaborate|32768|677975a71ebf": {
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "max_tokens": 32768,
+      "sha256_12": "677975a71ebf",
+      "len_chars": 2996,
+      "preview": "# VGDL Game Agent\n\nYou are playing a grid-based video game through a multi-turn conversation. Your goal is to win by discovering the rules through trial and error.\n\n## Mode: copied-reasoning\n\nOn every turn you think through the situation using your native reasoning, then emit only the action. The hi"
+    },
+    "copied-reasoning|elaborate|8192|2bec1980df52": {
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "max_tokens": 8192,
+      "sha256_12": "2bec1980df52",
+      "len_chars": 2995,
+      "preview": "# VGDL Game Agent\n\nYou are playing a grid-based video game through a multi-turn conversation. Your goal is to win by discovering the rules through trial and error.\n\n## Mode: copied-reasoning\n\nOn every turn you think through the situation using your native reasoning, then emit only the action. The hi"
+    },
+    "copied-reasoning|minimal|16384|3006c617cde4": {
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "minimal",
+      "max_tokens": 16384,
+      "sha256_12": "3006c617cde4",
+      "len_chars": 177,
+      "preview": "Respond with valid JSON only:\n```json\n{\"action\": \"<up|down|left|right|action|wait>\"}\n```\n\nYour hidden reasoning is captured automatically and shown back to you on future turns.\n"
+    },
+    "copied-reasoning|elaborate|65536|df43a2c5e42f": {
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "max_tokens": 65536,
+      "sha256_12": "df43a2c5e42f",
+      "len_chars": 2996,
+      "preview": "# VGDL Game Agent\n\nYou are playing a grid-based video game through a multi-turn conversation. Your goal is to win by discovering the rules through trial and error.\n\n## Mode: copied-reasoning\n\nOn every turn you think through the situation using your native reasoning, then emit only the action. The hi"
+    },
+    "action-only|elaborate|4096|97d022fc104c": {
+      "rationale_mode": "action-only",
+      "suggestion_level": "elaborate",
+      "max_tokens": 4096,
+      "sha256_12": "97d022fc104c",
+      "len_chars": 2071,
+      "preview": "# VGDL Game Agent\n\nYou are playing a grid-based video game through a multi-turn conversation. Your goal is to win by discovering the rules through trial and error.\n\n## Mode: action-only\n\nOn every turn you emit just the next action. You do NOT write a rationale. Any reasoning you do lives in the forw"
+    },
+    "action-only|elaborate|4096|c64067164053": {
+      "rationale_mode": "action-only",
+      "suggestion_level": "elaborate",
+      "max_tokens": 4096,
+      "sha256_12": "c64067164053",
+      "len_chars": 1755,
+      "preview": "# VGDL Game Agent\n\nYou are playing a grid-based video game through a multi-turn conversation. Your goal is to win by discovering the rules through trial and error.\n\n## Mode: action-only\n\nOn every turn you emit just the next action. You do NOT write a rationale. Any reasoning you do lives in the forw"
+    },
+    "copied-reasoning|elaborate|4096|5bc14a2b5df0": {
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "max_tokens": 4096,
+      "sha256_12": "5bc14a2b5df0",
+      "len_chars": 2257,
+      "preview": "# VGDL Game Agent\n\nYou are playing a grid-based video game through a multi-turn conversation. Your goal is to win by discovering the rules through trial and error.\n\n## Mode: copied-reasoning\n\nOn every turn you think through the situation using your native reasoning, then emit only the action. The hi"
+    }
+  },
+  "commands_sample": {
+    "action-only": [
+      "deepseek/deepseek-v3.2/avoidGeorge_vgfmri4: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=avoidGeorge_vgfmri4 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=action-only harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0",
+      "deepseek/deepseek-v3.2/bait_vgfmri3: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=bait_vgfmri3 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=action-only harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0",
+      "deepseek/deepseek-v3.2/bait_vgfmri4: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=bait_vgfmri4 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=action-only harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0",
+      "deepseek/deepseek-v3.2/chase_vgfmri3: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=chase_vgfmri3 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=action-only harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0",
+      "deepseek/deepseek-v3.2/chase_vgfmri4: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=chase_vgfmri4 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=action-only harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0"
+    ],
+    "copied-reasoning": [
+      "deepseek/deepseek-v3.2/avoidGeorge_vgfmri4: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=avoidGeorge_vgfmri4 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=copied-reasoning harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0",
+      "deepseek/deepseek-v3.2/bait_vgfmri3: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=bait_vgfmri3 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=copied-reasoning harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0",
+      "deepseek/deepseek-v3.2/bait_vgfmri4: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=False game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=4 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=bait_vgfmri4 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=copied-reasoning harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0",
+      "deepseek/deepseek-v3.2/chase_vgfmri3: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=chase_vgfmri3 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=copied-reasoning harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0",
+      "deepseek/deepseek-v3.2/chase_vgfmri4: <HOME>/llm-vgdl/src/llm_eval/generative_gameplay/run.py exp_db.enabled=True game.advancement.consecutive_wins_required=2 game.advancement.max_consecutive_losses=7 game.advancement.strategy=blocked_curricula game.advancement.total_frame_budget=4500 game.game=chase_vgfmri4 game.idle_frames=3 game.max_levels=9 harness.context_usage_fraction=0.3 harness.rationale_mode=copied-reasoning harness.suggestion_level=elaborate llm.api_budget=45 llm.backend=openrouter llm.max_tokens=16384 llm.model=deepseek/deepseek-v3.2 logging.wandb_project=llm-vgdl seed=0"
+    ]
+  },
+  "git_hashes_by_mode": {
+    "action-only": [
+      "0403f7b1daadbf76e741151e9cbeb3ec13ba31bc",
+      "6b788bedbcaf344015d6affc3247e7f192037699",
+      "834c4483b59965fe977c8bb96b7f86ecdf0e2e00",
+      "9d4b1f8dcd267e320a29bf77e850b2839c47ab97",
+      "c2a0b74223af7571c2e30361e7d9f2f278d9ebd6"
+    ],
+    "copied-reasoning": [
+      "01c3d34499a08ac4b301509c656e0056de4f3433",
+      "2c8c42616e67b4d75add7a79b9097e39b4b23514",
+      "3bd3c89be8266f0a37d788261a17e7b6c61d9a2d",
+      "845ce3a5fbba8688d85285dd07eae2c694ae385b",
+      "97b115843b8ecd3a040674c61cc39901a9d76fdc",
+      "9aa61cb46f76c664396e57619df3ea380d7e11bc",
+      "bb01d258338e412f65d6c3d812675729b88eb67c",
+      "c2a0b74223af7571c2e30361e7d9f2f278d9ebd6",
+      "ce8e3e612c553cfa19f8675bf36d5cffe30f5379",
+      "de0691ffe13a36d282d8dd2bf3f1f296e0e6a1fe"
+    ]
+  },
+  "crash_summary": [
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "game": "bait_vgfmri3",
+      "rationale_mode": "action-only",
+      "suggestion_level": "elaborate",
+      "crash_reason": "api_budget_exhausted",
+      "n_decisions": 878,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "game": "bait_vgfmri3",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 738,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "game": "chase_vgfmri3",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "api_budget_exhausted",
+      "n_decisions": 680,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "game": "helper_vgfmri3",
+      "rationale_mode": "action-only",
+      "suggestion_level": "elaborate",
+      "crash_reason": "api_budget_exhausted",
+      "n_decisions": 1034,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "game": "helper_vgfmri4",
+      "rationale_mode": "action-only",
+      "suggestion_level": "elaborate",
+      "crash_reason": "api_budget_exhausted",
+      "n_decisions": 897,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "game": "helper_vgfmri4",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "api_budget_exhausted",
+      "n_decisions": 552,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "game": "zelda_vgfmri4",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 1,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "game": "avoidGeorge_vgfmri4",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 235,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "game": "lemmings_vgfmri3",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 447,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "game": "lemmings_vgfmri4",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "parse_retry_budget_exhausted",
+      "n_decisions": 475,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "game": "zelda_vgfmri3",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 317,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-9b",
+      "game": "avoidGeorge_vgfmri4",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 107,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-9b",
+      "game": "bait_vgfmri3",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 162,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-9b",
+      "game": "chase_vgfmri4",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 659,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-9b",
+      "game": "helper_vgfmri3",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 51,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-9b",
+      "game": "helper_vgfmri4",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 10,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-9b",
+      "game": "lemmings_vgfmri3",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 23,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-9b",
+      "game": "lemmings_vgfmri4",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "parse_retry_budget_exhausted",
+      "n_decisions": 446,
+      "total_cost_meta": NaN
+    },
+    {
+      "model": "qwen/qwen3.5-9b",
+      "game": "zelda_vgfmri3",
+      "rationale_mode": "copied-reasoning",
+      "suggestion_level": "elaborate",
+      "crash_reason": "consecutive_saturated_retries_exceeded",
+      "n_decisions": 25,
+      "total_cost_meta": NaN
+    }
+  ]
+}

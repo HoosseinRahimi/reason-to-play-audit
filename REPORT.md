@@ -1,0 +1,205 @@
+# Reproduction & Deep Audit of arXiv 2605.08019 ("Reason to Play")
+
+Verdict (assigned): falsified.  
+
+> **Verdict in one line:** the paper's main behavioural ordering (LRMs closer to humans than deep RL) reproduces, but its DeepSeek V4-Flash number (discovery EMD `0.65`) comes from a data-export defect in the released CSV: rebuilt from the raw gameplay traces it is **`0.33`**. Four further headline claims are unsupported or weaker than stated (table below), and two descriptive statements are falsified ("uniform collapse", "holding the evaluation protocol constant").
+
+Answer on what we ran: **partly verified, partly falsified.** From the released raw gameplay traces, the main ordering (LRMs closer to humans than DDQN/EfficientZero) reproduces (16/16 Holm-corrected comparisons `p < 0.001`); the DeepSeek V4-Flash discovery EMD of `0.65` does not (`0.331` rebuilt from the raw traces; the released CSV doubles pre-resume levels).  
+Is this the paper's own set-up: partly. Same pinned code (`botcs/reason-to-play-src@d94b686`) and pinned released data (`csbotos/reason-to-play@0c674c3`), episodes rebuilt from the raw traces on CPU; the paper's LRM API runs, RL training and full fMRI pipeline were **not** re-run (see "NOT TESTED" in §6).  
+What changes the answer: the V4-Flash verdict rests on the raw traces versus the released CSV (matched code, data and metric; comparison in `FALSIFICATION.md`); the V4-Pro rank and the "most LRMs beat EMPA" claim depend on the metric and step-clock choice (rank interval `[1, 7]`, 0/8 Holm-significant).  
+Script that shows the problem: `scripts/check_lrm_steps.py`
+
+Secondary finding, verdict for the behavioural ordering (LRMs closer to humans than deep RL on the paper's metric): verified (details in the table below).
+
+Open dataset with the corrected episode tables, summaries and baselines: [Neurips-2026-MLIntern-Repro/reason-to-play-2605.08019-corrected-episodes](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/reason-to-play-2605.08019-corrected-episodes). Agent trace of this study: [Neurips-2026-MLIntern-Repro/repro-2605.08019-reason-to-play-trace](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/repro-2605.08019-reason-to-play-trace).
+
+![Hero figure. Left: V4-Flash discovery steps per level in the released CSV vs. the raw traces; levels before the checkpoint-resume level are doubled. Right: discovery EMD to humans, paper/released CSV vs. rebuilt from traces, with 95% CIs; V4-Flash moves from 0.65 to 0.33.](figures/hero_v4flash.png)
+
+*Figure: left, released-CSV vs. raw-trace discovery steps for V4-Flash (levels before the resume point are doubled in the CSV; each point is one solved level, 64 in total, and the legend `n` counts the solved levels in each position relative to the checkpoint-resume level: 37 before, 10 at, 11 after, 6 in the one run that was never resumed; 33 of the 37 pre-resume levels are exactly 2×); right, discovery EMD to humans per agent, paper/released value vs. value rebuilt from traces (lower = more human-like; 95% cluster-bootstrap CIs). Data: [`results/v4_flash_level_comparison.csv`](results/v4_flash_level_comparison.csv), [`results/released/`](results/released/), [`results/rebuilt/`](results/rebuilt/); script: [`scripts/plot_hero.py`](scripts/plot_hero.py).*
+
+### What holds / what doesn't
+
+| Claim | Result | Evidence |
+|---|---|---|
+| LRMs are closer to humans than DDQN / EfficientZero (behavioural ordering) | **Verified** on the paper's metric: 16/16 Holm-corrected comparisons `p < 0.001`. Under failure-aware metrics 7/8 LRMs are still closer than EfficientZero in point estimates (Qwen-9B, which solves 11% of levels, is not); only 6/8 vs DDQN and 2/8 vs EfficientZero are Holm-significant there | [`results/rebuilt/bootstrap_diff.csv`](results/rebuilt/bootstrap_diff.csv), [`audit/AUDIT_REPORT.md`](audit/AUDIT_REPORT.md) |
+| DeepSeek V4-Flash is the least human-like LRM (EMD `0.65`) | **Falsified:** the released CSV doubles pre-resume levels and merges episodes; from raw traces EMD is `0.331` (3rd of 8) | [`FALSIFICATION.md`](FALSIFICATION.md), [`scripts/check_lrm_steps.py`](scripts/check_lrm_steps.py), [`figures/v4_flash_released_vs_trace.png`](figures/v4_flash_released_vs_trace.png) |
+| DeepSeek V4-Pro is the most human-like LRM | **Not robust:** rank 1 on the paper's metric, but 95% rank interval `[1, 7]`; ranked 8/8 when step clocks are matched; loses #1 if Chase, Lemmings or Plaque Attack is dropped | [`audit/behavior-stats/out/inv5_bootstrap_ranks.csv`](audit/behavior-stats/out/inv5_bootstrap_ranks.csv), [`audit/behavior-stats/out/inv6_leave_one_game_out.csv`](audit/behavior-stats/out/inv6_leave_one_game_out.csv) |
+| "Most LRMs" are more human-like than the symbolic EMPA agent | **Not supported:** 8/8 point estimates are lower, but 0/8 are significant after Holm correction; on failure-aware metrics EMPA beats 6/8 LRMs | [`results/rebuilt/bootstrap_diff.csv`](results/rebuilt/bootstrap_diff.csv), [`audit/AUDIT_REPORT.md`](audit/AUDIT_REPORT.md) |
+| LRM representations predict brain activity "an order of magnitude better" than RL agents (abstract, §4.1) | **Smaller than it looks:** the prediction advantage reproduces, but a 75-number game-state summary with no neural network beats EfficientZero/DDQN by 5–12× on the paper's metric; Qwen-9B keeps about 2× over it (n = 21). The paper itself calls the encoding "representational alignment" (§4.2), so reading it as evidence of human-like cognition goes beyond the data | [`audit/refit/FINDINGS.md`](audit/refit/FINDINGS.md), [§5 below](#5-fmri-re-fit-with-simple-baselines-modal-gpu) |
+| Reasoning ablation isolates the effect of reasoning ("one variable", "uniform collapse") | **Confounded:** 7 variables differ; V4 models still generated reasoning tokens on 19–26% of `action-only` steps; the "uniform collapse" description is falsified (Qwen-9B improves). The causal claim is unsupported | [`audit/ablation-claims/FINDINGS.md`](audit/ablation-claims/FINDINGS.md), [`FALSIFICATION.md`](FALSIFICATION.md) |
+
+### How to run
+
+```bash
+# Local-only dry run (~1 s; no download, no install, no network, no paid work): checks the pipeline files and that every script parses
+DRY_RUN=1 ./reproduce.sh
+
+# Locally, from this folder: ~20 s smoke test (saved CSVs, V4-Flash figure), or the full rebuild (~1.5 GB download, ~65 min on 2 vCPU)
+SMOKE=1 ./reproduce.sh      # quick check
+./reproduce.sh              # everything
+
+# On Modal CPU (no GPU): one container, 8 cores / 32 GiB, ~26 min, ~$0.28. Needs `pip install modal && modal setup`
+modal run modal_app.py
+```
+
+Details, resource overrides and the verified Modal re-run: [§6](#6-reproducibility-not-tested-items--follow-ups), [`modal_run/VERIFY.md`](modal_run/VERIFY.md).
+
+**Corrected Figure-3-style curriculum plot** (rebuilt from raw traces; upstream plotting code; PDF: [`figures/discovery_curriculum_combined_rebuilt.pdf`](figures/discovery_curriculum_combined_rebuilt.pdf)):
+
+![Corrected curriculum plot: learning-efficiency densities, EMD-vs-human insets and capability curves for all agents, rebuilt from traces.](figures/discovery_curriculum_combined_rebuilt.png)
+
+---
+
+## Full summary
+
+**Verdict: FALSIFIED (partial, precisely scoped):** Table S0 / §3.1 DeepSeek V4-Flash results come from a data-export defect (`0.65` &rarr; **`0.331`** from raw traces); the paper's main behavioural ordering (LRMs vs. deep RL) is **verified** on the paper's metric. Two secondary descriptive claims ("dramatic and uniform collapse" without reasoning; "holding the evaluation protocol constant") are also **falsified**. Figure S23's V4-Flash point is probably affected too, but we could not verify that (S23 uses an EMD variant we could not reproduce).  
+**Script that shows the problem:** [`scripts/check_lrm_steps.py`](scripts/check_lrm_steps.py) *(secondary falsifications: [`audit/ablation-claims/ablation_metrics.py`](audit/ablation-claims/ablation_metrics.py), [`audit/ablation-claims/audit_lrm_replays.py`](audit/ablation-claims/audit_lrm_replays.py), [`audit/numerics/06_extract_pdf_figure_coords.py`](audit/numerics/06_extract_pdf_figure_coords.py))*  
+**Answer on what we ran:** Rebuilt the episode table from all released gameplay traces (`csbotos/reason-to-play@0c674c3`), audited all 193 LRM / 192 human / 88 DDQN (runs in one history file) / 12 EZ / 18 EMPA traces, ran cluster-bootstrap statistical reanalysis (`B=2,000`), and audited released EZ/DDQN checkpoints and the released master encoding table (downloaded by the audit extras; not copied here) at the results level.  
+**Is this the paper's own set-up:** Trace-level and results-level audit using pinned upstream code (`botcs/reason-to-play-src@d94b686`) and data (`0c674c3`); live LRM API runs, RL training, and the full raw-BOLD fMRI re-fit was not run (a partial Modal re-fit was: one-subject pilot plus game-state baselines for 21 subjects, see §5).  
+**What changes the answer:** Fixing the V4-Flash export bug moves V4-Flash from 8/8 to **3/8** (`0.331`); cluster CIs and failure-aware metrics render LRM vs. EMPA **inconclusive** and V4-Pro's #1 rank **not robust**; the reasoning ablation is confounded across 7 variables and V4 models kept generating hidden reasoning tokens in `action-only`; the brain-alignment advantage over RL agents is mostly matched by a simple game-state summary.
+
+- **Paper:** *Reason to Play: Behavioral and Brain Alignment Between Frontier LRMs and Human Game Learners* ([arXiv:2605.08019v1](https://arxiv.org/abs/2605.08019), 8 May 2026)
+- **Interactive summary:** [`index.html`](index.html) · **Falsification dossier:** [`FALSIFICATION.md`](FALSIFICATION.md) · **Full consolidated audit:** [`audit/AUDIT_REPORT.md`](audit/AUDIT_REPORT.md)
+- **Agent Trace Dataset:** https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/repro-2605.08019-reason-to-play-trace
+
+---
+
+## 1. Claim Verification Matrix (Key Findings)
+
+Authoritative statuses follow the consolidated lead report ([`audit/AUDIT_REPORT.md`](audit/AUDIT_REPORT.md)). Rows marked **`[lead-checked]`** were independently re-verified by the lead against the paper text or primary files; all other rows were produced by audit scripts under [`audit/`](audit/).
+
+| ID | Claim (paper) | Source | Original | Reproduced / Observed | Status | Evidence |
+|---|---|---|---|---|---|---|
+| **B1** | Every LRM discovery EMD closer to humans than DDQN/EZ | §3.1, Fig 3 | LRMs 0.28–0.65; DDQN 3.07; EZ 3.22 | Traces: LRMs 0.30–0.41; DDQN 3.39; EZ 3.25 (16/16 Holm $p<0.001$). Failure-aware: 7/8 in point estimates (Qwen-9B 0.98 vs EZ 0.96) | **VERIFIED** (paper metric); **METHODOLOGICAL LIMITATION** (failure-aware) | [`results/rebuilt/bootstrap_diff.csv`](results/rebuilt/bootstrap_diff.csv); [`audit/behavior-stats/out/inv5_metrics_summary.csv`](audit/behavior-stats/out/inv5_metrics_summary.csv) |
+| **B2** | 7/8 LRMs beat EMPA (`0.49`) | §3.1 | 7/8 | 8/8 point estimates below EMPA (`0.508`); **0/8** significant after Holm; failure-aware: EMPA beats 6/8 | **INCONCLUSIVE** (not supported) | [`audit/behavior-stats/out/inv6_pairwise_holm.csv`](audit/behavior-stats/out/inv6_pairwise_holm.csv) |
+| **B3** | V4-Flash discovery EMD `0.65`, least human-like | §3.1, Fig 3, S7, S0a | `0.65` | **`0.331 [0.14, 0.77]`** from traces (3rd best); paper cells come from defective CSV (2× pre-resume steps + merged attempts) | **FALSIFIED** `[lead-checked]` | [`scripts/check_lrm_steps.py`](scripts/check_lrm_steps.py); [`scripts/check_audit_claims.py`](scripts/check_audit_claims.py) |
+| **B4** | V4-Flash defect limited to Table S0 | — | — | Also hits §3.2 exec EMD (`0.96`&rarr;`0.63`), Fig S5 (`60`&rarr;`59%`), S9, S11. **Fig S23 not verified:** it plots V4-Flash at `x = 0.646`, i.e. EMD `0.549` under `1/(1+EMD)`, not the Fig 3 value `0.647` (`x = 0.607`); other S23 points also differ from their Fig 3 EMDs, so its EMD variant is unreproduced. With the rebuilt `0.331` the point would be at `0.751` (illustration only) | **FALSIFIED** (spread to §3.2, S5, S9, S11); S23 **UNVERIFIED** | [`audit/numerics/06b_s23_implied_emd.py`](audit/numerics/06b_s23_implied_emd.py) (+ [`.log`](audit/numerics/06b_s23_implied_emd.log)); [`audit/numerics/06_extract_pdf_figure_coords.py`](audit/numerics/06_extract_pdf_figure_coords.py); [`audit/numerics/05_audit_paper_sweep.log`](audit/numerics/05_audit_paper_sweep.log) |
+| **B6** | V4-Pro most human-like LRM | §3.1, Fig 3 | rank 1 | Rank 1 (95% rank CI `[1, 7]`); drops to **8/8** with matched engine frames ($\tau=-0.64$), **7/8** uncensored | **INCONCLUSIVE** (not robust) | [`audit/behavior-stats/out/inv5_bootstrap_ranks.csv`](audit/behavior-stats/out/inv5_bootstrap_ranks.csv); [`audit/behavior-stats/out/inv6_leave_one_game_out.csv`](audit/behavior-stats/out/inv6_leave_one_game_out.csv) |
+| **N4–N5** | Table S0a solve rates & EZ/Human baselines | Table S0a p.31 | 9B 50%, Pro 85%, EZ 80%, Hum 76% | Undisclosed reached-only macro-7, uncensored, levels >8 kept (EZ warmup 9–12, Human `vgfmri3` 9–11); Pro 85% &rarr; 37–41% on levels 0–8 (available-level denominator) | **REPORTING ERROR** | [`audit/numerics/solve_rates_all_definitions.csv`](audit/numerics/solve_rates_all_definitions.csv) |
+| **N15** | Evaluation protocol held constant across LRMs ("holding the evaluation protocol constant") | §2 p.3 | constant | `max_tokens` $\in$ {4k..65k}; `api_budget` $\in$ {$45..$360, None}; 9 git hashes; 12/12 Qwen-9B and 11/12 V4-Pro runs never completed; 11/12 V4-Flash resumed | **FALSIFIED** (descriptive) `[lead-checked]` | [`audit/ablation-claims/lrm_runs_summary.csv`](audit/ablation-claims/lrm_runs_summary.csv) |
+| **A1–A2** | Action-only differs in 1 var & disables thinking | §2.4, C.4 | 1 var; 0 reas | 7 vars differ; V4-Flash (`5.1M`) & V4-Pro (`11.4M`) generated reasoning tokens on 19–26% of action-only steps | **METHODOLOGICAL LIMITATION** / **REPORTING ERROR** `[lead-checked]` | [`audit/ablation-claims/FINDINGS.md`](audit/ablation-claims/FINDINGS.md); [`audit/ablation-claims/lrm_runs_summary.csv`](audit/ablation-claims/lrm_runs_summary.csv) |
+| **A3** | "Dramatic and uniform collapse" without reasoning | C.4, Fig S16 | uniform | Qwen-9B *improves* (`11.1%`&rarr;`15.7%`); `action-only >= copied-reasoning` on 31/96 model×game pairs | **FALSIFIED** | [`audit/ablation-claims/ablation_metrics.csv`](audit/ablation-claims/ablation_metrics.csv) |
+| **E1–E3** | EZ binary sprite input, 12-level schedule, per-game Hyperband | B.4 p.18 | binary, 12 lvls, tuned | Released training logs (in the dataset, not copied here) show RGB `[3,96,96]`, 13 levels `[9..12,0..8]`, identical hparams; 0 `vgfmri3` EZ & 11/12 DDQN ckpts missing | **REPORTING ERROR / NOT REPRODUCIBLE** `[lead-checked]` | [`audit/neural-ez/ez_ddqn_architecture.json`](audit/neural-ez/ez_ddqn_architecture.json) |
+| **R1, R6–R7** | LRM encoding $r \approx 0.07\text{--}0.10$ vs RL $< 0.015$, "an order of magnitude better" | Abstract, §4.1, Fig 5 | as stated | Visual 0.041–0.072, Early Visual 0.060–0.103 (`EZ < 0.015`); test-leakage layer selection, no noise ceiling/baselines, passive pass | **VERIFIED** (CSV predictive); **METHODOLOGICAL LIMITATION** (interpretation) | [`audit/neural-ez/headline_group_scores.csv`](audit/neural-ez/headline_group_scores.csv); [`audit/neural-ez/layer_selection_sensitivity.csv`](audit/neural-ez/layer_selection_sensitivity.csv) |
+| **M2, A6** | fMRI results reproduce from raw BOLD; 2×2 reasoning factorial | §2.4, §4 | — | M2: one-subject Modal pilot reproduces the authors' per-ROI scores (Qwen-9B r = 0.993–0.997); the full 21-subject × 52-layer re-fit was not run. A6: 2×2 designed, not run | **VERIFIED** (M2, 1 subject) / **NOT TESTED** (M2 full, A6) | [`audit/refit/results/pilot_vs_master.csv`](audit/refit/results/pilot_vs_master.csv); [`audit/ablation-claims/factorial_cost_estimates.csv`](audit/ablation-claims/factorial_cost_estimates.csv) |
+
+---
+
+## 2. Corrected Numbers (Paper vs. Released CSV vs. Rebuilt from Traces)
+
+Primary condition (`PC`): blocked-curriculum censoring ON (2 consecutive wins), LRM = `copied-reasoning/elaborate`, empirical `wasserstein_distance` on `log1p(discovery_steps)`, 2,000 cluster bootstrap resamples ([`results/rebuilt/`](results/rebuilt/), [`results/released/`](results/released/)). The intervals in this table come from `analyze.py`; the §3 table uses the separate cluster bootstrap of the statistics audit (`audit/behavior-stats/`), so interval ends differ in the second decimal (e.g. V4-Pro `[0.13, 0.63]` here vs `[0.13, 0.64]` there).
+
+| Agent | Paper EMD (§3.1) | Released CSV EMD (95% CI) | Rebuilt EMD (95% CI) | Rebuilt Solve Rate (Avail.) | Exec Median (Paper / Rebuilt) |
+|---|---|---|---|---|---|
+| **Human** | — | — (`n=711`) | — (`n=711`) | `1303/1728` (75.4%) | `32` / `32 (23–47)` |
+| **DDQN** | `3.07` | `3.065 [2.71, 3.47]` (`n=155`) | **`3.390 [3.01, 3.82]`** (`n=185`) | `294/792` (37.1%; sampled `225/792`) | `189` / `189` |
+| **EfficientZero (+warmup)** | `3.22` | `3.223 [2.32, 4.63]` (`n=33`) | `3.245 [2.33, 4.65]` (`n=33`) | `50/99` (50.5%, 11 cohorts) | `40` / `39` *(no warm: `2.386`)* |
+| **EMPA (EMPA1)** | `0.49` | `0.487 [0.31, 0.78]` (`n=82`) | `0.508 [0.31, 0.84]` (`n=82`) | `104/162` (64.2%) | `34` / `34` |
+| **DeepSeek V4-Pro** | `0.28` | `0.281 [0.13, 0.57]` (`n=44`) | `0.302 [0.13, 0.63]` (`n=44`) | `44/108` (40.7%) | `45–88` / `45.0` |
+| **DeepSeek V4-Flash** | **`0.65`** | **`0.647 [0.35, 1.05]`** (`n=70`) | **`0.331 [0.14, 0.77]`** (`n=64`) | `64/108` (59.3%; rel `70/117`) | `45–88` / `57.0` *(rel `64.5`)* |
+| **DeepSeek-V3.2** | `< 0.49` | `0.349 [0.17, 0.73]` (`n=70`) | `0.371 [0.17, 0.77]` (`n=70`) | `70/108` (64.8%) | `45–88` / `51.0` |
+| **Qwen3.5-9B** | `< 0.49` | `0.286 [0.19, 0.66]` (`n=12`) | `0.308 [0.19, 0.71]` (`n=12`) | `12/108` (11.1%) | `45–88` / `44.5` (`n=8`) |
+| **Qwen3.5-27B** | `< 0.49` | `0.392 [0.18, 0.74]` (`n=51`) | `0.413 [0.18, 0.81]` (`n=51`) | `51/108` (47.2%) | `45–88` / `50.0` |
+| **Qwen3.5-35B-A3B** | `< 0.49` | `0.377 [0.19, 0.70]` (`n=38`) | `0.398 [0.19, 0.75]` (`n=38`) | `38/108` (35.2%) | `45–88` / `63.0` |
+| **Qwen3.5-122B-A10B** | `< 0.49` | `0.319 [0.14, 0.73]` (`n=38`) | `0.340 [0.14, 0.78]` (`n=38`) | `38/108` (35.2%) | `45–88` / `53.0` |
+| **Qwen3.5-397B-A17B** | `< 0.49` | `0.356 [0.16, 0.69]` (`n=59`) | `0.378 [0.16, 0.74]` (`n=59`) | `59/108` (54.6%) | `45–88` / `51.0` |
+
+---
+
+## 3. Statistical Reanalysis (`audit/AUDIT_REPORT.md` §5)
+
+Cluster bootstrap with `B = 2,000` (clusters: 32 Human subjects, 88 DDQN runs, 18 EMPA `(game, cohort, trial)` instances, 12/11 LRM/EZ game-cohorts; full table in [`audit/behavior-stats/FINDINGS.md`](audit/behavior-stats/FINDINGS.md) §2). Note: an earlier clustering bug in `analyze.py` grouped EMPA by 3 trial IDs instead of 18 instances (point estimates unchanged; proper 18-instance EMPA CI is `[0.22, 0.95]`).
+
+| Agent | EMD (paper metric, traces) | EMD, failure-aware (cap 1,125) | `P(win <= 1,125)` |
+|---|---|---|---|
+| **Human** | — | — | `0.41` |
+| **V4-Pro** | `0.30 [0.13, 0.64]` | `0.13 [0.09, 0.76]` | `0.41` |
+| **Qwen-27B** | `0.41` | `0.24` | `0.47` |
+| **EMPA** | `0.51 [0.22, 0.95]` | `0.24 [0.13, 0.77]` | `0.51` |
+| **Qwen-122B / 35B / 397B** | `0.34 / 0.40 / 0.38` | `0.31 / 0.31 / 0.42` | `0.35 / 0.35 / 0.55` |
+| **V4-Flash** | `0.33` | `0.53` | `0.59` |
+| **V3.2** | `0.37` | `0.68` | `0.65` |
+| **EZ (+warm-up)** | `3.25` | `0.96` | `0.19` |
+| **Qwen-9B** | `0.31` | `0.98` | `0.11` |
+| **DDQN** | `3.39` | `1.17` | `0.11` |
+
+- **Rank instability:** LRM rankings invert or correlate negatively across metrics ($\tau \in [-0.64, -0.14]$ vs. paper metric); **0/28** LRM–LRM pairs differ significantly.
+- **Leave-one-out & weighting:** Leave-one-game-out keeps 8/8 LRMs below EMPA on point estimates (changing #1 when `chase`, `lemmings`, or `plaqueattack` is dropped); leave-one-participant-out leaves orderings unchanged. Subject-equal human weighting shifts EMDs by `~0.05` (orderings unchanged); dropping zero-keypress episodes lowers EMDs by `~0.10–0.13`.
+
+---
+
+## 4. Other Falsified Statements, Reporting Errors & Limitations
+
+- **Other falsified statements ([`FALSIFICATION.md`](FALSIFICATION.md)):**
+  - *"Dramatic and uniform collapse"* in `action-only` (C.4): Qwen-9B *improves* (`11.1%`&rarr;`15.7%`; `27.8%` in unreleased `prompted-rationale`), and `action-only >= copied-reasoning` on **31/96** model×game pairs.
+  - *"holding the evaluation protocol constant"* (§2): `max_tokens`, `api_budget`, git hashes, resumes (11/12 V4-Flash), and early stops (12/12 Qwen-9B and 11/12 V4-Pro runs never completed; 8 and 4 of them with a recorded crash reason) varied widely.
+  - **Not verified, Figure S23** (p. 38): V4-Flash is plotted at `x = 0.646` (implied EMD `0.549`, not the Fig 3 value `0.647`). S23 uses an EMD variant we could not reproduce, so we cannot say whether it inherits the export defect. It is the leftmost LRM there, which would fit an inflated value; with the rebuilt `0.331` it would sit at `x = 0.751` (illustration, not a verified correction).
+- **Reporting errors:**
+  - **Human lowest solve rate (`N2` `[lead-checked text]`):** §3 states `49%` on Plaque Attack; actual Plaque Attack is `88.9%` (`88/99`), lowest is Chase (`50.7%`).
+  - **Table S0a/S0b definitions (`N4`–`N8`):** Table S0a uses undisclosed reached-only macro-7 averages with levels >8 included; Table S0b (`1,857` pairs, Bait `312`) includes `vgfmri3` levels 9–11 (`144` cells) despite captioning "9 levels"; `"EMPA 2.0"` (`54%/312`) is unreleased (`NOT REPRODUCIBLE`).
+  - **DDQN & execution (`N7`, `N9`, `N16`):** Paper `3.07` / `28%` uses a 32,818-ep W&B sample (full history 170,546 eps gives `3.39` / `37%`); the released upstream player script advances only at 100k updates (no mastery check) and data cover `vgfmri4` only; execution upper bound `88` is not reproduced (`44.5–63`).
+  - **Plot/pipeline mismatches (`N10`–`N14`):** EMD is empirical `W1` on `log1p` (not KDEs); Fig S8's $10^0$ spike comes from clamping 281 zero-keypress episodes (`0 -> 1`); Fig S10/S11 labels multiply levels by `100` (`plots.py:224`); B.1 says 4 games while code uses 12 cohorts; `fix_censoring()` (`plots.py:589`) converts KM into $P(\text{win} \le t)$ (`[lead-checked code]`).
+  - **Ablation & neural reporting (`A4` `[lead-checked]`, `A5`, `R4`–`R5`, `M1`):** V4-Pro `action-only` solves `55.6%` (`5/9`) on `zelda_vgfmri4` (violating `<= 50%`); total LRM decisions are `162,873` (`70,023` copied-reasoning, so not `>100k` reasoning traces); Fig 5C caption names `35B` while data/labels are `9B` L16; EZ exceeds `r=0.01` on 12/23 ROIs per subject (3/23 at the group level); V4-Flash lacks 2/6 `sub-14` games (`33%` TRs zero-filled); Fig 5A code lists `dsv32` where figure labels V4-Pro; §4.2 omits Fig S25's oracle condition.
+- **Methodological limitations:**
+  - **Survivorship bias:** `EMD_PC` drops unsolved slots (Qwen-9B solves `11%` yet ranks #2/11; drops to #10/11 when failures count).
+  - **Pseudoreplication:** Naive i.i.d. CIs are `1.4–2.5×` too narrow; DDQN trajectory SEM is `4.07×` too small.
+  - **Incommensurable clocks:** Human keypress frames vs. LRM decisions (4 frames) vs. RL env steps; matching engine frames inverts LRM ranks ($\tau = -0.64$). Pretraining/inference compute is uncounted.
+  - **Confounded ablation & neural limits:** 7 variables change in `copied-reasoning` vs. `action-only`; neural best-layer selection uses held-out test scores, lacks simple baselines and noise ceilings, uses passive forward passes, and confounds Qwen vs. DeepSeek with action compression.
+
+---
+
+## 5. fMRI Re-Fit with Simple Baselines (Modal GPU)
+
+We re-fitted the authors' encoding models on Modal GPUs (52 fits, upstream `GroupRidgeCV`, `--max-level 8 --include-nuisance-bands`, seed 23; Modal spend about $10.65, see §6) to test two things: whether the LRM advantage is inflated by choosing the best layer on test data, and whether it is more than what simple, non-neural game features already explain.
+
+- **The published numbers reproduce.** Re-fitting participant sub-13 matches the authors' per-ROI scores for Qwen3.5-9B (r = 0.993–0.997 across ROIs), EfficientZero (0.93–0.98) and HRR (0.95). The EfficientZero layer labels 3, 5, 8 map to the hooks of the same index.
+- **Fair layer selection barely matters.** Choosing the layer on held-out subjects instead of test data moves Qwen-9B by at most 0.002 r.
+- **A simple game-state summary does most of the work.** A 75-number description of the screen (sprite counts, avatar position and velocity, nearest objects, score changes), with no neural network, beats EfficientZero and DDQN by 5–12× on the paper's metric (n = 21).
+- **Qwen-9B still beats it, by about 2×**, in all six ROI groups (all 23 ROIs: 0.047 vs 0.022, difference +0.025 [0.021, 0.029], p < 10⁻⁹), and keeps unique signal in a joint model with the summary (n = 17).
+- **On total prediction accuracy the order flips.** Game summary + nuisance (0.066) and EfficientZero + nuisance (0.064, nested layer selection) predict held-out brain activity better than Qwen-9B + nuisance (0.048, nested layer selection). The paper's metric is the partial score of the model's own feature band, not total accuracy.
+
+**Verdict for these claims:** the predictive advantage on the paper's metric is **verified**, but its size relative to RL agents is mostly explained by simple game features, and reading it as evidence of human-like cognition remains a **methodological limitation** (the paper itself limits the result to representational alignment, §4.2). Full results: [`audit/refit/FINDINGS.md`](audit/refit/FINDINGS.md), figure [`audit/refit/figures/models_vs_baselines.png`](audit/refit/figures/models_vs_baselines.png), cost log [`audit/refit/COST.md`](audit/refit/COST.md). Not run: the full 21-subject × 52-layer re-fit (~$210), and pixel and bag-of-words baselines at n = 21.
+
+---
+
+## 6. Reproducibility, NOT TESTED Items & Follow-Ups
+
+- **Environment & data:** Python 3.12.3 ([`requirements.txt`](requirements.txt)), CPU-safe chunked pipeline (`2 vCPU / 3 GB RAM`), pinned code [`botcs/reason-to-play-src@d94b686`](https://github.com/botcs/reason-to-play-src/tree/d94b686666c34743356fef2b13b4b9c57f3ab994), pinned data [`csbotos/reason-to-play@0c674c3`](https://huggingface.co/datasets/csbotos/reason-to-play/tree/0c674c3ff19b64a55f3fba6d862f5fb828292b74).
+
+```bash
+# Quick smoke test (~20s; verifies imports, saved CSVs, V4-Flash figure, and sample chunks if DATA_DIR is set):
+SMOKE=1 ./reproduce.sh
+
+# Full behavioural download (~1.5 GB), chunked rebuild (~65 min), analysis, plots, and review checks:
+./reproduce.sh
+
+# Optional: also download ~570 MB audit extras (the master encoding table, checkpoints, manifest, .alignment.json, PDF)
+# needed for audit/neural-ez/*.py and audit/numerics/06_extract_pdf_figure_coords.py:
+AUDIT_EXTRAS=1 ./reproduce.sh
+
+# On Modal (CPU only, no GPU, no Volumes): one container, 8 cores / 32 GiB, ~26 min, ~$0.28.
+# Needs `pip install modal && modal setup`. Results are unpacked into modal_run/outputs/.
+modal run modal_app.py            # RTP_CPUS / RTP_MEMORY_GIB override the resources
+```
+
+On bigger machines `reproduce.sh` also reads `BUDGET_GB` (RAM budget for concurrent rebuild jobs) and `MAX_PROCS` (cap on concurrent jobs); the defaults are the 2-CPU / 3 GB settings.
+
+- **Modal re-run (2026-12-06):** the full `./reproduce.sh` was re-run end to end on Modal CPU (8 cores, 32 GiB, Python 3.12.16; downloaded the pinned dataset and rebuilt everything from scratch) in 25.9 min for ≈ $0.28 of Modal credit. All 280 compared metrics match the committed local results to ≤ 2e-12, the rebuilt episode table and the review-script outputs are byte-identical; one committed figure (`discovery_curriculum_combined_released.pdf`) differs and is explained. Details: [`modal_run/VERIFY.md`](modal_run/VERIFY.md), [`modal_run/COST.md`](modal_run/COST.md).
+
+- **Modal spend (2026-12-06, all covered by credits, $0 billed):** fMRI re-fit ≈ $10.65 (per-resource billing report sum, [`audit/refit/COST.md`](audit/refit/COST.md); the billing summary read $10.65 before the behavioural re-run); behavioural re-run ≈ $0.28 (CPU 0.1665 + memory 0.1114 + egress 0.0006; [`modal_run/COST.md`](modal_run/COST.md)); $10.94 metered in total on the billing summary after both. The re-fit subagent's own log records $11.20 for the re-fit, which the later billing readings do not reproduce (unexplained; treat it as an upper bound).
+
+- **NOT TESTED:** Live LRM API re-runs (2×2 factorial ~$65–90 pilot with a 40-turn history cap, ~$200 without / ~$613–800 full on DeepSeek-V3.2; uniform-protocol rerun ~$150–400), RL training from scratch, historical paper-era EZ/EMPA2 provenance, and full 7-LRM fMRI re-fit (~140 GB, ~12–30 GPU-h). See ranked follow-up plan in [`audit/AUDIT_REPORT.md`](audit/AUDIT_REPORT.md) §10.
+
+---
+
+## 7. Disclosure & Participant Takeaway
+
+- **Agent framework:** Lor
+- **Models used:** Lead orchestrator: Claude Opus 5.5; Subagents: Claude Sonnet 5.5, Claude Opus 5.5, Gemini 4 Hydrogen
+- **Compute used:** CPU-only sandbox (2 vCPU, 3 GB RAM) for the original behavioural run; the full behavioural reproduction (`./reproduce.sh`) was then re-run end to end on Modal CPU (8 cores, 32 GiB, 25.9 min, ≈ $0.28, 2026-12-06; see [`modal_run/VERIFY.md`](modal_run/VERIFY.md), [`modal_run/COST.md`](modal_run/COST.md)); Modal A10G GPUs for the fMRI re-fit with simple baselines (52 fits, ≈ $10.65, see §6)
+- Checks: FINAL-CHECKS.md
+- **Human role:** The human participant selected the paper (`arXiv:2605.08019`), directed reproduction/audit scope, and made all approval decisions.
+
+### Participant Takeaway
+
+> I checked whether reasoning models are really more like humans than deep RL models when learning to play games, and whether the numbers reported in the paper really come from the raw data. I found a major error in the released results table that caused the V4-Flash model's score to be reported as 0.65; the corrected value is 0.33. It also turned out that counting failures changes the evaluation of how human-like the models are. The main result holds, but the evidence for a strong likeness between reasoning models and humans is not clear enough.

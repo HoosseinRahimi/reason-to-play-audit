@@ -1,0 +1,22 @@
+{"arm": "rebuilt", "emd": 3.389506, "seed": "DDQN"}
+{"arm": "rebuilt", "emd": 3.24494, "seed": "EfficientZero"}
+{"arm": "rebuilt", "emd": 0.508197, "seed": "EMPA"}
+{"arm": "rebuilt", "emd": 0.370609, "seed": "DeepSeek-V3.2"}
+{"arm": "rebuilt", "emd": 0.302327, "seed": "DeepSeek V4-Pro"}
+{"arm": "rebuilt", "emd": 0.330639, "seed": "DeepSeek V4-Flash"}
+{"arm": "rebuilt", "emd": 0.307795, "seed": "Qwen3.5-9B"}
+{"arm": "rebuilt", "emd": 0.413247, "seed": "Qwen3.5-27B"}
+{"arm": "rebuilt", "emd": 0.398181, "seed": "Qwen3.5-35B"}
+{"arm": "rebuilt", "emd": 0.340499, "seed": "Qwen3.5-122B"}
+{"arm": "rebuilt", "emd": 0.378056, "seed": "Qwen3.5-397B"}
+{"arm": "released", "emd": 3.065446, "seed": "DDQN"}
+{"arm": "released", "emd": 3.223276, "seed": "EfficientZero"}
+{"arm": "released", "emd": 0.486532, "seed": "EMPA"}
+{"arm": "released", "emd": 0.348944, "seed": "DeepSeek-V3.2"}
+{"arm": "released", "emd": 0.280663, "seed": "DeepSeek V4-Pro"}
+{"arm": "released", "emd": 0.646665, "seed": "DeepSeek V4-Flash"}
+{"arm": "released", "emd": 0.286131, "seed": "Qwen3.5-9B"}
+{"arm": "released", "emd": 0.391583, "seed": "Qwen3.5-27B"}
+{"arm": "released", "emd": 0.376516, "seed": "Qwen3.5-35B"}
+{"arm": "released", "emd": 0.318835, "seed": "Qwen3.5-122B"}
+{"arm": "released", "emd": 0.356391, "seed": "Qwen3.5-397B"}

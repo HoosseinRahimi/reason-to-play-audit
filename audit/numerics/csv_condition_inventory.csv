@@ -1,0 +1,33 @@
+agent_type,model,rationale_mode,suggestion_level,rel_rows,reb_rows,rel_instances,reb_instances,rel_game_cohorts,reb_game_cohorts,rel_min_lvl,rel_max_lvl,reb_min_lvl,reb_max_lvl,rel_data_sources
+ddqn,DDQN,none,none,472,472,88,88,6,6,0,8,0,8,wandb:dpag-rl/ddqn-vgdl/62owf7ea; wandb:dpag-rl/ddqn-vgdl/h5r1rvvd; wandb:dpag-rl/ddqn-vgdl/s3xrjdkr
+empa1,EMPA,none,none,162,162,18,18,12,12,0,8,0,8,s3://ds004323-derivatives/EMPA1-behaviour/vgfmri3_bait/8; s3://ds004323-derivatives/EMPA1-behaviour/vgfmri3_chase/8; s3://ds004323-derivatives/EMPA1-behaviour/vgfmri3_helper/8; s3://ds004323-derivatives/EMPA1-behaviour/vgfmri3_lemmings/8; s3://ds004323-derivatives/EMPA1-behaviour/vgfmri3_plaqueAttack/8...
+ez,EfficientZero,none,none,99,99,12,12,12,12,0,12,0,12,s3://ds004323-derivatives/EZV2-behaviour/vgfmri3_bait; s3://ds004323-derivatives/EZV2-behaviour/vgfmri3_chase; s3://ds004323-derivatives/EZV2-behaviour/vgfmri3_helper; s3://ds004323-derivatives/EZV2-behaviour/vgfmri3_lemmings; s3://ds004323-derivatives/EZV2-behaviour/vgfmri3_plaqueAttack...
+human,Human,none,none,1857,1713,192,192,12,12,0,11,0,8,s3://ds004323-derivatives/prepare_behavioral_data/plays/sub-01; s3://ds004323-derivatives/prepare_behavioral_data/plays/sub-02; s3://ds004323-derivatives/prepare_behavioral_data/plays/sub-03; s3://ds004323-derivatives/prepare_behavioral_data/plays/sub-04; s3://ds004323-derivatives/prepare_behavioral_data/plays/sub-05...
+llm,deepseek/deepseek-v3.2,action-only,elaborate,30,30,12,12,12,12,0,2,0,2,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,deepseek/deepseek-v3.2,copied-reasoning,elaborate,76,76,12,12,12,12,0,8,0,8,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,deepseek/deepseek-v3.2,copied-reasoning,minimal,22,9,3,1,3,1,0,8,0,8,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,deepseek/deepseek-v3.2,prompted-rationale,elaborate,4,0,1,0,1,0,0,3,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,deepseek/deepseek-v3.2,prompted-rationale,minimal,13,0,4,0,4,0,0,4,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,deepseek/deepseek-v4-flash,action-only,elaborate,37,37,12,12,12,12,0,3,0,3,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,deepseek/deepseek-v4-flash,copied-reasoning,elaborate,80,73,13,12,12,12,0,8,0,8,s3://ds004323-derivatives/llm_generative_gameplay/; wandb:dpag-rl/llm-vgdl
+llm,deepseek/deepseek-v4-pro,action-only,elaborate,43,43,12,12,12,12,0,5,0,5,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,deepseek/deepseek-v4-pro,copied-reasoning,elaborate,49,49,12,12,12,12,0,8,0,8,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-122b-a10b,action-only,elaborate,29,29,12,12,12,12,0,2,0,2,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-122b-a10b,copied-reasoning,elaborate,48,48,12,12,12,12,0,6,0,6,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-122b-a10b,copied-reasoning,minimal,5,0,3,0,3,0,0,2,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-27b,action-only,elaborate,31,31,12,12,12,12,0,2,0,2,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-27b,copied-reasoning,elaborate,61,61,12,12,12,12,0,8,0,8,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-27b,copied-reasoning,minimal,8,0,3,0,3,0,0,3,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-27b,prompted-rationale,elaborate,3,0,1,0,1,0,0,2,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-35b-a3b,action-only,elaborate,25,25,12,12,12,12,0,2,0,2,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-35b-a3b,copied-reasoning,elaborate,48,48,12,12,12,12,0,6,0,6,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-35b-a3b,copied-reasoning,minimal,5,0,3,0,3,0,0,2,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-397b-a17b,action-only,elaborate,32,32,12,12,12,12,0,3,0,3,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-397b-a17b,copied-reasoning,elaborate,67,67,12,12,12,12,0,8,0,8,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-397b-a17b,copied-reasoning,minimal,15,0,3,0,3,0,0,5,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-397b-a17b,prompted-rationale,minimal,14,0,4,0,4,0,0,3,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-9b,action-only,elaborate,29,29,12,12,12,12,0,2,0,2,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-9b,copied-reasoning,elaborate,21,20,12,12,12,12,0,3,0,3,s3://ds004323-derivatives/llm_generative_gameplay/; wandb:dpag-rl/llm-vgdl
+llm,qwen/qwen3.5-9b,copied-reasoning,minimal,5,0,3,0,3,0,0,2,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-9b,prompted-rationale,elaborate,41,0,12,0,12,0,0,4,,,s3://ds004323-derivatives/llm_generative_gameplay/
+llm,qwen/qwen3.5-9b,prompted-rationale,minimal,8,0,4,0,4,0,0,2,,,s3://ds004323-derivatives/llm_generative_gameplay/

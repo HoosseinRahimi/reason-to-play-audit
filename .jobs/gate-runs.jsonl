@@ -1,0 +1,1 @@
+{"time": "2026-12-08T07:34:46Z", "status": "passed", "out": "results/gate.json", "records": ["results/gate_records.jsonl"], "checked_rows": 22, "reason": "", "try_out": false, "checked_nothing": false, "plan_line": "Results check on the small test: PASSED on 22 run(s)", "gate_version": 2}

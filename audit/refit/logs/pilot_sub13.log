@@ -1,0 +1,599 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-Ad5IxbI0SOuvm9ZuWYKqSF
+Building image im-Kn62cIuHTos3A990j5bM0M
+
+=> Step 0: FROM base
+
+=> Step 1: RUN apt-get update
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages.diff/Index [8361 B]
+Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [316 kB]
+Get:7 http://deb.debian.org/debian trixie-updates/main amd64 Packages T-2026-11-05-1401.10-F-2026-10-30-1402.07.pdiff [251 B]
+Get:7 http://deb.debian.org/debian trixie-updates/main amd64 Packages T-2026-11-05-1401.10-F-2026-10-30-1402.07.pdiff [251 B]
+Get:8 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+Fetched 10.2 MB in 1s (13.9 MB/s)
+Reading package lists...
+
+=> Step 2: RUN apt-get install -y git
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  git-man krb5-locales less libbrotli1 libcbor0.10 libcom-err2
+  libcurl3t64-gnutls libedit2 liberror-perl libexpat1 libfido2-1
+  libgnutls30t64 libgssapi-krb5-2 libidn2-0 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap-common libldap2 libnghttp2-14 libnghttp3-9
+  libngtcp2-16 libngtcp2-crypto-gnutls8 libp11-kit0 libpsl5t64 librtmp1
+  libsasl2-2 libsasl2-modules libsasl2-modules-db libssh2-1t64 libtasn1-6
+  libunistring5 libx11-6 libx11-data libxau6 libxcb1 libxdmcp6 libxext6
+  libxmuu1 openssh-client publicsuffix xauth
+Suggested packages:
+  gettext-base git-doc git-email git-gui gitk gitweb git-cvs git-mediawiki
+  git-svn gnutls-bin krb5-doc krb5-user libsasl2-modules-gssapi-mit
+  | libsasl2-modules-gssapi-heimdal libsasl2-modules-ldap libsasl2-modules-otp
+  libsasl2-modules-sql keychain libpam-ssh monkeysphere ssh-askpass
+The following NEW packages will be installed:
+  git git-man krb5-locales less libbrotli1 libcbor0.10 libcom-err2
+  libcurl3t64-gnutls libedit2 liberror-perl libexpat1 libfido2-1
+  libgnutls30t64 libgssapi-krb5-2 libidn2-0 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap-common libldap2 libnghttp2-14 libnghttp3-9
+  libngtcp2-16 libngtcp2-crypto-gnutls8 libp11-kit0 libpsl5t64 librtmp1
+  libsasl2-2 libsasl2-modules libsasl2-modules-db libssh2-1t64 libtasn1-6
+  libunistring5 libx11-6 libx11-data libxau6 libxcb1 libxdmcp6 libxext6
+  libxmuu1 openssh-client publicsuffix xauth
+0 upgraded, 44 newly installed, 0 to remove and 17 not upgraded.
+Need to get 19.3 MB of archives.
+After this operation, 79.4 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+Get:2 http://deb.debian.org/debian trixie/main amd64 less amd64 668-1 [161 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security/main amd64 krb5-locales all 1.21.3-5+deb13u2 [102 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 libedit2 amd64 3.1-20250104-1 [93.8 kB]
+Get:5 http://deb.debian.org/debian trixie/main amd64 libcbor0.10 amd64 0.10.2-2 [28.3 kB]
+Get:6 http://deb.debian.org/debian trixie/main amd64 libfido2-1 amd64 1.15.0-1+b1 [78.7 kB]
+Get:7 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+Get:8 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+Get:9 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+Get:10 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+Get:11 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+Get:12 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+Get:13 http://deb.debian.org/debian trixie/main amd64 openssh-client amd64 1:10.0p1-7+deb13u4 [990 kB]
+Get:14 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+Get:15 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+Get:16 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+Get:17 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+Get:18 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+Get:19 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+Get:20 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+Get:21 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+Get:22 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+Get:23 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+Get:24 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+Get:25 http://deb.debian.org/debian trixie/main amd64 libngtcp2-16 amd64 1.11.0-1+deb13u1 [132 kB]
+Get:26 http://deb.debian.org/debian trixie/main amd64 libngtcp2-crypto-gnutls8 amd64 1.11.0-1+deb13u1 [29.5 kB]
+Get:27 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+Get:28 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+Get:29 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+Get:30 http://deb.debian.org/debian trixie/main amd64 libcurl3t64-gnutls amd64 8.14.1-2+deb13u7 [385 kB]
+Get:31 http://deb.debian.org/debian trixie/main amd64 liberror-perl all 0.17030-1 [26.9 kB]
+Get:32 http://deb.debian.org/debian trixie/main amd64 git-man all 1:2.47.3-0+deb13u1 [2205 kB]
+Get:33 http://deb.debian.org/debian trixie/main amd64 git amd64 1:2.47.3-0+deb13u1 [8862 kB]
+Get:34 http://deb.debian.org/debian trixie/main amd64 libldap-common all 2.6.10+dfsg-1 [35.1 kB]
+Get:35 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules amd64 2.1.28+dfsg1-9 [66.7 kB]
+Get:36 http://deb.debian.org/debian trixie/main amd64 libxau6 amd64 1:1.0.11-1 [20.4 kB]
+Get:37 http://deb.debian.org/debian trixie/main amd64 libxdmcp6 amd64 1:1.1.5-1 [27.8 kB]
+Get:38 http://deb.debian.org/debian trixie/main amd64 libxcb1 amd64 1.17.0-2+b1 [144 kB]
+Get:39 http://deb.debian.org/debian trixie/main amd64 libx11-data all 2:1.8.12-1 [343 kB]
+Get:40 http://deb.debian.org/debian trixie/main amd64 libx11-6 amd64 2:1.8.12-1 [815 kB]
+Get:41 http://deb.debian.org/debian trixie/main amd64 libxext6 amd64 2:1.3.4-1+b3 [50.4 kB]
+Get:42 http://deb.debian.org/debian trixie/main amd64 libxmuu1 amd64 2:1.1.3-3+b4 [21.9 kB]
+Get:43 http://deb.debian.org/debian trixie/main amd64 publicsuffix all 20250328.1952-0.1 [296 kB]
+Get:44 http://deb.debian.org/debian trixie/main amd64 xauth amd64 1:1.1.2-1.1 [35.9 kB]
+Fetched 19.3 MB in 0s (127 MB/s)
+Selecting previously unselected package libexpat1:amd64.
+(Reading database ... 
+[1A(Reading database ... 5%
+[1A(Reading database ... 10%
+[1A(Reading database ... 15%
+[1A(Reading database ... 20%
+[1A(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%
+[1A(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%
+[1A(Reading database ... 95%(Reading database ... 100%(Reading database ... 16699 files and directories currently installed.)
+Preparing to unpack .../00-libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+Selecting previously unselected package less.
+Preparing to unpack .../01-less_668-1_amd64.deb ...
+Unpacking less (668-1) ...
+Selecting previously unselected package krb5-locales.
+Preparing to unpack .../02-krb5-locales_1.21.3-5+deb13u2_all.deb ...
+Unpacking krb5-locales (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libedit2:amd64.
+Preparing to unpack .../03-libedit2_3.1-20250104-1_amd64.deb ...
+Unpacking libedit2:amd64 (3.1-20250104-1) ...
+Selecting previously unselected package libcbor0.10:amd64.
+Preparing to unpack .../04-libcbor0.10_0.10.2-2_amd64.deb ...
+Unpacking libcbor0.10:amd64 (0.10.2-2) ...
+Selecting previously unselected package libfido2-1:amd64.
+Preparing to unpack .../05-libfido2-1_1.15.0-1+b1_amd64.deb ...
+Unpacking libfido2-1:amd64 (1.15.0-1+b1) ...
+Selecting previously unselected package libkrb5support0:amd64.
+Preparing to unpack .../06-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libcom-err2:amd64.
+Preparing to unpack .../07-libcom-err2_1.47.2-3+b12_amd64.deb ...
+Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+Selecting previously unselected package libk5crypto3:amd64.
+Preparing to unpack .../08-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libkeyutils1:amd64.
+Preparing to unpack .../09-libkeyutils1_1.6.3-6_amd64.deb ...
+Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+Selecting previously unselected package libkrb5-3:amd64.
+Preparing to unpack .../10-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libgssapi-krb5-2:amd64.
+Preparing to unpack .../11-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package openssh-client.
+Preparing to unpack .../12-openssh-client_1%3a10.0p1-7+deb13u4_amd64.deb ...
+Unpacking openssh-client (1:10.0p1-7+deb13u4) ...
+Selecting previously unselected package libbrotli1:amd64.
+Preparing to unpack .../13-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+Selecting previously unselected package libunistring5:amd64.
+Preparing to unpack .../14-libunistring5_1.3-2_amd64.deb ...
+Unpacking libunistring5:amd64 (1.3-2) ...
+Selecting previously unselected package libidn2-0:amd64.
+Preparing to unpack .../15-libidn2-0_2.3.8-2_amd64.deb ...
+Unpacking libidn2-0:amd64 (2.3.8-2) ...
+Selecting previously unselected package libp11-kit0:amd64.
+Preparing to unpack .../16-libp11-kit0_0.25.5-3_amd64.deb ...
+Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+Selecting previously unselected package libtasn1-6:amd64.
+Preparing to unpack .../17-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+Selecting previously unselected package libgnutls30t64:amd64.
+Preparing to unpack .../18-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+Selecting previously unselected package libsasl2-modules-db:amd64.
+Preparing to unpack .../19-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libsasl2-2:amd64.
+Preparing to unpack .../20-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libldap2:amd64.
+Preparing to unpack .../21-libldap2_2.6.10+dfsg-1_amd64.deb ...
+Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+Selecting previously unselected package libnghttp2-14:amd64.
+Preparing to unpack .../22-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+Selecting previously unselected package libnghttp3-9:amd64.
+Preparing to unpack .../23-libnghttp3-9_1.8.0-1_amd64.deb ...
+Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+Selecting previously unselected package libngtcp2-16:amd64.
+Preparing to unpack .../24-libngtcp2-16_1.11.0-1+deb13u1_amd64.deb ...
+Unpacking libngtcp2-16:amd64 (1.11.0-1+deb13u1) ...
+Selecting previously unselected package libngtcp2-crypto-gnutls8:amd64.
+Preparing to unpack .../25-libngtcp2-crypto-gnutls8_1.11.0-1+deb13u1_amd64.deb ...
+Unpacking libngtcp2-crypto-gnutls8:amd64 (1.11.0-1+deb13u1) ...
+Selecting previously unselected package libpsl5t64:amd64.
+Preparing to unpack .../26-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+Selecting previously unselected package librtmp1:amd64.
+Preparing to unpack .../27-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Selecting previously unselected package libssh2-1t64:amd64.
+Preparing to unpack .../28-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+Selecting previously unselected package libcurl3t64-gnutls:amd64.
+Preparing to unpack .../29-libcurl3t64-gnutls_8.14.1-2+deb13u7_amd64.deb ...
+Unpacking libcurl3t64-gnutls:amd64 (8.14.1-2+deb13u7) ...
+Selecting previously unselected package liberror-perl.
+Preparing to unpack .../30-liberror-perl_0.17030-1_all.deb ...
+Unpacking liberror-perl (0.17030-1) ...
+Selecting previously unselected package git-man.
+Preparing to unpack .../31-git-man_1%3a2.47.3-0+deb13u1_all.deb ...
+Unpacking git-man (1:2.47.3-0+deb13u1) ...
+Selecting previously unselected package git.
+Preparing to unpack .../32-git_1%3a2.47.3-0+deb13u1_amd64.deb ...
+Unpacking git (1:2.47.3-0+deb13u1) ...
+Selecting previously unselected package libldap-common.
+Preparing to unpack .../33-libldap-common_2.6.10+dfsg-1_all.deb ...
+Unpacking libldap-common (2.6.10+dfsg-1) ...
+Selecting previously unselected package libsasl2-modules:amd64.
+Preparing to unpack .../34-libsasl2-modules_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-modules:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libxau6:amd64.
+Preparing to unpack .../35-libxau6_1%3a1.0.11-1_amd64.deb ...
+Unpacking libxau6:amd64 (1:1.0.11-1) ...
+Selecting previously unselected package libxdmcp6:amd64.
+Preparing to unpack .../36-libxdmcp6_1%3a1.1.5-1_amd64.deb ...
+Unpacking libxdmcp6:amd64 (1:1.1.5-1) ...
+Selecting previously unselected package libxcb1:amd64.
+Preparing to unpack .../37-libxcb1_1.17.0-2+b1_amd64.deb ...
+Unpacking libxcb1:amd64 (1.17.0-2+b1) ...
+Selecting previously unselected package libx11-data.
+Preparing to unpack .../38-libx11-data_2%3a1.8.12-1_all.deb ...
+Unpacking libx11-data (2:1.8.12-1) ...
+Selecting previously unselected package libx11-6:amd64.
+Preparing to unpack .../39-libx11-6_2%3a1.8.12-1_amd64.deb ...
+Unpacking libx11-6:amd64 (2:1.8.12-1) ...
+Selecting previously unselected package libxext6:amd64.
+Preparing to unpack .../40-libxext6_2%3a1.3.4-1+b3_amd64.deb ...
+Unpacking libxext6:amd64 (2:1.3.4-1+b3) ...
+Selecting previously unselected package libxmuu1:amd64.
+Preparing to unpack .../41-libxmuu1_2%3a1.1.3-3+b4_amd64.deb ...
+Unpacking libxmuu1:amd64 (2:1.1.3-3+b4) ...
+Selecting previously unselected package publicsuffix.
+Preparing to unpack .../42-publicsuffix_20250328.1952-0.1_all.deb ...
+Unpacking publicsuffix (20250328.1952-0.1) ...
+Selecting previously unselected package xauth.
+Preparing to unpack .../43-xauth_1%3a1.1.2-1.1_amd64.deb ...
+Unpacking xauth (1:1.1.2-1.1) ...
+Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+Setting up libxau6:amd64 (1:1.0.11-1) ...
+Setting up libxdmcp6:amd64 (1:1.1.5-1) ...
+Setting up libkeyutils1:amd64 (1.6.3-6) ...
+Setting up libxcb1:amd64 (1.17.0-2+b1) ...
+Setting up libcbor0.10:amd64 (0.10.2-2) ...
+Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+Setting up libedit2:amd64 (3.1-20250104-1) ...
+Setting up libsasl2-modules:amd64 (2.1.28+dfsg1-9) ...
+Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+Setting up less (668-1) ...
+Setting up krb5-locales (1.21.3-5+deb13u2) ...
+Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+Setting up libldap-common (2.6.10+dfsg-1) ...
+Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+Setting up liberror-perl (0.17030-1) ...
+Setting up libx11-data (2:1.8.12-1) ...
+Setting up libp11-kit0:amd64 (0.25.5-3) ...
+Setting up libunistring5:amd64 (1.3-2) ...
+Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+Setting up git-man (1:2.47.3-0+deb13u1) ...
+Setting up libx11-6:amd64 (2:1.8.12-1) ...
+Setting up libngtcp2-16:amd64 (1.11.0-1+deb13u1) ...
+Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+Setting up libfido2-1:amd64 (1.15.0-1+b1) ...
+Setting up publicsuffix (20250328.1952-0.1) ...
+Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+Setting up libxmuu1:amd64 (2:1.1.3-3+b4) ...
+Setting up libxext6:amd64 (2:1.3.4-1+b3) ...
+Setting up libidn2-0:amd64 (2.3.8-2) ...
+Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+Setting up xauth (1:1.1.2-1.1) ...
+Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+Setting up openssh-client (1:10.0p1-7+deb13u4) ...
+Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Setting up libngtcp2-crypto-gnutls8:amd64 (1.11.0-1+deb13u1) ...
+Setting up libcurl3t64-gnutls:amd64 (8.14.1-2+deb13u7) ...
+Setting up git (1:2.47.3-0+deb13u1) ...
+Processing triggers for libc-bin (2.41-12+deb13u4) ...
+Saving image...
+Image saved, took 1.10s
+
+Built image im-Kn62cIuHTos3A990j5bM0M in 7.56s
+
+
+Building image im-EZqB3957grojiSgiIYZWya
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install hf-xet==1.8.0 himalaya==0.4.11 huggingface-hub==1.33.0 nibabel==5.5.0 nilearn==0.14.1 numpy==2.5.5 pandas==3.1.2 scikit-learn==1.9.1 scipy==1.18.1 torch tqdm==4.70.1
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting hf-xet==1.8.0
+  Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting himalaya==0.4.11
+  Downloading himalaya-0.4.11-py3-none-any.whl.metadata (6.9 kB)
+Collecting huggingface-hub==1.33.0
+  Downloading huggingface_hub-1.33.0-py3-none-any.whl.metadata (16 kB)
+Collecting nibabel==5.5.0
+  Downloading nibabel-5.5.0-py3-none-any.whl.metadata (9.0 kB)
+Collecting nilearn==0.14.1
+  Downloading nilearn-0.14.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting numpy==2.5.5
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pandas==3.1.2
+  Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting scikit-learn==1.9.1
+  Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting scipy==1.18.1
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting torch
+  Downloading torch-2.15.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (36 kB)
+Collecting tqdm==4.70.1
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting click<9.0.0,>=8.4.2 (from huggingface-hub==1.33.0)
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting filelock>=3.10.0 (from huggingface-hub==1.33.0)
+  Downloading filelock-4.3.3-py3-none-any.whl.metadata (2.3 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub==1.33.0)
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting httpx<1,>=0.23.0 (from huggingface-hub==1.33.0)
+  Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: packaging>=20.9 in ./usr/local/lib/python3.12/site-packages (from huggingface-hub==1.33.0) (26.3)
+Collecting pyyaml>=5.1 (from huggingface-hub==1.33.0)
+  Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Collecting typing-extensions>=4.1.0 (from huggingface-hub==1.33.0)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting jinja2>=3.1.6 (from nilearn==0.14.1)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting joblib>=1.2.0 (from nilearn==0.14.1)
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting requests>=2.33.0 (from nilearn==0.14.1)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting python-dateutil>=2.9.0 (from pandas==3.1.2)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn==1.9.1)
+  Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn==1.9.1)
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting anyio (from httpx<1,>=0.23.0->huggingface-hub==1.33.0)
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting certifi (from httpx<1,>=0.23.0->huggingface-hub==1.33.0)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->huggingface-hub==1.33.0)
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting idna (from httpx<1,>=0.23.0->huggingface-hub==1.33.0)
+  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->huggingface-hub==1.33.0)
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting setuptools>=77.0.3 (from torch)
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch)
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch)
+  Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting cuda-toolkit==13.2.2 (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading cuda_toolkit-13.2.2-py2.py3-none-any.whl.metadata (20 kB)
+Collecting cuda-bindings<14,>=13.0.3 (from torch)
+  Downloading cuda_bindings-13.5.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (2.5 kB)
+Collecting nvidia-cudnn-cu13==9.26.0.51 (from torch)
+  Downloading nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl.metadata (1.9 kB)
+Collecting nvidia-cusparselt-cu13==0.8.1 (from torch)
+  Downloading nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl.metadata (12 kB)
+Collecting nvidia-nccl-cu13==2.30.7 (from torch)
+  Downloading nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl.metadata (2.1 kB)
+Collecting nvidia-nvshmem-cu13==3.7.2 (from torch)
+  Downloading nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.2 kB)
+Collecting triton~=3.9.0 (from torch)
+  Downloading triton-3.9.0-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (978 bytes)
+Collecting nvidia-cublas==13.4.1.3.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_cublas-13.4.1.3-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cuda-nvrtc==13.2.86.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cuda-runtime==13.2.86.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cufft==12.2.0.57.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvjitlink<14,>=13.2.86 (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_nvjitlink-13.5.37-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cufile==1.17.1.22.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cuda-cupti==13.2.86.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cusolver==12.2.0.11.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl.metadata (1.9 kB)
+Collecting nvidia-cusparse==12.7.10.12.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvtx==13.2.86.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == "Linux"->torch)
+  Downloading nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl.metadata (1.9 kB)
+Collecting nvidia-cuda-cccl (from nvidia-nvshmem-cu13==3.7.2->torch)
+  Downloading nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting cuda-pathfinder>=1.4.2 (from cuda-bindings<14,>=13.0.3->torch)
+  Downloading cuda_pathfinder-1.9.1-py3-none-any.whl.metadata (1.9 kB)
+Collecting MarkupSafe>=2.0 (from jinja2>=3.1.6->nilearn==0.14.1)
+  Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.2.0->nilearn==0.14.1)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting tzdata (from python-dateutil>=2.9.0->pandas==3.1.2)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting charset_normalizer<4,>=2 (from requests>=2.33.0->nilearn==0.14.1)
+  Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting urllib3<3,>=1.26 (from requests>=2.33.0->nilearn==0.14.1)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 939.5 MB/s  0:00:00
+Downloading himalaya-0.4.11-py3-none-any.whl (89 kB)
+Downloading huggingface_hub-1.33.0-py3-none-any.whl (846 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 846.4/846.4 kB 942.4 MB/s  0:00:00
+Downloading nibabel-5.5.0-py3-none-any.whl (3.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 951.9 MB/s  0:00:00
+Downloading nilearn-0.14.1-py3-none-any.whl (11.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.5/11.5 MB 429.9 MB/s  0:00:00
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 1.2 GB/s  0:00:00
+Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 1.1 GB/s  0:00:00
+Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 941.1 MB/s  0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 1.1 GB/s  0:00:00
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading torch-2.15.0-cp312-cp312-manylinux_2_28_x86_64.whl (539.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 539.2/539.2 MB 1.2 GB/s  0:00:00
+Downloading cuda_toolkit-13.2.2-py2.py3-none-any.whl (2.6 kB)
+Downloading nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl (519.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 519.2/519.2 MB 882.6 MB/s  0:00:00
+Downloading nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl (170.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 170.1/170.1 MB 790.4 MB/s  0:00:00
+Downloading nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl (216.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 216.0/216.0 MB 818.8 MB/s  0:00:00
+Downloading nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (135.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.4/135.4 MB 775.2 MB/s  0:00:00
+Downloading cuda_bindings-13.5.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (8.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 615.6 MB/s  0:00:00
+Downloading nvidia_cublas-13.4.1.3-py3-none-manylinux_2_27_x86_64.whl (404.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 404.9/404.9 MB 779.2 MB/s  0:00:00
+Downloading nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 552.7 MB/s  0:00:00
+Downloading nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (47.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 47.0/47.0 MB 654.9 MB/s  0:00:00
+Downloading nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 264.3 MB/s  0:00:00
+Downloading nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (218.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 218.3/218.3 MB 730.5 MB/s  0:00:00
+Downloading nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 273.9 MB/s  0:00:00
+Downloading nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl (227.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 227.9/227.9 MB 785.5 MB/s  0:00:00
+Downloading nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (151.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 151.0/151.0 MB 743.1 MB/s  0:00:00
+Downloading nvidia_nvjitlink-13.5.37-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (46.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.6/46.6 MB 672.7 MB/s  0:00:00
+Downloading nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl (153 kB)
+Downloading triton-3.9.0-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (285.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 285.7/285.7 MB 752.0 MB/s  0:00:00
+Downloading cuda_pathfinder-1.9.1-py3-none-any.whl (63 kB)
+Downloading filelock-4.3.3-py3-none-any.whl (245 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 439.5 MB/s  0:00:00
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 244.8 MB/s  0:00:00
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Downloading idna-3.21-py3-none-any.whl (69 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 229.1 MB/s  0:00:00
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 430.1 MB/s  0:00:00
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 113.6 MB/s  0:00:00
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 422.3 MB/s  0:00:00
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: nvidia-cusparselt-cu13, mpmath, cuda-toolkit, urllib3, tzdata, typing-extensions, triton, tqdm, threadpoolctl, sympy, setuptools, pyyaml, nvidia-nvtx, nvidia-nvjitlink, nvidia-nccl-cu13, nvidia-cufile, nvidia-cuda-runtime, nvidia-cuda-nvrtc, nvidia-cuda-cupti, nvidia-cuda-cccl, numpy, networkx, narwhals, MarkupSafe, idna, hf-xet, h11, fsspec, filelock, cuda-pathfinder, cloudpickle, click, charset_normalizer, certifi, scipy, requests, python-dateutil, nvidia-nvshmem-cu13, nvidia-cusparse, nvidia-cufft, nvidia-cublas, nibabel, joblib, jinja2, httpcore, cuda-bindings, anyio, scikit-learn, pandas, nvidia-cusolver, nvidia-cudnn-cu13, httpx, nilearn, huggingface-hub, himalaya, torch
+
+Successfully installed MarkupSafe-3.0.4 anyio-4.16.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 cuda-bindings-13.5.0 cuda-pathfinder-1.9.1 cuda-toolkit-13.2.2 filelock-4.3.3 fsspec-2026.9.0 h11-0.16.0 hf-xet-1.8.0 himalaya-0.4.11 httpcore-1.0.9 httpx-0.29.0 huggingface-hub-1.33.0 idna-3.21 jinja2-3.1.6 joblib-1.6.0 mpmath-1.3.0 narwhals-2.30.0 networkx-3.7 nibabel-5.5.0 nilearn-0.14.1 numpy-2.5.5 nvidia-cublas-13.4.1.3 nvidia-cuda-cccl-13.3.5.0.6 nvidia-cuda-cupti-13.2.86 nvidia-cuda-nvrtc-13.2.86 nvidia-cuda-runtime-13.2.86 nvidia-cudnn-cu13-9.26.0.51 nvidia-cufft-12.2.0.57 nvidia-cufile-1.17.1.22 nvidia-cusolver-12.2.0.11 nvidia-cusparse-12.7.10.12 nvidia-cusparselt-cu13-0.8.1 nvidia-nccl-cu13-2.30.7 nvidia-nvjitlink-13.5.37 nvidia-nvshmem-cu13-3.7.2 nvidia-nvtx-13.2.86 pandas-3.1.2 python-dateutil-4.0.0 pyyaml-6.0.4 requests-2.34.2 scikit-learn-1.9.1 scipy-1.18.1 setuptools-84.2.1 sympy-1.14.0 threadpoolctl-3.8.0 torch-2.15.0 tqdm-4.70.1 triton-3.9.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 11.64s
+
+Built image im-EZqB3957grojiSgiIYZWya in 72.49s
+
+
+Building image im-iJV7MujWExyBGWQCjVBhbQ
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install 'reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994'
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994 (from reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994)
+  Cloning https://github.com/botcs/reason-to-play-src.git (to revision d94b686666c34743356fef2b13b4b9c57f3ab994) to ./tmp/pip-install-q0wen07s/reason-to-play_637c77afa66d4b5a9633cf8b5045a18e
+  Running command git clone --filter=blob:none --quiet https://github.com/botcs/reason-to-play-src.git /tmp/pip-install-q0wen07s/reason-to-play_637c77afa66d4b5a9633cf8b5045a18e
+  Running command git rev-parse -q --verify 'd94b686666c34743356fef2b13b4b9c57f3ab994^{commit}'
+  d94b686666c34743356fef2b13b4b9c57f3ab994
+  Resolved https://github.com/botcs/reason-to-play-src.git to commit d94b686666c34743356fef2b13b4b9c57f3ab994
+  Running command git submodule update --init --recursive -q
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: numpy<3,>=1.26 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (2.5.5)
+Requirement already satisfied: scipy<2,>=1.14 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (1.18.1)
+Requirement already satisfied: pandas<4,>=2.2 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (3.1.2)
+Collecting matplotlib<4,>=3.8 (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994)
+  Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+Requirement already satisfied: scikit-learn<2,>=1.5 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (1.9.1)
+Requirement already satisfied: nibabel<6,>=5.3 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (5.5.0)
+Requirement already satisfied: nilearn<0.15,>=0.14 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (0.14.1)
+Requirement already satisfied: himalaya<0.5,>=0.4.11 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (0.4.11)
+Requirement already satisfied: tqdm<5,>=4.66 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (4.70.1)
+Requirement already satisfied: huggingface_hub<2,>=1 in ./usr/local/lib/python3.12/site-packages (from reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (1.33.0)
+Requirement already satisfied: click<9.0.0,>=8.4.2 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (8.5.1)
+Requirement already satisfied: filelock>=3.10.0 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (4.3.3)
+Requirement already satisfied: fsspec>=2023.5.0 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (2026.9.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.6.0 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (1.8.0)
+Requirement already satisfied: httpx<1,>=0.23.0 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (0.29.0)
+Requirement already satisfied: packaging>=20.9 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (26.3)
+Requirement already satisfied: pyyaml>=5.1 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (6.0.4)
+Requirement already satisfied: typing-extensions>=4.1.0 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (4.16.0)
+Requirement already satisfied: anyio in ./usr/local/lib/python3.12/site-packages (from httpx<1,>=0.23.0->huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (4.16.0)
+Requirement already satisfied: certifi in ./usr/local/lib/python3.12/site-packages (from httpx<1,>=0.23.0->huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (2026.11.20)
+Requirement already satisfied: httpcore==1.* in ./usr/local/lib/python3.12/site-packages (from httpx<1,>=0.23.0->huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (1.0.9)
+Requirement already satisfied: idna in ./usr/local/lib/python3.12/site-packages (from httpx<1,>=0.23.0->huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (3.21)
+Requirement already satisfied: h11>=0.16 in ./usr/local/lib/python3.12/site-packages (from httpcore==1.*->httpx<1,>=0.23.0->huggingface_hub<2,>=1->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (0.16.0)
+Collecting contourpy>=1.0.1 (from matplotlib<4,>=3.8->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994)
+  Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib<4,>=3.8->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib<4,>=3.8->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994)
+  Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib<4,>=3.8->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994)
+  Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting pillow>=9 (from matplotlib<4,>=3.8->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994)
+  Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing>=3 (from matplotlib<4,>=3.8->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Requirement already satisfied: python-dateutil>=2.7 in ./usr/local/lib/python3.12/site-packages (from matplotlib<4,>=3.8->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (4.0.0)
+Requirement already satisfied: jinja2>=3.1.6 in ./usr/local/lib/python3.12/site-packages (from nilearn<0.15,>=0.14->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (3.1.6)
+Requirement already satisfied: joblib>=1.2.0 in ./usr/local/lib/python3.12/site-packages (from nilearn<0.15,>=0.14->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (1.6.0)
+Requirement already satisfied: requests>=2.33.0 in ./usr/local/lib/python3.12/site-packages (from nilearn<0.15,>=0.14->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (2.34.2)
+Requirement already satisfied: narwhals>=2.0.1 in ./usr/local/lib/python3.12/site-packages (from scikit-learn<2,>=1.5->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (2.30.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in ./usr/local/lib/python3.12/site-packages (from scikit-learn<2,>=1.5->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (3.8.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./usr/local/lib/python3.12/site-packages (from jinja2>=3.1.6->nilearn<0.15,>=0.14->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (3.0.4)
+Requirement already satisfied: cloudpickle>=3.0 in ./usr/local/lib/python3.12/site-packages (from joblib>=1.2.0->nilearn<0.15,>=0.14->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (3.1.3)
+Requirement already satisfied: tzdata in ./usr/local/lib/python3.12/site-packages (from python-dateutil>=2.7->matplotlib<4,>=3.8->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (2026.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in ./usr/local/lib/python3.12/site-packages (from requests>=2.33.0->nilearn<0.15,>=0.14->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (3.5.3)
+Requirement already satisfied: urllib3<3,>=1.26 in ./usr/local/lib/python3.12/site-packages (from requests>=2.33.0->nilearn<0.15,>=0.14->reason-to-play @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994->reason-to-play[analysis,download] @ git+https://github.com/botcs/reason-to-play-src.git@d94b686666c34743356fef2b13b4b9c57f3ab994) (2.8.0)
+Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 894.7 MB/s  0:00:00
+Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 953.0 MB/s  0:00:00
+Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 973.7 MB/s  0:00:00
+Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 890.4 MB/s  0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Building wheels for collected packages: reason-to-play
+  Building wheel for reason-to-play (pyproject.toml): started
+  Building wheel for reason-to-play (pyproject.toml): finished with status 'done'
+  Created wheel for reason-to-play: filename=reason_to_play-0.1.0-py3-none-any.whl size=1769962 sha256=2d5a42566cf1de496c820db896ec3d931480664529f8cd422653848f6776459b
+  Stored in directory: /tmp/pip-ephem-wheel-cache-gnnbwip_/wheels/4f/9f/90/4f619b7f37c571f0515da1aa11bccbb1ba233fb45b0083863d
+Successfully built reason-to-play
+Installing collected packages: reason-to-play, pyparsing, pillow, kiwisolver, fonttools, cycler, contourpy, matplotlib
+
+Successfully installed contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.11.2 pillow-13.0.0 pyparsing-3.3.3 reason-to-play-0.1.0
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 2.84s
+
+Built image im-iJV7MujWExyBGWQCjVBhbQ in 19.37s
+
+
+Stopping app - uncaught exception raised locally: InvalidError('Please add a payment method to use L4 GPU functions.').
+Error: Please add a payment method to use L4 GPU functions.

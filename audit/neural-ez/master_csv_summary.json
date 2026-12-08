@@ -1,0 +1,4036 @@
+{
+  "sha256": "d05df357a1f4fdf24deac0f3e8cca9f6d568f3f15a090d4be6446064def9ea70",
+  "total_rows": 3390174,
+  "nan_perf": 0,
+  "nonfinite_perf": 0,
+  "family_backbone": [
+    [
+      "ddqn",
+      "RL",
+      "CNN"
+    ],
+    [
+      "ds32b_mt",
+      "ds32b_mt",
+      ""
+    ],
+    [
+      "dsv32",
+      "DeepSeek-V3.2",
+      "DeepSeek"
+    ],
+    [
+      "dsv4_flash",
+      "DeepSeek-V4-Flash",
+      "DeepSeek"
+    ],
+    [
+      "dsv4_flash_base",
+      "DeepSeek-V4-Flash-Base",
+      "DeepSeek"
+    ],
+    [
+      "dsv4_pro",
+      "DeepSeek-V4-Pro",
+      "DeepSeek"
+    ],
+    [
+      "ez",
+      "RL",
+      "EfficientZero"
+    ],
+    [
+      "hrr",
+      "Symbolic",
+      "HRR"
+    ],
+    [
+      "qwen35_122b_a10b",
+      "Qwen3.5-MoE",
+      "Qwen"
+    ],
+    [
+      "qwen35_27b",
+      "Qwen3.5",
+      "Qwen"
+    ],
+    [
+      "qwen35_27b_abl01",
+      "Qwen3.5-Abl-0.1",
+      "Qwen"
+    ],
+    [
+      "qwen35_27b_abl05",
+      "Qwen3.5-Abl-0.5",
+      "Qwen"
+    ],
+    [
+      "qwen35_27b_random",
+      "Qwen3.5-Random",
+      "Qwen"
+    ],
+    [
+      "qwen35_27b_sugmin",
+      "Qwen3.5-SugMin",
+      "Qwen"
+    ],
+    [
+      "qwen35_27b_sugorc",
+      "Qwen3.5-SugOrc",
+      "Qwen"
+    ],
+    [
+      "qwen35_35b_a3b",
+      "Qwen3.5-MoE",
+      "Qwen"
+    ],
+    [
+      "qwen35_35b_a3b_base",
+      "Qwen3.5-MoE-Base",
+      "Qwen"
+    ],
+    [
+      "qwen35_35b_a3b_random",
+      "Qwen3.5-Random",
+      "Qwen"
+    ],
+    [
+      "qwen35_35b_a3b_sugmin",
+      "Qwen3.5-SugMin",
+      "Qwen"
+    ],
+    [
+      "qwen35_35b_a3b_sugorc",
+      "Qwen3.5-SugOrc",
+      "Qwen"
+    ],
+    [
+      "qwen35_9b",
+      "Qwen3.5",
+      "Qwen"
+    ],
+    [
+      "qwen35_9b_base",
+      "Qwen3.5-Base",
+      "Qwen"
+    ],
+    [
+      "qwen35_9b_random",
+      "Qwen3.5-Random",
+      "Qwen"
+    ],
+    [
+      "qwen35_9b_shuf_games",
+      "Qwen3.5-Shuf-Games",
+      "Qwen"
+    ],
+    [
+      "qwen35_9b_shuf_levels",
+      "Qwen3.5-Shuf-Levels",
+      "Qwen"
+    ],
+    [
+      "qwen35_9b_shuf_plays",
+      "Qwen3.5-Shuf-Plays",
+      "Qwen"
+    ],
+    [
+      "qwen35_9b_sugmin",
+      "Qwen3.5-SugMin",
+      "Qwen"
+    ],
+    [
+      "qwen35_9b_sugorc",
+      "Qwen3.5-SugOrc",
+      "Qwen"
+    ]
+  ],
+  "combos": [
+    {
+      "model": "ddqn",
+      "variant": "<NA>",
+      "stream": "<NA>",
+      "band": "full",
+      "rows": 9639,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        4
+      ],
+      "n_unique_layers": 3,
+      "layers_min_max": [
+        0,
+        2
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 63,
+      "actual_subj_layer_cells": 63,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "ddqn",
+      "variant": "<NA>",
+      "stream": "<NA>",
+      "band": "main",
+      "rows": 9639,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        4
+      ],
+      "n_unique_layers": 3,
+      "layers_min_max": [
+        0,
+        2
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 63,
+      "actual_subj_layer_cells": 63,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "ds32b_mt",
+      "variant": "all",
+      "stream": "attn",
+      "band": "full",
+      "rows": 38097,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        -1
+      ],
+      "n_unique_layers": 64,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 256,
+      "actual_subj_layer_cells": 249,
+      "missing_subj_layer_cells": [
+        [
+          "sub-29",
+          24
+        ],
+        [
+          "sub-29",
+          25
+        ],
+        [
+          "sub-29",
+          26
+        ],
+        [
+          "sub-29",
+          27
+        ],
+        [
+          "sub-29",
+          28
+        ],
+        [
+          "sub-29",
+          29
+        ],
+        [
+          "sub-29",
+          30
+        ]
+      ],
+      "missing_count": 7
+    },
+    {
+      "model": "ds32b_mt",
+      "variant": "all",
+      "stream": "attn",
+      "band": "main",
+      "rows": 38097,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        -1
+      ],
+      "n_unique_layers": 64,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 256,
+      "actual_subj_layer_cells": 249,
+      "missing_subj_layer_cells": [
+        [
+          "sub-29",
+          24
+        ],
+        [
+          "sub-29",
+          25
+        ],
+        [
+          "sub-29",
+          26
+        ],
+        [
+          "sub-29",
+          27
+        ],
+        [
+          "sub-29",
+          28
+        ],
+        [
+          "sub-29",
+          29
+        ],
+        [
+          "sub-29",
+          30
+        ]
+      ],
+      "missing_count": 7
+    },
+    {
+      "model": "ds32b_mt",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 39168,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        -1
+      ],
+      "n_unique_layers": 64,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 256,
+      "actual_subj_layer_cells": 256,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "ds32b_mt",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 39168,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        -1
+      ],
+      "n_unique_layers": 64,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 256,
+      "actual_subj_layer_cells": 256,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "ds32b_mt",
+      "variant": "all",
+      "stream": "mlp",
+      "band": "full",
+      "rows": 29376,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        -1
+      ],
+      "n_unique_layers": 64,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 256,
+      "actual_subj_layer_cells": 192,
+      "missing_subj_layer_cells": [
+        [
+          "sub-13",
+          1
+        ],
+        [
+          "sub-13",
+          2
+        ],
+        [
+          "sub-13",
+          3
+        ],
+        [
+          "sub-13",
+          4
+        ],
+        [
+          "sub-13",
+          5
+        ],
+        [
+          "sub-13",
+          6
+        ],
+        [
+          "sub-13",
+          7
+        ],
+        [
+          "sub-13",
+          8
+        ],
+        [
+          "sub-13",
+          9
+        ],
+        [
+          "sub-13",
+          10
+        ],
+        [
+          "sub-13",
+          31
+        ],
+        [
+          "sub-13",
+          32
+        ],
+        [
+          "sub-13",
+          33
+        ],
+        [
+          "sub-13",
+          34
+        ],
+        [
+          "sub-13",
+          35
+        ],
+        [
+          "sub-13",
+          36
+        ],
+        [
+          "sub-13",
+          37
+        ],
+        [
+          "sub-13",
+          38
+        ],
+        [
+          "sub-13",
+          39
+        ],
+        [
+          "sub-13",
+          40
+        ],
+        [
+          "sub-13",
+          41
+        ],
+        [
+          "sub-13",
+          42
+        ],
+        [
+          "sub-13",
+          43
+        ],
+        [
+          "sub-13",
+          44
+        ],
+        [
+          "sub-13",
+          45
+        ],
+        [
+          "sub-13",
+          46
+        ],
+        [
+          "sub-13",
+          47
+        ],
+        [
+          "sub-13",
+          48
+        ],
+        [
+          "sub-13",
+          49
+        ],
+        [
+          "sub-13",
+          50
+        ]
+      ],
+      "missing_count": 64
+    },
+    {
+      "model": "ds32b_mt",
+      "variant": "all",
+      "stream": "mlp",
+      "band": "main",
+      "rows": 29376,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        -1
+      ],
+      "n_unique_layers": 64,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 256,
+      "actual_subj_layer_cells": 192,
+      "missing_subj_layer_cells": [
+        [
+          "sub-13",
+          1
+        ],
+        [
+          "sub-13",
+          2
+        ],
+        [
+          "sub-13",
+          3
+        ],
+        [
+          "sub-13",
+          4
+        ],
+        [
+          "sub-13",
+          5
+        ],
+        [
+          "sub-13",
+          6
+        ],
+        [
+          "sub-13",
+          7
+        ],
+        [
+          "sub-13",
+          8
+        ],
+        [
+          "sub-13",
+          9
+        ],
+        [
+          "sub-13",
+          10
+        ],
+        [
+          "sub-13",
+          31
+        ],
+        [
+          "sub-13",
+          32
+        ],
+        [
+          "sub-13",
+          33
+        ],
+        [
+          "sub-13",
+          34
+        ],
+        [
+          "sub-13",
+          35
+        ],
+        [
+          "sub-13",
+          36
+        ],
+        [
+          "sub-13",
+          37
+        ],
+        [
+          "sub-13",
+          38
+        ],
+        [
+          "sub-13",
+          39
+        ],
+        [
+          "sub-13",
+          40
+        ],
+        [
+          "sub-13",
+          41
+        ],
+        [
+          "sub-13",
+          42
+        ],
+        [
+          "sub-13",
+          43
+        ],
+        [
+          "sub-13",
+          44
+        ],
+        [
+          "sub-13",
+          45
+        ],
+        [
+          "sub-13",
+          46
+        ],
+        [
+          "sub-13",
+          47
+        ],
+        [
+          "sub-13",
+          48
+        ],
+        [
+          "sub-13",
+          49
+        ],
+        [
+          "sub-13",
+          50
+        ]
+      ],
+      "missing_count": 64
+    },
+    {
+      "model": "dsv32",
+      "variant": "compressed",
+      "stream": "main",
+      "band": "full",
+      "rows": 195840,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        61
+      ],
+      "n_unique_layers": 61,
+      "layers_min_max": [
+        1,
+        61
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 1281,
+      "actual_subj_layer_cells": 1280,
+      "missing_subj_layer_cells": [
+        [
+          "sub-31",
+          61
+        ]
+      ],
+      "missing_count": 1
+    },
+    {
+      "model": "dsv32",
+      "variant": "compressed",
+      "stream": "main",
+      "band": "main",
+      "rows": 195840,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        61
+      ],
+      "n_unique_layers": 61,
+      "layers_min_max": [
+        1,
+        61
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 1281,
+      "actual_subj_layer_cells": 1280,
+      "missing_subj_layer_cells": [
+        [
+          "sub-31",
+          61
+        ]
+      ],
+      "missing_count": 1
+    },
+    {
+      "model": "dsv4_flash",
+      "variant": "compressed",
+      "stream": "main",
+      "band": "full",
+      "rows": 138159,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        43
+      ],
+      "n_unique_layers": 43,
+      "layers_min_max": [
+        1,
+        43
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 903,
+      "actual_subj_layer_cells": 903,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "dsv4_flash",
+      "variant": "compressed",
+      "stream": "main",
+      "band": "main",
+      "rows": 138159,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        43
+      ],
+      "n_unique_layers": 43,
+      "layers_min_max": [
+        1,
+        43
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 903,
+      "actual_subj_layer_cells": 903,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "dsv4_flash_base",
+      "variant": "compressed",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        43
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        43
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "dsv4_flash_base",
+      "variant": "compressed",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        43
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        43
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "dsv4_pro",
+      "variant": "compressed",
+      "stream": "main",
+      "band": "full",
+      "rows": 195993,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        61
+      ],
+      "n_unique_layers": 61,
+      "layers_min_max": [
+        1,
+        61
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 1281,
+      "actual_subj_layer_cells": 1281,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "dsv4_pro",
+      "variant": "compressed",
+      "stream": "main",
+      "band": "main",
+      "rows": 195993,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        61
+      ],
+      "n_unique_layers": 61,
+      "layers_min_max": [
+        1,
+        61
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 1281,
+      "actual_subj_layer_cells": 1281,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "ez",
+      "variant": "<NA>",
+      "stream": "<NA>",
+      "band": "full",
+      "rows": 35343,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        15
+      ],
+      "n_unique_layers": 11,
+      "layers_min_max": [
+        0,
+        10
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 231,
+      "actual_subj_layer_cells": 231,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "ez",
+      "variant": "<NA>",
+      "stream": "<NA>",
+      "band": "main",
+      "rows": 35343,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        15
+      ],
+      "n_unique_layers": 11,
+      "layers_min_max": [
+        0,
+        10
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 231,
+      "actual_subj_layer_cells": 231,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "hrr",
+      "variant": "<NA>",
+      "stream": "<NA>",
+      "band": "full",
+      "rows": 3213,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        1
+      ],
+      "n_unique_layers": 1,
+      "layers_min_max": [
+        0,
+        0
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 21,
+      "actual_subj_layer_cells": 21,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "hrr",
+      "variant": "<NA>",
+      "stream": "<NA>",
+      "band": "main",
+      "rows": 3213,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        1
+      ],
+      "n_unique_layers": 1,
+      "layers_min_max": [
+        0,
+        0
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 21,
+      "actual_subj_layer_cells": 21,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_122b_a10b",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 154224,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        48
+      ],
+      "n_unique_layers": 48,
+      "layers_min_max": [
+        1,
+        48
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 1008,
+      "actual_subj_layer_cells": 1008,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_122b_a10b",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 154224,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        48
+      ],
+      "n_unique_layers": 48,
+      "layers_min_max": [
+        1,
+        48
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 1008,
+      "actual_subj_layer_cells": 1008,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 205479,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 64,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 1344,
+      "actual_subj_layer_cells": 1343,
+      "missing_subj_layer_cells": [
+        [
+          "sub-20",
+          23
+        ]
+      ],
+      "missing_count": 1
+    },
+    {
+      "model": "qwen35_27b",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 205479,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 64,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 1344,
+      "actual_subj_layer_cells": 1343,
+      "missing_subj_layer_cells": [
+        [
+          "sub-20",
+          23
+        ]
+      ],
+      "missing_count": 1
+    },
+    {
+      "model": "qwen35_27b_abl01",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_abl01",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_abl05",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_abl05",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_random",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_random",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_sugmin",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 32130,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 10,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 210,
+      "actual_subj_layer_cells": 210,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_sugmin",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 32130,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 10,
+      "layers_min_max": [
+        1,
+        64
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 210,
+      "actual_subj_layer_cells": 210,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_sugorc",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_27b_sugorc",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        64
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b",
+      "variant": "all",
+      "stream": "attn",
+      "band": "full",
+      "rows": 22797,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 39,
+      "layers_min_max": [
+        1,
+        39
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 156,
+      "actual_subj_layer_cells": 149,
+      "missing_subj_layer_cells": [
+        [
+          "sub-13",
+          20
+        ],
+        [
+          "sub-13",
+          30
+        ],
+        [
+          "sub-25",
+          20
+        ],
+        [
+          "sub-27",
+          10
+        ],
+        [
+          "sub-29",
+          10
+        ],
+        [
+          "sub-29",
+          20
+        ],
+        [
+          "sub-29",
+          30
+        ]
+      ],
+      "missing_count": 7
+    },
+    {
+      "model": "qwen35_35b_a3b",
+      "variant": "all",
+      "stream": "attn",
+      "band": "main",
+      "rows": 22797,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 39,
+      "layers_min_max": [
+        1,
+        39
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 156,
+      "actual_subj_layer_cells": 149,
+      "missing_subj_layer_cells": [
+        [
+          "sub-13",
+          20
+        ],
+        [
+          "sub-13",
+          30
+        ],
+        [
+          "sub-25",
+          20
+        ],
+        [
+          "sub-27",
+          10
+        ],
+        [
+          "sub-29",
+          10
+        ],
+        [
+          "sub-29",
+          20
+        ],
+        [
+          "sub-29",
+          30
+        ]
+      ],
+      "missing_count": 7
+    },
+    {
+      "model": "qwen35_35b_a3b",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 128520,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 40,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 840,
+      "actual_subj_layer_cells": 840,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 128520,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 40,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 840,
+      "actual_subj_layer_cells": 840,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b",
+      "variant": "all",
+      "stream": "mlp",
+      "band": "full",
+      "rows": 23103,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 40,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 160,
+      "actual_subj_layer_cells": 151,
+      "missing_subj_layer_cells": [
+        [
+          "sub-13",
+          10
+        ],
+        [
+          "sub-13",
+          20
+        ],
+        [
+          "sub-13",
+          30
+        ],
+        [
+          "sub-25",
+          20
+        ],
+        [
+          "sub-27",
+          10
+        ],
+        [
+          "sub-27",
+          20
+        ],
+        [
+          "sub-27",
+          30
+        ],
+        [
+          "sub-27",
+          40
+        ],
+        [
+          "sub-29",
+          10
+        ]
+      ],
+      "missing_count": 9
+    },
+    {
+      "model": "qwen35_35b_a3b",
+      "variant": "all",
+      "stream": "mlp",
+      "band": "main",
+      "rows": 23103,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 40,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 160,
+      "actual_subj_layer_cells": 151,
+      "missing_subj_layer_cells": [
+        [
+          "sub-13",
+          10
+        ],
+        [
+          "sub-13",
+          20
+        ],
+        [
+          "sub-13",
+          30
+        ],
+        [
+          "sub-25",
+          20
+        ],
+        [
+          "sub-27",
+          10
+        ],
+        [
+          "sub-27",
+          20
+        ],
+        [
+          "sub-27",
+          30
+        ],
+        [
+          "sub-27",
+          40
+        ],
+        [
+          "sub-29",
+          10
+        ]
+      ],
+      "missing_count": 9
+    },
+    {
+      "model": "qwen35_35b_a3b_base",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b_base",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b_random",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b_random",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b_sugmin",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b_sugmin",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b_sugorc",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_35b_a3b_sugorc",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        40
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        40
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b",
+      "variant": "all",
+      "stream": "attn",
+      "band": "full",
+      "rows": 19584,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 32,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 128,
+      "actual_subj_layer_cells": 128,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b",
+      "variant": "all",
+      "stream": "attn",
+      "band": "main",
+      "rows": 19584,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 32,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 128,
+      "actual_subj_layer_cells": 128,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 102816,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 32,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 672,
+      "actual_subj_layer_cells": 672,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 102816,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 32,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 672,
+      "actual_subj_layer_cells": 672,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b",
+      "variant": "all",
+      "stream": "mlp",
+      "band": "full",
+      "rows": 19584,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 32,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 128,
+      "actual_subj_layer_cells": 128,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b",
+      "variant": "all",
+      "stream": "mlp",
+      "band": "main",
+      "rows": 19584,
+      "n_subjects": 4,
+      "subjects": [
+        "sub-13",
+        "sub-25",
+        "sub-27",
+        "sub-29"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 32,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 128,
+      "actual_subj_layer_cells": 128,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_base",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_base",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_random",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_random",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_shuf_games",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 3213,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 1,
+      "layers_min_max": [
+        16,
+        16
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 21,
+      "actual_subj_layer_cells": 21,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_shuf_games",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 3213,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 1,
+      "layers_min_max": [
+        16,
+        16
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 21,
+      "actual_subj_layer_cells": 21,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_shuf_levels",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 3213,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 1,
+      "layers_min_max": [
+        16,
+        16
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 21,
+      "actual_subj_layer_cells": 21,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_shuf_levels",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 3213,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 1,
+      "layers_min_max": [
+        16,
+        16
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 21,
+      "actual_subj_layer_cells": 21,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_shuf_plays",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 3213,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 1,
+      "layers_min_max": [
+        16,
+        16
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 21,
+      "actual_subj_layer_cells": 21,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_shuf_plays",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 3213,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 1,
+      "layers_min_max": [
+        16,
+        16
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 21,
+      "actual_subj_layer_cells": 21,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_sugmin",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_sugmin",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_sugorc",
+      "variant": "all",
+      "stream": "main",
+      "band": "full",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    },
+    {
+      "model": "qwen35_9b_sugorc",
+      "variant": "all",
+      "stream": "main",
+      "band": "main",
+      "rows": 22491,
+      "n_subjects": 21,
+      "subjects": [
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32"
+      ],
+      "n_layers_col": [
+        32
+      ],
+      "n_unique_layers": 7,
+      "layers_min_max": [
+        1,
+        32
+      ],
+      "n_rois": 25,
+      "sides": [
+        "left",
+        "midline",
+        "right"
+      ],
+      "partitions": [
+        0,
+        1,
+        2
+      ],
+      "expected_subj_layer_cells": 147,
+      "actual_subj_layer_cells": 147,
+      "missing_subj_layer_cells": [],
+      "missing_count": 0
+    }
+  ]
+}

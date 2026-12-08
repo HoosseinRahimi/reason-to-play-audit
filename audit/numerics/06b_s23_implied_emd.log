@@ -1,0 +1,15 @@
+PDF: 2605.08019v1_Reason_to_Play.pdf, stream 84; x ticks (px) [312.409507, 498.751264, 685.093021] -> 0.4/0.6/0.8
+legend label      x (S23)  implied EMD   Fig 3 / released EMD
+DDQN               0.2559        2.908                  3.065
+EfficientZero      0.2460        3.066                  3.223
+EMPA/HRR           0.7509        0.332                  0.487
+V3.2               0.8015        0.248                  0.349
+V4-Flash           0.6457        0.549                  0.647
+V4-Pro             0.7494        0.334                  0.281
+Q-9B               0.7507        0.332                  0.286
+Q-27B              0.7867        0.271                  0.392
+Q-35B              0.7308        0.368                  0.377
+Q-122B             0.8460        0.182                  0.319
+
+For comparison, 1/(1+0.647) = 0.6072 (V4-Flash with the Fig 3 EMD, released table), 1/(1+0.331) = 0.7513 (rebuilt)
+Implied S23 EMDs differ from the Fig 3 EMDs for most models, so S23 uses a different (unreproduced) EMD variant; whether the V4-Flash point inherits the export defect is therefore unverified.

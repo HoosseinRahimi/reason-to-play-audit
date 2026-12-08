@@ -1,0 +1,63 @@
+Found 192 elaborate human replay files.
+  Processed 48/192 files...
+  Processed 96/192 files...
+  Processed 144/192 files...
+  Processed 192/192 files...
+
+=== 1. PLAY-LEVEL INVENTORY ===
+Total plays across all 192 files: 6994
+Unique _ids: 6994, duplicated _ids: 0
+Practice plays (run_id==0 or game not in GAMES): 0
+Non-practice plays: 6994
+  Levels 0..8: 6652
+  Levels >8:   342 (levels: Counter({11: 121, 9: 113, 10: 108}))
+  Levels <0:   0
+vgfmri3 subjects (11): ['sub-01', 'sub-02', 'sub-03', 'sub-04', 'sub-05', 'sub-06', 'sub-07', 'sub-08', 'sub-09', 'sub-10', 'sub-11']
+vgfmri4 subjects (21): ['sub-12', 'sub-13', 'sub-14', 'sub-15', 'sub-16', 'sub-17', 'sub-18', 'sub-19', 'sub-20', 'sub-21', 'sub-22', 'sub-23', 'sub-24', 'sub-25', 'sub-26', 'sub-27', 'sub-28', 'sub-29', 'sub-30', 'sub-31', 'sub-32']
+Overlap: []
+Cells with >1 run_id: 0
+
+=== 2. MISSING LEVELS IN 0..8 (expected 32*6*9 = 1728) ===
+Present cells (0..8): 1713
+Missing cells (0..8): 15
+  MISSING: ('sub-09', 'vgfmri3', 'chase', 6)
+  MISSING: ('sub-09', 'vgfmri3', 'chase', 7)
+  MISSING: ('sub-09', 'vgfmri3', 'chase', 8)
+  MISSING: ('sub-09', 'vgfmri3', 'helper', 6)
+  MISSING: ('sub-09', 'vgfmri3', 'helper', 7)
+  MISSING: ('sub-09', 'vgfmri3', 'helper', 8)
+  MISSING: ('sub-09', 'vgfmri3', 'lemmings', 6)
+  MISSING: ('sub-09', 'vgfmri3', 'lemmings', 7)
+  MISSING: ('sub-09', 'vgfmri3', 'lemmings', 8)
+  MISSING: ('sub-11', 'vgfmri3', 'lemmings', 6)
+  MISSING: ('sub-11', 'vgfmri3', 'lemmings', 7)
+  MISSING: ('sub-11', 'vgfmri3', 'lemmings', 8)
+  MISSING: ('sub-11', 'vgfmri3', 'plaqueattack', 6)
+  MISSING: ('sub-11', 'vgfmri3', 'plaqueattack', 7)
+  MISSING: ('sub-11', 'vgfmri3', 'plaqueattack', 8)
+
+=== 3. LEVELS > 8 BREAKDOWN (n=144 cells) ===
+  bait         : cells=24, solved=15, no_win=9
+  chase        : cells=24, solved=20, no_win=4
+  helper       : cells=24, solved=14, no_win=10
+  lemmings     : cells=24, solved=16, no_win=8
+  plaqueattack : cells=24, solved=15, no_win=9
+  zelda        : cells=24, solved=20, no_win=4
+  Total >8 solved: 100/144
+  By subject: {'sub-01': 18, 'sub-02': 18, 'sub-03': 18, 'sub-04': 18, 'sub-05': 18, 'sub-06': 18, 'sub-07': 18, 'sub-08': 18}
+
+Wrote audit2/numerics/human_full_cell_inventory.csv (1857 rows)
+
+=== 4. TABLE S0b (p. 35) RECONSTRUCTION ===
+  avoidgeorge  : paper=(189,  70, 37.0%) | all_lvls=(189,  70, 37.0%) | lvl0-8_reached=(189,  70, 37.0%) | lvl0-8_avail=(189,  70, 37.0%)
+  bait         : paper=(312,  69, 22.1%) | all_lvls=(312,  69, 22.1%) | lvl0-8_reached=(288,  60, 20.8%) | lvl0-8_avail=(288,  60, 20.8%)
+  chase        : paper=(309, 143, 46.3%) | all_lvls=(309, 143, 46.3%) | lvl0-8_reached=(285, 139, 48.8%) | lvl0-8_avail=(288, 142, 49.3%)
+  helper       : paper=(309,  66, 21.4%) | all_lvls=(309,  66, 21.4%) | lvl0-8_reached=(285,  56, 19.6%) | lvl0-8_avail=(288,  59, 20.5%)
+  lemmings     : paper=(306,  66, 21.6%) | all_lvls=(306,  66, 21.6%) | lvl0-8_reached=(282,  58, 20.6%) | lvl0-8_avail=(288,  64, 22.2%)
+  plaqueattack : paper=(120,  17, 14.2%) | all_lvls=(120,  17, 14.2%) | lvl0-8_reached=( 96,   8,  8.3%) | lvl0-8_avail=( 99,  11, 11.1%)
+  zelda        : paper=(312,  23,  7.4%) | all_lvls=(312,  23,  7.4%) | lvl0-8_reached=(288,  19,  6.6%) | lvl0-8_avail=(288,  19,  6.6%)
+  All games    : paper=(1857, 454, 24.4%) | all_lvls=(1857, 454, 24.4%) | lvl0-8_reached=(1713, 410, 23.9%) | lvl0-8_avail=(1728, 425, 24.6%)
+
+=== 5. FIGURE S17 CHECK (Bait v4 Level 0 first attempt, n=21) ===
+  pl['actions']     : n=21, isolated=21, median_iso=1.0, unique_by_step_5=21/21
+  frames action_log : n=21, isolated=21, median_iso=55.0, unique_by_step_5=0/21

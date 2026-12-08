@@ -1,0 +1,551 @@
+model,short_model,rationale_mode,suggestion_level,game,cohort,level,observed_pc,disc_decisions,disc_nonwait,disc_frames,disc_episodes,disc_wall_s,disc_game_s,disc_input_tokens,disc_output_tokens,disc_reasoning_tokens,disc_cost,disc_reasoning_chars,disc_llm_calls
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,avoidgeorge,vgfmri4,0,True,100,22,400,1,263.27123498916626,20.0,642850,668,0,0.1094758076,0,100
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,avoidgeorge,vgfmri4,0,True,100,95,400,1,2343.263664960861,20.0,2304348,51052,49029,0.6083973668,176617,101
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,avoidgeorge,vgfmri4,1,True,103,103,412,2,2398.5763330459595,20.6,2942302,67752,72039,0.8928802769999999,149690,105
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,bait,vgfmri3,0,True,16,16,62,1,33.18513488769531,3.1,22101,107,0,0.00435834,0,16
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,bait,vgfmri3,1,True,194,194,774,2,564.9333724975586,38.7,2974142,1280,0,0.7049316564,0,194
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri3,0,True,31,31,122,1,184.4579496383667,6.1000000000000005,135246,3774,2870,0.022249851,11121,31
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri3,1,True,36,36,142,1,247.40344953536987,7.1000000000000005,550168,5345,3836,0.10100374,12081,36
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri3,2,True,57,57,226,1,736.9533772468567,11.3,1299396,15855,13044,0.412659741,39471,58
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri3,3,True,40,40,156,2,744.0865235328674,7.800000000000001,1024912,17749,17031,0.336798044,51388,42
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri3,4,True,62,62,246,1,650.4753770828247,12.3,1455887,13264,10975,0.452504828,34532,62
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri3,5,True,68,68,270,1,1417.8293101787567,13.5,1678503,34756,31036,0.526486921,71343,69
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri3,6,True,45,45,178,1,1310.6557886600494,8.9,1120336,20558,18940,0.35226253,41619,46
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,bait,vgfmri4,0,True,27,27,106,1,54.065463066101074,5.300000000000001,52389,189,0,0.0079821922,0,27
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,bait,vgfmri4,1,True,52,52,206,1,110.36175346374512,10.3,465823,361,0,0.084526041,0,52
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,0,True,27,27,106,1,0.0,5.300000000000001,101589,2760,2342,0.021474032,8361,27
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,1,True,26,26,102,1,0.0,5.1000000000000005,355889,3555,2945,0.06531116000000001,10376,26
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,2,True,30,30,118,1,0.0,5.9,694779,9955,7569,0.227631162,22094,31
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,3,True,44,44,172,2,0.0,8.6,980460,10778,9538,0.2915262648,31633,45
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,4,True,26,26,102,1,0.0,5.1000000000000005,555639,6403,5238,0.17106096,16827,26
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,5,True,82,82,326,1,0.0,16.3,2015165,42386,40969,0.619502405,62195,85
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,6,True,54,54,214,1,0.0,10.700000000000001,1159413,20186,16229,0.347318076,50602,54
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,7,True,78,78,308,2,0.0,15.4,2022731,63185,57706,0.5403567428,178522,78
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,8,True,53,53,210,1,0.0,10.5,1264710,39699,25950,0.3640203696,45571,56
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,chase,vgfmri3,0,True,13,12,50,1,28.783472776412964,2.5,15132,94,0,0.0019837096,0,13
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri3,0,True,11,11,42,1,183.08080554008484,2.1,29998,3042,2654,0.006879431,9331,11
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri3,1,True,26,26,102,1,433.6472342014313,5.1000000000000005,525994,13047,12608,0.11493045,40782,26
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri3,2,True,94,94,374,1,1894.265742301941,18.7,2628505,48879,45131,0.832489938,139165,95
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri3,3,True,331,330,1318,6,6091.744382381439,65.9,8926428,152647,136736,2.7537672779999998,347850,338
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,chase,vgfmri4,0,True,285,285,1138,1,722.5006048679352,56.900000000000006,3569588,1951,0,0.7919872712,0,285
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri4,0,True,83,83,330,1,1495.108612537384,16.5,1547550,36820,34911,0.426927936,121679,83
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri4,1,True,53,53,210,1,2146.4366240501404,10.5,1703939,43934,41156,0.573101454,128914,56
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri4,2,True,30,30,118,1,936.3769419193268,5.9,900599,22353,20086,0.29262757,68263,30
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri4,3,True,372,372,1480,4,10401.08163189888,74.0,10054912,245053,226368,2.9846521630000002,661474,382
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,helper,vgfmri3,0,True,48,48,192,1,89.540536403656,9.600000000000001,192414,328,0,0.029119,0,48
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,helper,vgfmri3,1,True,51,51,204,1,153.4392957687378,10.200000000000001,902972,343,0,0.1922879392,0,51
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri3,0,True,57,57,228,1,1421.6352841854095,11.4,1097005,33652,31731,0.282784766,105913,58
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri3,1,True,51,51,204,1,1209.861836194992,10.200000000000001,1395384,31739,25403,0.438120654,66170,53
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri3,2,True,193,193,770,2,4077.684101819992,38.5,4504435,74149,63479,1.406196081,223567,194
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri3,3,True,417,397,1668,3,10423.261263132095,83.4,10505513,227488,194790,3.218711889,620293,427
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri3,4,True,47,45,186,1,1743.7779772281647,9.3,1147004,43405,35127,0.431889289,100206,48
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri3,5,True,108,87,432,1,2494.9828400611877,21.6,2544004,63267,53197,0.857043799,171654,110
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,helper,vgfmri4,0,True,66,66,264,1,101.69609808921814,13.200000000000001,348789,397,0,0.049253799,0,66
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,helper,vgfmri4,1,True,51,51,204,1,210.64949941635132,10.200000000000001,962461,334,0,0.299188281,0,51
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri4,0,True,51,51,204,1,0.0,10.200000000000001,874490,24423,23402,0.233891691,76615,54
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri4,1,True,54,54,216,1,0.0,10.8,1218500,27206,24333,0.37603933700000003,80477,55
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri4,2,True,104,104,414,1,0.0,20.700000000000003,2233103,111937,68828,0.854432129,122152,109
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri4,3,True,63,60,250,1,0.0,12.5,1509675,55639,52676,0.47650502,166743,65
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri4,4,True,54,54,216,1,0.0,10.8,1326299,121620,107394,0.4923986568,101977,57
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri4,5,True,77,65,306,1,0.0,15.3,1490010,41049,36839,0.5095996958,124051,78
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri4,6,True,138,106,552,1,0.0,27.6,2822480,107864,97537,0.9505940594,181478,140
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,lemmings,vgfmri3,0,True,79,79,315,1,164.23030853271484,15.75,444107,523,0,0.0720140298,0,79
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,lemmings,vgfmri3,1,True,84,84,335,1,347.77849292755127,16.75,1625618,540,0,0.489797035,0,84
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri3,0,True,79,74,315,1,1504.1042757034302,15.75,1613414,39170,37006,0.475037682,120476,81
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri3,1,True,84,70,335,1,2814.6995577812195,16.75,2492872,61681,49082,0.841269679,136953,87
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri3,2,True,87,87,346,1,2085.6924934387207,17.3,2518851,51915,50238,0.778104789,159755,90
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri3,3,True,262,226,1046,2,4742.5521540641785,52.300000000000004,6876155,109733,93562,2.053743689,260608,268
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri3,4,True,270,245,1074,3,5731.521258115768,53.7,6167253,128103,100549,2.029648141,280307,276
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,123.0253529548645,12.3,248454,415,0,0.0362371606,0,62
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,268.3855953216553,14.3,1278355,480,0,0.295350256,0,72
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri4,0,True,62,54,246,1,0.0,12.3,969194,29329,28822,0.188792242,91506,67
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri4,1,True,72,68,286,1,0.0,14.3,3928366,60705,52669,1.1721361332,129611,75
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri4,2,True,93,87,370,1,0.0,18.5,5428459,88453,82045,1.6639742564,215607,100
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri4,3,True,119,106,475,1,0.0,23.75,6148782,66756,64320,1.8115130868,204996,120
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri4,4,True,314,296,1248,4,0.0,62.400000000000006,16264539,217464,205126,4.789064119200001,670008,317
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,plaqueattack,vgfmri3,0,True,119,119,474,1,707.9392492771149,23.700000000000003,1131726,715,0,0.162939903,0,119
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,plaqueattack,vgfmri3,1,True,71,71,282,1,268.5816307067871,14.100000000000001,1386808,472,0,0.46220178,0,71
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,plaqueattack,vgfmri3,0,True,79,70,314,1,991.4922208786011,15.700000000000001,1121331,24689,21452,0.2721727102,73696,80
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,plaqueattack,vgfmri3,1,True,71,70,282,1,1430.7081835269928,14.100000000000001,1912884,36489,41184,0.676164899,82208,72
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,plaqueattack,vgfmri3,2,True,110,110,440,1,3657.7691626548767,22.0,3044834,75399,64229,0.964189895,176054,115
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,zelda,vgfmri3,0,True,214,111,854,2,583.8319611549377,42.7,2847615,1464,0,0.6483718072,0,214
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,0,True,54,54,214,1,522.8411209583282,10.700000000000001,627607,12780,11449,0.12200798,34187,55
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,1,True,53,53,208,2,720.0623183250427,10.4,1208086,10602,7579,0.384550577,24666,53
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,2,True,26,26,102,1,475.9016389846802,5.1000000000000005,592040,10146,7869,0.192643824,23842,26
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,3,True,57,56,226,1,1173.5168385505676,11.3,1376505,33236,41473,0.461432718,44849,58
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,4,True,47,47,186,1,1250.3686654567719,9.3,1235486,30572,32511,0.449185272,44743,51
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,5,True,51,51,202,1,1088.1463305950165,10.100000000000001,1460089,24327,20420,0.4587574,51588,55
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,6,True,71,71,280,2,1069.736668586731,14.0,1793974,21112,18389,0.5468211843999999,54076,72
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,7,True,35,35,138,2,638.4090518951416,6.9,889814,30374,20663,0.29834322,35836,37
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,8,True,39,39,152,2,798.2223565578461,7.6000000000000005,1078287,34272,43246,0.370083369,32467,41
+deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,zelda,vgfmri4,0,True,59,59,234,1,39.3259482383728,11.700000000000001,252671,413,0,0.06709995,0,59
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,0,True,46,46,182,1,0.0,9.1,296083,5844,4507,0.0480965836,11838,51
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,1,True,33,33,128,2,0.0,6.4,797304,14311,13351,0.207648052,39613,34
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,2,True,52,52,204,2,0.0,10.200000000000001,1400432,29876,28760,0.434774741,87759,52
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,3,True,37,37,146,1,0.0,7.300000000000001,954065,16540,14185,0.295783965,41018,37
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,4,True,96,91,376,4,0.0,18.8,2672926,52201,46211,0.9053612767999999,134727,100
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,5,True,101,85,400,3,0.0,20.0,2948018,80474,73106,0.8864283678,212693,104
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,6,True,30,28,118,1,0.0,5.9,898369,31177,29694,0.280575358,73461,31
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,7,True,40,40,158,1,0.0,7.9,1071781,18429,14312,0.3059949124,48001,40
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,8,True,54,54,214,1,0.0,10.700000000000001,1377018,33313,25063,0.4154421264,36842,58
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,0,True,34,34,134,1,0.0,6.7,0,0,0,0.0,47201,34
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,1,True,33,33,128,2,0.0,6.4,0,0,0,0.0,26187,33
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,2,True,28,27,110,1,0.0,5.5,0,0,0,0.0,39973,28
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,3,True,37,37,146,1,0.0,7.300000000000001,0,0,0,0.0,31548,37
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,4,True,58,58,228,2,0.0,11.4,0,0,0,0.0,57940,58
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,5,True,62,62,244,2,0.0,12.200000000000001,0,0,0,0.0,52457,62
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,6,True,23,23,90,1,0.0,4.5,0,0,0,0.0,15980,23
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,7,True,42,42,166,1,0.0,8.3,0,0,0,0.0,27387,42
+deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,8,True,52,52,206,1,0.0,10.3,0,0,0,0.0,58148,52
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,avoidgeorge,vgfmri4,0,True,100,99,400,1,133.16805863380432,20.0,642850,664,0,0.031492456,0,100
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,avoidgeorge,vgfmri4,0,True,100,100,400,1,7024.042799949646,20.0,2297805,31929,25791,0.230166132,94303,104
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,bait,vgfmri3,0,True,171,43,682,2,571.8482167720795,34.1,1575108,31140,30066,0.068726112,0,171
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,bait,vgfmri3,1,True,43,43,170,1,1035.8527376651764,8.5,1005855,83074,82774,0.056546083999999996,0,43
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri3,0,True,27,27,106,1,952.6622843742371,5.300000000000001,82055,2286,1740,0.006995492,6908,27
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri3,1,True,36,36,142,1,962.246787071228,7.1000000000000005,511252,4722,3339,0.047149984,13223,36
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri3,2,True,57,57,226,1,2195.7766587734222,11.3,2406455,14227,9809,0.221353692,34875,59
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri3,3,True,40,40,156,2,2821.746214389801,7.800000000000001,3218316,14418,10602,0.354277952,41837,40
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri3,4,True,66,66,262,1,4892.014525175095,13.100000000000001,7315792,14096,9668,0.855724352,28446,67
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri3,5,True,72,72,286,1,5921.1702563762665,14.3,11740256,20372,13988,1.3597528,55303,72
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri3,6,True,57,57,226,1,833.9232604503632,11.3,12762037,13993,13351,1.542547412,35493,58
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,bait,vgfmri4,0,True,31,31,122,1,98.47033405303955,6.1000000000000005,66387,4064,3848,0.004884068,0,31
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,bait,vgfmri4,1,True,30,30,118,1,172.79601430892944,5.9,248691,10528,10318,0.012862948,0,30
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,bait,vgfmri4,2,True,31,31,122,1,931.5798273086548,6.1000000000000005,492843,76722,76505,0.037996084,0,31
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,bait,vgfmri4,3,True,66,66,260,2,1403.9943251609802,13.0,1998767,98546,98094,0.157401188,0,66
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,0,True,27,27,106,1,716.9144582748413,5.300000000000001,86705,2053,1448,0.007007812,5731,27
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,1,True,36,36,142,1,929.2395951747894,7.1000000000000005,473943,2704,1817,0.046178580000000004,7179,36
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,2,True,31,31,122,1,866.5027358531952,6.1000000000000005,862847,6796,4613,0.083048084,18193,31
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,3,True,42,42,164,2,1767.7465584278107,8.200000000000001,2166251,8367,6209,0.22232574,22162,43
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,4,True,26,26,102,1,1127.8966734409332,5.1000000000000005,1843629,7263,5183,0.197235332,20506,26
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,5,True,42,42,166,1,2374.1269369125366,8.3,3941923,12706,8922,0.385803348,35204,42
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,6,True,52,52,206,1,4458.299508333206,10.3,7092623,16541,10929,0.838010348,33943,54
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,7,True,244,179,974,2,4523.842110157013,48.7,52272842,102753,93020,6.054649572,259872,257
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,8,True,69,68,274,1,1379.5140221118927,13.700000000000001,15122756,20007,17305,1.85470396,47779,70
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,chase,vgfmri3,0,True,47,47,186,1,108.99735069274902,9.3,128216,5082,4790,0.010120184,0,47
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,chase,vgfmri3,1,True,54,54,214,1,1170.2069675922394,10.700000000000001,491815,92879,92501,0.045228988,0,54
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri3,0,True,11,11,42,1,632.4439685344696,2.1,24614,2010,1360,0.002689848,5411,11
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri3,1,True,112,112,446,1,7815.139040470123,22.3,4339926,48329,38812,0.459583712,139860,115
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri3,2,True,60,60,238,1,4712.486359119415,11.9,5370869,11788,7950,0.663357212,31256,61
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri3,3,True,317,317,1264,4,6525.953981399536,63.2,56134221,83726,74654,2.6885809719999996,256912,321
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,chase,vgfmri4,0,True,30,21,118,1,198.3262219429016,5.9,58380,13410,13207,0.007584192,0,30
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,chase,vgfmri4,1,True,94,94,374,1,1794.4560782909393,18.7,1723772,131800,131142,0.094315536,0,94
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,chase,vgfmri4,2,True,253,253,1008,2,1818.463119983673,50.400000000000006,15461600,61176,59528,1.570665352,0,253
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri4,0,True,22,22,86,1,1681.2470688819885,4.3,162239,13418,10727,0.01887242,31156,23
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri4,1,True,69,69,274,1,4177.742262840271,13.700000000000001,2018196,14538,10121,0.208028128,39763,70
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri4,2,True,23,23,90,1,784.1612327098846,4.5,1145348,4265,2981,0.111338248,11836,23
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri4,3,True,113,113,450,1,10188.86131310463,22.5,10456533,28638,19740,1.140284236,72344,115
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,helper,vgfmri3,0,True,41,40,162,1,52.3437614440918,8.1,144485,1448,1197,0.008992508,0,41
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,helper,vgfmri3,1,True,54,54,216,1,1181.266041278839,10.8,931422,85182,84815,0.091838152,0,54
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri3,0,True,57,52,228,1,3979.79430270195,11.4,1184227,32635,24970,0.146343596,84052,61
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri3,1,True,63,46,252,1,4726.159597635269,12.600000000000001,4315007,17019,12164,0.46780006,46804,64
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri3,2,True,85,82,334,2,5637.5093286037445,16.7,10389330,23994,18097,1.11845076,66384,87
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri3,3,True,80,75,318,1,579.6376948356628,15.9,14003284,25653,23081,0.407928808,76190,80
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri3,4,True,65,65,254,2,2100.388018131256,12.700000000000001,13888871,35492,30667,1.95513426,110382,65
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri3,5,True,113,94,450,1,2792.702968120575,22.5,23405165,37764,33330,3.131476268,124559,113
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,helper,vgfmri4,0,True,66,66,264,1,98.35190510749817,13.200000000000001,349545,614,149,0.017396988,0,66
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,helper,vgfmri4,1,True,51,51,204,1,109.85509371757507,10.200000000000001,1192938,357,0,0.048007792,0,51
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri4,0,True,66,60,264,1,6633.796337604523,13.200000000000001,1461104,36609,29123,0.161217112,93941,69
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri4,1,True,47,46,186,1,4299.250383138657,9.3,3475242,13294,9280,0.414820168,36676,48
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri4,2,True,37,37,146,1,3291.062786579132,7.300000000000001,4183911,12467,9389,0.449290268,37242,37
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri4,3,True,87,77,348,1,900.1296911239624,17.400000000000002,13803708,26897,24247,0.43462691999999997,74388,87
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,lemmings,vgfmri3,0,True,79,79,315,1,517.8879537582397,15.75,445322,34901,34389,0.027202672,0,79
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,lemmings,vgfmri3,1,True,84,83,335,1,824.5224158763885,16.75,2285369,62001,61482,0.125411524,0,84
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri3,0,True,79,73,315,1,7156.173699855804,15.75,1885720,35756,27544,0.201156928,90013,85
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri3,1,True,84,84,335,1,6461.35239481926,16.75,7959355,19373,14256,0.8723521240000001,56155,85
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri3,2,True,163,158,650,2,2123.307180404663,32.5,30231996,57733,54580,1.707492516,164433,167
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri3,3,True,257,257,1026,2,4051.75972032547,51.300000000000004,60595844,43087,40784,6.8078658,152668,257
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,lemmings,vgfmri4,0,True,62,13,246,1,75.17901825904846,12.3,248454,4851,4474,0.015055624,0,62
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,lemmings,vgfmri4,1,True,72,28,286,1,2145.9483218193054,14.3,1392906,169475,168971,0.093422784,0,72
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,lemmings,vgfmri4,2,True,69,52,275,1,750.1463568210602,13.75,2051492,40369,39908,0.230122312,0,69
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri4,0,True,62,59,246,1,5310.996959686279,12.3,1073797,29445,24027,0.111324724,91980,64
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,5268.591771602631,14.3,5539733,31745,24392,0.672028308,89733,75
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri4,2,True,185,183,738,2,2750.368064403534,36.9,35119287,92769,89118,1.671039576,281257,188
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri4,3,True,244,201,975,2,5974.93320608139,48.75,64358064,83512,77323,8.089329024,243776,251
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri4,4,True,174,131,692,2,4393.189544200897,34.6,42737906,60391,52908,5.383834952,190436,175
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,plaqueattack,vgfmri3,0,True,118,116,472,1,224.96745705604553,23.6,1113107,830,0,0.054565012,0,118
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,plaqueattack,vgfmri3,1,True,83,81,330,1,171.35213899612427,16.5,3783524,581,0,0.157922856,0,83
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,plaqueattack,vgfmri3,0,True,93,84,370,1,5623.405710697174,18.5,1658398,29500,24125,0.18509876,78898,95
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,plaqueattack,vgfmri3,1,True,71,66,282,1,4989.790114164352,14.100000000000001,7590923,14909,10935,0.873998524,43455,71
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,plaqueattack,vgfmri3,2,True,170,170,680,2,3397.4645998477936,34.0,32989791,40398,36469,2.02767654,117924,174
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,plaqueattack,vgfmri3,3,True,121,121,482,1,1564.6695914268494,24.1,27351222,20062,18704,3.28542376,61258,121
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,plaqueattack,vgfmri3,4,True,121,121,482,1,2580.1972818374634,24.1,26739087,28137,22658,3.507815884,77071,123
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,zelda,vgfmri3,0,True,264,264,1054,2,2029.5478303432465,52.7,4822730,133189,131341,0.226728432,0,265
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,zelda,vgfmri3,1,True,77,77,304,2,865.5095493793488,15.200000000000001,3130270,38975,38459,0.371659324,0,77
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,zelda,vgfmri3,2,True,70,70,278,2,710.8098924160004,13.9,2805184,31829,31360,0.35134572000000003,0,70
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri3,0,True,49,49,194,1,1807.5466225147247,9.700000000000001,432605,7402,5065,0.039154892,18288,50
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri3,1,True,50,50,196,2,1980.4218680858612,9.8,1559171,7685,5218,0.175363356,20606,50
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri3,2,True,31,31,122,1,1922.8836760520935,6.1000000000000005,1733314,10516,6969,0.195805176,27499,31
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri3,3,True,54,54,214,1,3416.106523513794,10.700000000000001,4256861,8715,5905,0.45644566799999997,23355,54
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri3,4,True,57,57,226,1,4297.892685890198,11.3,6498101,12204,7819,0.686241052,30671,58
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri3,5,True,86,86,340,3,3244.512157678604,17.0,14561526,29884,24769,0.9137346959999999,87686,88
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,0,True,37,35,146,1,1259.3373250961304,7.300000000000001,270918,10109,7767,0.029777664,30599,37
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,1,True,25,25,98,1,1510.3043973445892,4.9,711538,5427,3745,0.072233504,14683,25
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,2,True,27,27,106,1,1820.0013608932495,5.300000000000001,1305324,10415,7184,0.152230008,28058,27
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,3,True,38,38,150,1,2739.3199203014374,7.5,3017032,16638,11146,0.35134904,42120,40
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,4,True,69,69,272,3,5251.286192893982,13.600000000000001,8202568,22488,14497,0.94262672,56326,70
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,5,True,34,34,134,1,1655.5897243022919,6.7,5303419,10344,7821,0.351808772,25233,35
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,6,True,43,43,170,2,446.6376440525055,8.5,8334646,16539,14385,0.504767704,38247,45
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,7,True,40,40,158,1,390.7440071105957,7.9,8540972,9913,8980,0.462193308,25972,40
+deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,8,True,53,52,210,1,981.2971131801605,10.5,12699630,23382,20875,1.507865076,57233,54
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,avoidgeorge,vgfmri4,0,True,100,98,400,1,3113.1704111099243,20.0,649906,99764,99105,0.469104884,0,100
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,avoidgeorge,vgfmri4,1,True,162,162,644,3,384.37496876716614,32.2,6241623,972,0,1.02860274,0,162
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,avoidgeorge,vgfmri4,0,True,100,90,400,1,3321.3308696746826,20.0,4301857,83374,63243,4.2079389,244124,101
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,avoidgeorge,vgfmri4,1,True,115,108,458,3,11150.406908750534,22.900000000000002,31585636,341492,284267,55.2083748,1015359,117
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,bait,vgfmri3,0,True,31,31,122,1,237.16178393363953,6.1000000000000005,66261,7189,6969,0.044466744,0,31
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,bait,vgfmri3,1,True,37,37,146,1,953.4049122333527,7.300000000000001,318018,29581,29322,0.14529696,0,38
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,bait,vgfmri3,2,True,717,717,2866,5,7388.042548894882,143.3,63426088,135827,131472,38.907099767999995,0,717
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri3,0,True,27,27,106,1,598.9599893093109,5.300000000000001,139280,5297,4549,0.1051836,17934,27
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri3,1,True,36,36,142,1,603.710834980011,7.1000000000000005,734740,25396,16720,0.5656468,27923,37
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri3,2,True,61,61,242,1,1192.4985702037811,12.100000000000001,3471775,24561,18096,1.2035191,55212,63
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri3,3,True,87,87,344,2,2097.0654401779175,17.2,10935506,38889,29458,5.4725446,115852,87
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri3,4,True,58,58,230,1,881.7791917324066,11.5,10820903,23377,17544,4.4384031,68607,58
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri3,5,True,68,68,270,1,4017.2872381210327,13.5,17018484,70352,49002,30.7008836,101005,70
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri3,6,True,67,67,266,1,3492.3773522377014,13.3,17344439,66804,46488,33.8761971,93939,69
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,bait,vgfmri4,0,True,29,29,114,1,298.477068901062,5.7,59186,8565,8358,0.044167232,0,29
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,bait,vgfmri4,1,True,26,26,102,1,387.7132203578949,5.1000000000000005,204184,11524,11342,0.069681664,0,26
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,bait,vgfmri4,2,True,33,33,130,1,1197.7245128154755,6.5,508261,38180,37949,0.190369456,0,33
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,0,True,28,28,110,1,573.8181421756744,5.5,137412,4874,4089,0.11836920000000001,16001,28
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,1,True,32,32,126,1,173.87136435508728,6.300000000000001,568823,5562,3905,0.3035963,15443,32
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,2,True,33,33,130,1,706.8847603797913,6.5,1201996,12594,8808,1.3918164,34544,33
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,3,True,43,43,168,2,589.753655910492,8.4,2955248,15359,10641,1.6017283999999998,41629,43
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,4,True,26,26,102,1,756.7863781452179,5.1000000000000005,2655715,14169,9135,3.1441130999999998,35711,26
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,5,True,41,41,162,1,947.2636549472809,8.1,5375149,16628,11425,6.6934816999999995,44636,41
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,6,True,54,54,214,1,1949.015347480774,10.700000000000001,9963315,40356,28482,12.9737567,66504,55
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,7,True,56,56,222,1,3734.0323894023895,11.100000000000001,12740325,45599,33452,25.6673309,130350,56
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,8,True,53,53,210,1,3389.2904257774353,10.5,12102556,32536,23596,23.8444524,91911,53
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,chase,vgfmri3,0,True,23,23,90,1,45.5893714427948,4.5,37352,143,0,0.0171042,0,23
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,chase,vgfmri3,1,True,501,501,2002,4,3211.5146157741547,100.10000000000001,17112053,78147,75120,3.3588824600000002,0,501
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri3,0,True,11,11,42,1,250.02485299110413,2.1,29213,2634,1938,0.0456985,7717,11
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri3,1,True,20,20,78,1,349.49837851524353,3.9000000000000004,317915,8526,6099,0.2702943,24127,20
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri3,2,True,124,123,494,1,4470.082264661789,24.700000000000003,12308584,129166,88547,8.1179888,334092,125
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri3,3,True,70,70,279,1,1188.1838564872742,13.950000000000001,16062092,29426,23644,5.5975956,93654,70
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri3,4,True,230,230,918,2,18781.672372341156,45.900000000000006,61235388,165532,125019,117.7584956,492347,231
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,chase,vgfmri4,0,True,134,132,534,1,10941.767583608627,26.700000000000003,822148,398500,397566,1.743342584,0,134
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,chase,vgfmri4,1,True,159,159,634,1,2978.8213682174683,31.700000000000003,3061048,84482,83429,2.495711088,0,160
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,chase,vgfmri4,2,True,187,187,744,2,9958.833091497421,37.2,5805252,463380,462130,8.211748784000001,0,191
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri4,0,True,40,40,158,1,3552.4002006053925,7.9,2053875,136230,109887,3.6430455,377195,41
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri4,1,True,39,39,154,1,2881.4754540920258,7.7,7762289,55976,44014,9.3522725,124043,40
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri4,2,True,30,30,118,1,2551.521379470825,5.9,8744454,39577,29812,14.6808266,117983,30
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri4,3,True,170,170,678,1,10494.580607652664,33.9,48378764,185633,153230,80.33681676,561287,172
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,helper,vgfmri3,0,True,54,54,216,1,2603.413114786148,10.8,240030,108434,108070,0.414121772,0,54
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,helper,vgfmri3,1,True,57,57,228,1,3431.2324554920197,11.4,758035,200282,199905,1.484717904,0,59
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri3,0,True,42,41,168,1,3196.9403562545776,8.4,2274274,96195,79056,2.8538126,298337,43
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri3,1,True,54,54,216,1,2053.6403789520264,10.8,8273371,49668,36734,11.0018983,125926,55
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri3,2,True,53,53,210,1,3049.7786507606506,10.5,14102863,31573,24790,20.2355991,97778,53
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri3,3,True,47,47,186,1,3923.671158313751,9.3,13042436,89683,69488,25.7379224,273986,48
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri3,4,True,31,31,122,1,3061.7856814861298,6.1000000000000005,8316021,31305,25344,14.5633317,99858,31
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri3,5,True,72,72,288,1,3469.585265636444,14.4,18272802,82360,70717,22.78397904,238163,72
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,helper,vgfmri4,0,True,51,51,204,1,2734.7306702136993,10.200000000000001,217140,100640,100292,0.37552392,0,51
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,helper,vgfmri4,1,True,51,51,204,1,97.78967690467834,10.200000000000001,995367,307,0,0.28341042,0,51
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri4,0,True,45,45,180,1,2041.8911678791046,9.0,1694564,88206,63126,1.7360028,234497,46
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri4,1,True,50,39,198,1,1875.4116277694702,9.9,7164762,32920,27115,7.762061,107054,50
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri4,2,True,54,53,214,1,2683.0507357120514,10.700000000000001,12280472,39026,30640,14.5463568,121248,54
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri4,3,True,54,49,216,1,4959.348340749741,10.8,14410631,96345,73199,26.2493023,261170,55
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,lemmings,vgfmri3,0,True,79,79,315,1,140.14502024650574,15.75,444107,852,373,0.136406256,0,79
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,lemmings,vgfmri3,1,True,84,83,335,1,2482.3607692718506,16.75,2282057,90820,90266,0.882164912,0,84
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,lemmings,vgfmri3,0,True,79,63,315,1,3167.431967973709,15.75,3557431,77345,65652,2.37311514,239086,79
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,2194.2927372455597,12.3,249174,97695,97271,0.36165668,0,62
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,141.32205510139465,14.3,1396641,432,0,0.22611822,0,72
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,lemmings,vgfmri4,2,True,692,692,2766,5,2430.3757858276367,138.3,54777227,5530,1368,12.93809118,0,692
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,lemmings,vgfmri4,0,True,62,55,246,1,2851.9852018356323,12.3,1841065,65900,59359,1.54939414,220403,62
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,plaqueattack,vgfmri3,0,True,119,119,474,1,200.92070150375366,23.700000000000003,1136340,718,0,0.27091104,0,119
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,plaqueattack,vgfmri3,1,True,83,83,330,1,5264.835073709488,16.5,1384631,239044,238496,2.16643534,0,83
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,plaqueattack,vgfmri3,0,True,85,79,338,1,1726.6882102489471,16.900000000000002,1888594,61307,58034,0.80721588,112214,89
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri3,0,True,81,81,322,1,2865.2976789474487,16.1,487626,92388,91817,0.363355616,0,82
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri3,1,True,74,74,292,2,4337.430986404419,14.600000000000001,1789303,159255,158744,1.05182326,0,75
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri3,2,True,30,30,118,1,603.675844669342,5.9,999897,18036,17848,0.855915976,0,30
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri3,3,True,95,95,378,1,3140.9936084747314,18.900000000000002,3025767,102065,101451,3.524719636,0,95
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,zelda,vgfmri3,0,True,55,55,218,1,1134.8820886611938,10.9,769705,17245,14076,0.9504985,48461,57
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,zelda,vgfmri3,1,True,53,53,208,2,576.7770063877106,10.4,2527094,14709,13362,0.9953687600000001,44080,53
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,zelda,vgfmri3,2,True,26,26,102,1,625.2622742652893,5.1000000000000005,2197918,21609,21210,0.48132576,60301,27
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,zelda,vgfmri3,3,True,56,56,222,1,832.8588762283325,11.100000000000001,6425031,18654,17798,2.65214366,54016,56
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri4,0,True,193,190,770,2,1486.8084168434143,38.5,2444787,38961,37766,0.697015464,0,193
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri4,1,True,33,33,130,1,1985.6750750541687,6.5,1110462,63910,63679,0.475803,0,33
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri4,2,True,29,29,114,1,1878.4266562461853,5.7,823477,58389,58193,1.410698552,0,29
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri4,3,True,113,113,450,1,5241.179222106934,22.5,3204239,171802,171076,3.790651256,0,113
+deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri4,4,True,62,62,246,1,4746.298675298691,12.3,1936874,151197,150780,3.096078712,0,62
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,avoidgeorge,vgfmri4,0,True,100,92,400,1,236.79067873954773,20.0,751740,614,0,0.24074152000000001,0,100
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,0,True,100,97,400,1,874.084100484848,20.0,3209155,147147,143220,1.3848412,464145,100
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,bait,vgfmri3,0,True,16,16,62,1,17.35705256462097,3.1,24306,97,0,0.00785914,0,16
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,bait,vgfmri3,0,True,16,16,62,1,33.51025652885437,3.1,39127,2043,1167,0.01628282,4076,16
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,bait,vgfmri3,1,True,50,48,198,1,132.51658058166504,9.9,712969,7733,4838,0.25658006,16166,50
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,bait,vgfmri3,2,True,135,135,538,1,992.1668283939362,26.900000000000002,6342327,22133,13807,2.06182808,39070,135
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,bait,vgfmri4,0,True,27,27,106,1,55.31403183937073,5.300000000000001,59713,166,0,0.02034872,0,27
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,bait,vgfmri4,1,True,52,52,206,1,138.6872525215149,10.3,548130,312,0,0.16526768,0,52
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,bait,vgfmri4,0,True,27,27,106,1,0.0,5.300000000000001,0,0,0,0.0,4795,27
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,bait,vgfmri4,1,True,36,36,142,1,0.0,7.1000000000000005,0,0,0,0.0,5940,36
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,bait,vgfmri4,2,True,33,33,130,1,0.0,6.5,0,0,0,0.0,11557,33
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,chase,vgfmri3,0,True,11,11,42,1,12.331417560577393,2.1,12618,67,0,0.00443362,0,11
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,chase,vgfmri3,0,True,11,11,42,1,121.04394555091858,2.1,885586,88807,87908,0.49566984000000003,345091,11
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,chase,vgfmri3,1,True,19,19,74,1,109.2318503856659,3.7,355849,8966,6105,0.12921526,18345,19
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,chase,vgfmri3,2,True,62,62,246,1,272.057879447937,12.3,2601762,15097,10000,0.80964112,27450,62
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,chase,vgfmri4,0,True,508,508,2030,1,1727.8067786693573,101.5,14460426,3089,0,4.6141866799999995,0,508
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,chase,vgfmri4,0,True,73,73,290,1,536.4704401493073,14.5,905740,49442,46965,0.39499334,125895,73
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,chase,vgfmri4,1,True,89,89,354,1,1365.977204322815,17.7,4920067,166989,147963,1.94079032,446445,89
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,helper,vgfmri3,0,True,48,48,192,1,91.6104953289032,9.600000000000001,213304,292,0,0.06977372,0,48
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,helper,vgfmri3,1,True,51,51,204,1,147.27002096176147,10.200000000000001,1053091,310,0,0.33278968,0,51
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,helper,vgfmri3,0,True,48,48,192,1,413.538556098938,9.600000000000001,962209,30160,28338,0.38392704,95276,48
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,helper,vgfmri3,1,True,51,51,204,1,549.0980315208435,10.200000000000001,3033942,17710,13347,1.05121982,40833,51
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,helper,vgfmri3,2,True,771,769,3082,6,8383.902185201645,154.10000000000002,39574722,322029,257666,12.920836379999999,852048,771
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,helper,vgfmri4,0,True,66,66,264,1,148.422993183136,13.200000000000001,405243,406,0,0.132642,0,66
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,helper,vgfmri4,1,True,51,51,204,1,156.65138387680054,10.200000000000001,1397427,309,0,0.4544614,0,51
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,helper,vgfmri4,0,True,78,78,312,1,516.3795001506805,15.600000000000001,1484022,38276,32457,0.58618978,99167,78
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,helper,vgfmri4,1,True,51,51,204,1,520.8548274040222,10.200000000000001,2684015,17315,12753,0.88549338,39817,51
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,lemmings,vgfmri3,0,True,79,13,315,1,179.74109864234924,15.75,510161,483,0,0.16478446,0,79
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,lemmings,vgfmri3,1,True,84,10,335,1,233.16001105308533,16.75,2657932,514,0,0.85219136,0,84
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,lemmings,vgfmri3,0,True,79,79,315,1,509.1292588710785,15.75,2025200,40603,36860,0.73513208,120744,79
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,lemmings,vgfmri3,1,True,84,84,335,1,890.0644423961639,16.75,4866180,25013,19432,1.6515643,61080,84
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,lemmings,vgfmri3,2,True,132,132,526,1,1364.1699228286743,26.3,6300276,159696,142765,2.54426456,382206,132
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,142.32881379127502,12.3,294773,382,0,0.09736764,0,62
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,233.5177881717682,14.3,1673992,438,0,0.52354046,0,72
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,0.0,12.3,5584409,341090,323442,2.61685564,1072780,62
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,0.0,14.3,6272107,82491,56533,2.03725162,152012,72
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,plaqueattack,vgfmri3,0,True,118,9,472,1,262.52221870422363,23.6,1218286,725,0,0.40849296,0,118
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,plaqueattack,vgfmri3,1,True,87,9,346,1,521.4998826980591,17.3,4011221,526,0,1.23309378,0,87
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,plaqueattack,vgfmri3,0,True,95,92,378,1,465.5153839588165,18.900000000000002,1946218,30037,27769,0.7171043,98083,95
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,plaqueattack,vgfmri3,1,True,85,85,338,1,750.2695069313049,16.900000000000002,4532024,15051,9742,1.5179523,31109,85
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,plaqueattack,vgfmri3,2,True,414,402,1654,3,4881.902152776718,82.7,21164105,352577,308772,7.46488232,868580,417
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,plaqueattack,vgfmri3,3,True,121,121,482,1,1170.145093202591,24.1,6065139,35248,24090,2.01968828,73693,121
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri3,0,True,50,49,198,1,367.26982522010803,9.9,1290378,103536,99594,0.64645806,406067,50
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri3,1,True,84,84,332,2,752.86794090271,16.6,4217729,32346,25936,1.38929756,77920,84
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri3,2,True,26,26,102,1,212.81741333007812,5.1000000000000005,1382414,7303,5461,0.4873675,14947,26
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri3,3,True,145,145,576,2,1568.4606153964996,28.8,7479420,66674,46520,2.54044176,124935,145
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri3,4,True,53,53,210,1,670.296352148056,10.5,2791666,29080,20531,1.01208498,52704,53
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri3,5,True,54,54,214,1,673.7711081504822,10.700000000000001,2820893,39187,26782,1.02475894,66363,54
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri3,6,True,288,286,1144,5,3172.468064546585,57.2,14507405,149351,93893,5.04588272,246408,288
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,zelda,vgfmri4,0,True,70,70,278,1,137.8086040019989,13.9,403526,429,0,0.13118916,0,70
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri4,0,True,33,33,130,1,0.0,6.5,0,0,0,0.0,8593,33
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri4,1,True,31,31,120,2,0.0,6.0,0,0,0,0.0,9073,31
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri4,2,True,31,31,122,1,0.0,6.1000000000000005,0,0,0,0.0,44059,31
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri4,3,True,52,52,206,1,0.0,10.3,0,0,0,0.0,478002,52
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri4,4,True,31,31,122,1,0.0,6.1000000000000005,0,0,0,0.0,16973,31
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,avoidgeorge,vgfmri4,0,True,100,100,400,1,466.2542142868042,20.0,758426,615,0,0.184569225,0,100
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,avoidgeorge,vgfmri4,1,True,245,245,976,4,4517.462032794952,48.800000000000004,11481736,1472,0,2.8100811749999997,0,245
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,0,True,100,93,400,1,1480.6708416938782,20.0,2557442,255389,212054,0.987596295,444883,101
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,1,True,100,100,400,1,2154.8686859607697,20.0,4733481,43897,19834,1.18622547,55456,100
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,bait,vgfmri3,0,True,25,25,98,1,62.610262870788574,4.9,50949,154,0,0.01332753,0,25
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,bait,vgfmri3,1,True,193,193,770,2,1138.8981864452362,38.5,4337211,1170,0,1.01958099,0,193
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri3,0,True,26,26,102,1,72.66849374771118,5.1000000000000005,101287,4474,2477,0.029587244999999998,9135,26
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri3,1,True,39,37,154,1,169.17836141586304,7.7,671823,9053,4923,0.170820615,18162,39
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri3,2,True,119,119,474,1,2286.258653640747,23.700000000000003,5418551,54450,44600,1.33934616,71551,120
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri3,3,True,453,453,1802,7,12916.22037100792,90.10000000000001,22489355,847912,681614,6.764418195000001,1604579,462
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri3,4,True,73,73,290,1,639.2337048053741,14.5,2838828,24555,14924,0.71690433,43801,73
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri3,5,True,70,70,278,1,1664.7416343688965,13.9,3474987,38372,34198,0.874225125,42892,71
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,bait,vgfmri4,0,True,27,27,106,1,82.07947611808777,5.300000000000001,59713,167,0,0.01616367,0,27
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,bait,vgfmri4,1,True,57,57,226,1,388.44744420051575,11.3,619022,351,0,0.14987946,0,57
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri4,0,True,27,27,106,1,0.0,5.300000000000001,108165,5480,2797,0.037323825,9830,27
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri4,1,True,36,36,142,1,0.0,7.1000000000000005,576913,5376,2688,0.151593975,8866,36
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri4,2,True,32,32,126,1,0.0,6.300000000000001,1041403,9355,5405,0.259141425,16241,32
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri4,3,True,284,282,1130,3,0.0,56.5,12945370,628439,429112,4.00710177,1104698,286
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri4,4,True,56,56,222,1,0.0,11.100000000000001,2447590,23879,15919,0.519150765,40631,56
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri4,5,True,171,171,676,3,0.0,33.800000000000004,7559083,365910,315648,2.10626421,636371,174
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri4,6,True,50,50,198,1,0.0,9.9,2322902,38222,37300,0.536052885,46166,51
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,chase,vgfmri3,0,True,11,11,42,1,25.078405141830444,2.1,12618,68,0,0.00330021,0,11
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,chase,vgfmri3,1,True,38,38,150,1,163.8634479045868,7.5,203322,229,0,0.04889058,0,38
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,chase,vgfmri4,0,True,35,35,138,1,193.73860359191895,6.9,196712,10719,5212,0.06410124,17767,35
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,chase,vgfmri4,1,True,64,64,254,1,1242.5154938697815,12.700000000000001,2796553,20266,10203,0.67926582,32124,64
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,chase,vgfmri4,2,True,23,23,90,1,451.6869225502014,4.5,1038640,9133,4636,0.257284665,13825,23
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,helper,vgfmri3,0,True,51,51,204,1,176.54011726379395,10.200000000000001,237035,313,0,0.06156975,0,51
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,helper,vgfmri3,1,True,51,51,204,1,259.6812963485718,10.200000000000001,1081852,311,0,0.248664285,0,51
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri3,0,True,54,54,216,1,1128.9971325397491,10.8,1230863,69924,64351,0.40633176,140652,55
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri3,1,True,60,60,240,1,1605.227370262146,12.0,2920101,51747,32548,0.7199101649999999,103634,60
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri3,2,True,324,324,1294,3,8490.435142040253,64.7,13762131,409769,269315,3.8182291499999996,1046225,324
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri3,3,True,45,45,180,1,674.5261552333832,9.0,1860607,33830,30210,0.49093602,33574,46
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri3,4,True,56,56,222,1,1690.6389956474304,11.100000000000001,2529069,91297,87385,0.756663705,129385,58
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri3,5,True,132,124,528,1,4302.156858444214,26.400000000000002,6562547,203938,176758,1.84980519,312073,136
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri3,6,True,102,26,408,1,1947.8248105049133,20.400000000000002,4665924,100654,87747,1.2321177,157128,104
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,helper,vgfmri4,0,True,66,66,264,1,297.1403343677521,13.200000000000001,404799,407,0,0.10392291,0,66
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,helper,vgfmri4,1,True,51,51,204,1,331.518673658371,10.200000000000001,1395931,306,0,0.318282075,0,51
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri4,0,True,60,56,240,1,0.0,12.0,1082352,67312,61040,0.41338155,124583,61
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri4,1,True,51,0,204,1,0.0,10.200000000000001,2208259,22616,11809,0.541156365,35089,51
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri4,2,True,199,188,794,2,0.0,39.7,8963988,559508,499230,2.943452535,1906278,199
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri4,3,True,73,72,290,1,0.0,14.5,2879603,135990,117536,0.780359895,505614,73
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,lemmings,vgfmri3,0,True,79,79,315,1,373.32874584198,15.75,520196,482,0,0.1305618,0,79
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,lemmings,vgfmri3,1,True,84,84,335,1,331.67153692245483,16.75,2756893,504,0,0.661029585,0,84
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,331.0259053707123,12.3,292014,375,0,0.074103945,0,62
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,192.59795475006104,14.3,1658172,432,0,0.375146775,0,72
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,0.0,12.3,2680221,236435,225049,1.0534992,727528,63
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,0.0,14.3,5536346,54510,37495,1.500260205,115496,72
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,lemmings,vgfmri4,2,True,125,125,500,1,0.0,25.0,11273108,303068,265967,3.402547965,855965,127
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,lemmings,vgfmri4,3,True,84,84,335,1,0.0,16.75,6001543,110127,93150,1.728606225,194933,86
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,plaqueattack,vgfmri3,0,True,118,118,472,1,664.7852449417114,23.6,1212208,720,0,0.27493434,0,118
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,plaqueattack,vgfmri3,1,True,85,85,338,1,1793.2265181541443,16.900000000000002,3904596,518,0,0.935489685,0,85
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,plaqueattack,vgfmri3,0,True,83,75,330,1,945.7977209091187,16.5,1742606,47369,33326,0.49088217,125396,83
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,plaqueattack,vgfmri3,1,True,85,80,338,1,1874.272365808487,16.900000000000002,4101591,43984,39183,1.02791871,60871,86
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,0,True,47,47,186,1,238.42652678489685,9.3,405302,12569,6705,0.122912595,22832,47
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,1,True,86,50,340,2,1134.3132529258728,17.0,3635441,26833,13951,0.9045490650000001,50121,86
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,2,True,26,26,102,1,522.041839838028,5.1000000000000005,1159226,8424,3976,0.284846925,13182,26
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,3,True,125,122,498,2,3349.873505115509,24.900000000000002,5966424,107149,87966,1.54798452,109223,128
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,4,True,57,57,226,1,880.2089068889618,11.3,2704481,19519,9805,0.627928365,28183,57
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,5,True,52,52,206,1,944.3323504924774,10.3,2442581,13378,7029,0.553287705,20005,52
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,6,True,88,88,348,2,1974.1923179626465,17.400000000000002,4256328,33403,20656,1.02238776,60769,88
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,7,True,23,23,90,1,598.8578808307648,4.5,1092736,13307,8744,0.244924245,22042,23
+qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,zelda,vgfmri4,0,True,29,29,114,1,65.0315101146698,5.7,79448,177,0,0.02017401,0,29
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,0,True,79,73,314,1,0.0,15.700000000000001,2658416,222481,210222,1.094085315,819196,79
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,1,True,64,64,252,2,0.0,12.600000000000001,2134477,37188,28128,0.58737921,76443,64
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,2,True,103,101,404,4,0.0,20.200000000000003,3988639,191062,155414,1.337319795,414106,103
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,3,True,39,39,154,1,0.0,7.7,1440325,20584,11106,0.332619915,30957,39
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,4,True,40,40,156,2,0.0,7.800000000000001,1510610,18652,12440,0.32366607000000003,27961,40
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,5,True,79,79,310,3,0.0,15.5,3271147,204055,196738,1.10146245,104657,81
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,6,True,43,43,170,1,0.0,8.5,1647242,84617,59495,0.46277601,161013,43
+qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,7,True,40,40,158,1,0.0,7.9,1594156,15047,7851,0.33883509,18638,40
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,avoidgeorge,vgfmri4,0,True,100,100,400,1,93.06164884567261,20.0,751056,690,0,0.0604850425,0,100
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,0,True,100,100,400,1,660.9909002780914,20.0,3175849,50798,43473,0.38087175,165043,100
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,bait,vgfmri3,0,True,16,16,62,1,13.74285364151001,3.1,24306,117,0,0.00431104,0,16
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri3,0,True,26,26,102,1,35.90230083465576,5.1000000000000005,85405,1890,1555,0.01352367,5865,26
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri3,1,True,38,38,150,1,81.28230905532837,7.5,850159,3985,2592,0.09186,9870,38
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri3,2,True,65,65,258,1,256.1892318725586,12.9,3150410,9901,5629,0.434390495,21025,65
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri4,0,True,27,27,106,1,0.0,5.300000000000001,0,0,0,0.0,14675,27
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri4,1,True,55,55,218,1,0.0,10.9,0,0,0,0.0,21772,55
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri4,2,True,68,68,270,1,0.0,13.5,0,0,0,0.0,30413,68
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri4,3,True,98,98,388,2,0.0,19.400000000000002,0,0,0,0.0,48656,98
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri4,4,True,103,103,410,1,0.0,20.5,0,0,0,0.0,65644,103
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri4,5,True,55,55,218,1,0.0,10.9,0,0,0,0.0,21422,55
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,chase,vgfmri3,0,True,11,11,42,1,10.337687969207764,2.1,13840,86,0,0.0032933975,0,12
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri3,0,True,85,85,338,1,725.9233431816101,16.900000000000002,1810362,55062,53186,0.2479624275,133162,86
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri3,1,True,25,25,99,1,316.919016122818,4.95,1523233,11391,6653,0.3587887375,24176,25
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri3,2,True,86,86,342,1,605.6470606327057,17.1,4862079,22146,13425,1.074385875,42414,86
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri3,3,True,89,89,354,1,564.0203521251678,17.7,4742931,15003,9399,1.021531315,30496,89
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,chase,vgfmri4,0,True,251,248,1002,1,343.4090151786804,50.1,3630342,1751,0,0.6364877425,0,251
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri4,0,True,68,66,270,1,1866.453917503357,13.5,2619231,121646,107768,0.482038405,188325,72
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri4,1,True,53,53,210,1,583.2588548660278,10.5,3253948,30059,17158,0.751854345,55286,53
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri4,2,True,25,25,98,1,401.63643527030945,4.9,1166398,23113,10912,0.289397405,35189,25
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,helper,vgfmri3,0,True,51,39,204,1,48.99823832511902,10.200000000000001,236916,356,0,0.052188755,0,51
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,helper,vgfmri3,1,True,78,64,312,1,100.49311900138855,15.600000000000001,1852002,544,0,0.175484065,0,78
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri3,0,True,66,66,264,1,336.5569064617157,13.200000000000001,953434,22378,18269,0.125558275,64129,69
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri3,1,True,66,66,264,1,235.28360176086426,13.200000000000001,3447849,7584,5224,0.47474990499999997,19138,66
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri3,2,True,365,343,1458,3,3690.107950925827,72.9,18127513,354607,319204,4.221930085,723285,372
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri3,3,True,76,76,302,1,497.07924342155457,15.100000000000001,3661797,11030,8319,0.7699778825,25044,76
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri3,4,True,69,69,276,1,372.6764726638794,13.8,3275625,6762,4842,0.6775347675,15496,69
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri3,5,True,84,84,334,1,511.81824946403503,16.7,3787682,11648,8208,0.762347985,24709,84
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,helper,vgfmri4,0,True,54,47,216,1,51.987221479415894,10.8,280032,375,0,0.0259030375,0,54
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,helper,vgfmri4,1,True,51,47,204,1,56.93037748336792,10.200000000000001,1207624,357,0,0.0722354,0,51
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri4,0,True,78,78,312,1,278.898508310318,15.600000000000001,1090526,17253,13963,0.1345685675,53229,78
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri4,1,True,63,63,252,1,451.706924200058,12.600000000000001,3804167,8060,6861,0.82331846,26123,63
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,lemmings,vgfmri3,0,True,79,34,315,1,68.93222832679749,15.75,508886,554,0,0.0458570825,0,79
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,lemmings,vgfmri3,1,True,84,32,335,1,112.37696242332458,16.75,2647579,587,0,0.1546666375,0,84
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,lemmings,vgfmri3,0,True,79,79,315,1,1080.1467351913452,15.75,3174561,62178,47742,0.4861903175,175484,80
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,lemmings,vgfmri3,1,True,84,84,335,1,744.0127007961273,16.75,4926659,23927,18071,1.0987600975,61977,84
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,lemmings,vgfmri4,0,True,62,37,246,1,63.485899209976196,12.3,291800,430,0,0.0612446825,0,62
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,lemmings,vgfmri4,1,True,72,43,286,1,118.380131483078,14.3,1653558,502,0,0.2864164425,0,72
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,0.0,12.3,699206,19588,12523,0.1004805625,45875,63
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,0.0,14.3,4122086,14623,9207,0.435437,34613,73
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,lemmings,vgfmri4,2,True,122,121,486,1,0.0,24.3,11897109,155998,142054,2.519262865,400125,126
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,plaqueattack,vgfmri3,0,True,108,105,432,1,128.82181119918823,21.6,1023250,751,0,0.1977791625,0,108
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,plaqueattack,vgfmri3,1,True,83,82,330,1,227.08529710769653,16.5,3589575,568,0,0.423029095,0,83
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,plaqueattack,vgfmri3,0,True,119,113,474,1,1316.3398222923279,23.700000000000003,3264493,72413,55567,0.50733327,156167,120
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,plaqueattack,vgfmri3,1,True,89,63,354,1,845.0863893032074,17.7,4928697,40910,28679,1.0533192125,104453,89
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,zelda,vgfmri3,0,True,70,70,278,1,201.06568384170532,13.9,774983,8928,6568,0.0954884925,25071,70
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,zelda,vgfmri3,1,True,51,51,200,2,156.24303340911865,10.0,1857236,5035,3159,0.1947446,12135,51
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,zelda,vgfmri3,2,True,27,27,106,1,198.58237528800964,5.300000000000001,1456333,4518,2422,0.2669414225,8698,27
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,zelda,vgfmri4,0,True,40,40,158,1,0.0,7.9,0,0,0,0.0,21755,40
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,zelda,vgfmri4,1,True,35,35,136,2,0.0,6.800000000000001,0,0,0,0.0,17018,35
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,zelda,vgfmri4,2,True,38,38,150,1,0.0,7.5,0,0,0,0.0,21030,38
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,avoidgeorge,vgfmri4,0,True,100,100,400,1,192.322824716568,20.0,753729,695,0,0.224868705,0,100
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,avoidgeorge,vgfmri4,1,True,126,126,502,3,287.8014872074127,25.1,5211132,857,0,1.878589925,0,126
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,0,True,100,100,400,1,1569.9124791622162,20.0,2928042,66595,51914,1.60686612,168496,100
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,bait,vgfmri3,0,True,45,45,178,1,84.89448356628418,8.9,143997,312,0,0.049369455,0,45
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,bait,vgfmri3,1,True,37,37,146,1,81.86354851722717,7.300000000000001,484245,259,0,0.12777648,0,37
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri3,0,True,27,27,106,1,96.5453872680664,5.300000000000001,94490,2817,1853,0.0485618,6695,27
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri3,1,True,36,36,142,1,233.67173147201538,7.1000000000000005,589367,4759,3192,0.26097937,10251,36
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri3,2,True,108,108,430,1,1436.3363003730774,21.5,5169895,34309,27296,2.40321838,75616,108
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri3,3,True,75,75,292,4,1082.7177743911743,14.600000000000001,4101458,48860,42202,2.07677471,121991,75
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri3,4,True,80,80,318,1,828.4724848270416,15.9,3800940,33469,26928,1.89768421,66671,80
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri3,5,True,95,95,376,2,844.0210332870483,18.8,4705254,14477,9149,2.37156538,26479,95
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri3,6,True,142,140,566,1,1815.445394039154,28.3,6631386,151254,131205,3.63792083,464802,142
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,0,True,27,27,106,1,0.0,5.300000000000001,0,0,0,0.0,6363,27
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,1,True,36,36,142,1,0.0,7.1000000000000005,0,0,0,0.0,7784,36
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,2,True,31,31,122,1,0.0,6.1000000000000005,0,0,0,0.0,15198,31
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,3,True,47,47,184,2,0.0,9.200000000000001,0,0,0,0.0,50113,47
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,4,True,38,38,150,1,0.0,7.5,0,0,0,0.0,15561,38
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,5,True,79,79,314,1,0.0,15.700000000000001,0,0,0,0.0,25162,79
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,6,True,64,64,254,1,0.0,12.700000000000001,0,0,0,0.0,28261,64
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,7,True,226,226,900,2,0.0,45.0,0,0,0,0.0,206801,226
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,8,True,138,137,548,2,0.0,27.400000000000002,0,0,0,0.0,93840,138
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,chase,vgfmri3,0,True,11,11,42,1,13.360014915466309,2.1,12618,73,0,0.00763896,0,11
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,chase,vgfmri3,1,True,29,29,114,1,47.253915786743164,5.7,138684,203,0,0.047370765,0,29
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri3,0,True,11,11,42,1,53.07860970497131,2.1,24060,2440,1506,0.02047647,4743,11
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri3,1,True,14,14,54,1,49.777111291885376,2.7,105009,2251,1507,0.05713561,4318,14
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri3,2,True,116,116,462,1,480.74011635780334,23.1,3825905,15018,12867,1.8507769,33504,116
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri3,3,True,82,82,326,2,1276.4216423034668,16.3,4353453,42473,32656,2.26377825,101915,82
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,chase,vgfmri4,0,True,52,52,206,1,108.60159420967102,10.3,179360,368,0,0.0579755,0,52
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri4,0,True,182,177,726,1,2635.6003370285034,36.300000000000004,7602808,154080,114608,4.0310669,365887,182
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri4,1,True,41,41,162,1,631.5479855537415,8.1,2297376,25796,22383,1.22544105,19344,42
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri4,2,True,37,37,146,1,430.9097316265106,7.300000000000001,2016637,9490,7470,0.97556318,18937,37
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri4,3,True,97,97,386,1,922.9209699630737,19.3,5348172,39007,25934,2.73440282,73889,97
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri4,4,True,203,196,808,4,4093.222226858139,40.400000000000006,10597693,169323,127450,5.53062008,339380,203
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,helper,vgfmri3,0,True,42,29,168,1,60.785123109817505,8.4,166107,281,0,0.06941467,0,42
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,helper,vgfmri3,1,True,63,39,252,1,159.6181709766388,12.600000000000001,1233020,441,0,0.29566368,0,63
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri3,0,True,54,54,216,1,526.4481551647186,10.8,641007,17865,12105,0.3288793,41656,54
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri3,1,True,78,78,312,1,778.9366509914398,15.600000000000001,3859388,31038,19097,1.86016299,58681,78
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri3,2,True,68,68,270,1,1330.834270954132,13.5,3539634,42253,28884,1.68370969,92044,68
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri3,3,True,51,49,204,1,889.3953976631165,10.200000000000001,2300783,36692,29912,1.27401888,75023,51
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri3,4,True,56,56,222,1,1058.8507950305939,11.100000000000001,2615486,28417,22513,1.37058538,68228,56
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri3,5,True,73,73,290,1,1135.3694076538086,14.5,3406941,48662,32051,1.74158198,98003,73
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,helper,vgfmri4,0,True,60,60,240,1,58.65486669540405,12.0,341537,417,0,0.12364145,0,60
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,helper,vgfmri4,1,True,60,60,240,1,69.44477915763855,12.0,1585786,420,0,0.4933068,0,60
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri4,0,True,72,70,288,1,936.9637589454651,14.4,1526311,70024,57024,0.90420069,151303,72
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri4,1,True,54,21,216,1,688.521249294281,10.8,2494233,49735,39251,1.37016387,56358,55
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri4,2,True,37,33,146,1,661.1011118888855,7.300000000000001,1693109,18585,11624,0.90966959,40044,37
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri4,3,True,98,69,390,1,1757.587858915329,19.5,4727829,77946,58859,2.5361674,172220,98
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,lemmings,vgfmri3,0,True,79,79,315,1,87.27548861503601,15.75,509361,548,0,0.17755004,0,79
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,lemmings,vgfmri3,1,True,84,84,335,1,94.22277355194092,16.75,2652805,588,0,0.8201742,0,84
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri3,0,True,79,70,315,1,2092.662504196167,15.75,2213346,106899,90218,1.34239655,182181,81
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri3,1,True,84,53,335,1,1149.6977422237396,16.75,4444174,63772,45680,2.2163908,139470,84
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri3,2,True,283,275,1130,2,6364.009210586548,56.5,14351079,314277,213075,7.661986110000001,686969,283
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri3,3,True,149,149,595,1,1303.4795622825623,29.75,7616583,41617,31795,4.01389512,94376,149
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,112.01539707183838,12.3,291414,434,0,0.10209498,0,62
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,287.5293972492218,14.3,1657101,503,0,0.38623661,0,72
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,lemmings,vgfmri4,2,True,70,70,280,1,186.92193365097046,14.0,3205602,480,0,1.10757104,0,70
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri4,0,True,62,58,246,1,0.0,12.3,1108481,48216,30973,0.68821364,98170,62
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri4,1,True,72,69,286,1,0.0,14.3,5154720,12791,9080,1.97481465,30840,72
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri4,2,True,90,62,360,1,0.0,18.0,8706435,41025,40573,4.20423877,81424,91
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,plaqueattack,vgfmri3,0,True,113,105,450,1,1353.5396692752838,22.5,2432417,36511,27500,1.10687569,95742,113
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,plaqueattack,vgfmri3,1,True,87,33,346,1,1201.728831768036,17.3,4175203,38395,27484,2.05706022,85199,87
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,zelda,vgfmri3,0,True,87,87,346,1,159.58001160621643,17.3,636897,604,0,0.18882898,0,87
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,zelda,vgfmri3,1,True,48,48,190,1,143.70147371292114,9.5,1401464,331,0,0.44080277,0,48
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,0,True,51,51,202,1,552.15549492836,10.100000000000001,532208,26833,24005,0.31638597,24346,52
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,1,True,50,50,196,2,279.41417050361633,9.8,1687322,5712,3762,0.72141755,11560,50
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,2,True,26,26,102,1,146.69549179077148,5.1000000000000005,1342703,3802,2208,0.56174394,7684,26
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,3,True,72,72,286,1,851.8677036762238,14.3,3800918,38085,34423,2.0950906,39744,73
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,4,True,47,47,186,1,594.7580246925354,9.3,2261019,21224,16395,1.09763113,34557,47
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,5,True,52,52,206,1,472.0011475086212,10.3,2455466,17872,10897,1.20703997,29048,52
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,6,True,58,58,230,1,552.0670840740204,11.5,2741670,17848,12140,1.49170158,32672,58
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,7,True,53,53,210,2,1099.0445747375488,10.5,2677971,35114,24941,1.36372976,65051,53
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,8,True,125,118,494,3,2029.6526310443878,24.700000000000003,6190001,106945,98469,3.37450484,154277,127
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,zelda,vgfmri4,0,True,29,29,114,1,48.73664116859436,5.7,79446,202,0,0.031786265,0,29
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,zelda,vgfmri4,1,True,29,29,114,1,58.493091106414795,5.7,341828,203,0,0.087352395,0,29
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri4,0,True,33,33,130,1,0.0,6.5,0,0,0,0.0,10178,33
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri4,1,True,40,40,156,2,0.0,7.800000000000001,0,0,0,0.0,19360,40
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri4,2,True,78,76,306,3,0.0,15.3,0,0,0,0.0,101825,78
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri4,3,True,52,52,206,1,0.0,10.3,0,0,0,0.0,33935,52
+qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri4,4,True,109,107,428,4,0.0,21.400000000000002,0,0,0,0.0,155011,109
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,avoidgeorge,vgfmri4,0,True,100,100,400,1,0.0,20.0,0,0,0,0.0,0,100
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,0,True,100,99,400,1,2451.271844625473,20.0,4553017,211787,188331,0.48706975,330340,108
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,bait,vgfmri3,0,True,38,38,150,1,0.0,7.5,0,0,0,0.0,0,38
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,bait,vgfmri3,1,True,65,65,258,1,0.0,12.9,0,0,0,0.0,0,65
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,bait,vgfmri3,0,True,36,36,142,1,528.8706245422363,7.1000000000000005,682303,61904,57643,0.0775159,89708,41
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,bait,vgfmri3,1,True,56,56,222,1,1260.038628578186,11.100000000000001,3328975,151570,109932,0.35005315,111816,63
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,bait,vgfmri4,0,True,30,30,118,1,0.0,5.9,0,0,0,0.0,0,30
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,bait,vgfmri4,1,True,74,74,294,1,0.0,14.700000000000001,0,0,0,0.0,0,74
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,bait,vgfmri4,0,True,30,30,118,1,0.0,5.9,0,0,0,0.0,88889,30
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,bait,vgfmri4,1,True,47,47,186,1,0.0,9.3,0,0,0,0.0,185623,47
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,chase,vgfmri3,0,True,11,11,42,1,0.0,2.1,0,0,0,0.0,0,11
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,chase,vgfmri3,0,True,30,30,118,1,0.0,5.9,0,0,0,0.0,34269,30
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,chase,vgfmri4,0,True,63,63,250,1,1048.3838970661163,12.5,1796440,126653,125653,0.19864195,140536,69
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,chase,vgfmri4,1,True,173,173,690,1,4629.198302268982,34.5,12439637,291788,199277,1.2877319,541055,178
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,chase,vgfmri4,2,True,27,27,106,1,626.1997768878937,5.300000000000001,1796759,26213,15192,0.18360785,58387,27
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,helper,vgfmri3,0,True,57,57,228,1,0.0,11.4,0,0,0,0.0,0,57
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,helper,vgfmri3,1,True,51,51,204,1,0.0,10.200000000000001,0,0,0,0.0,0,51
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,helper,vgfmri3,0,True,51,51,204,1,1530.7614130973816,10.200000000000001,2183308,128986,97304,0.2376787,191722,55
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,helper,vgfmri4,0,True,66,66,264,1,0.0,13.200000000000001,0,0,0,0.0,0,66
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,helper,vgfmri4,1,True,51,51,204,1,0.0,10.200000000000001,0,0,0,0.0,0,51
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,lemmings,vgfmri3,0,True,79,79,315,1,0.0,15.75,0,0,0,0.0,0,79
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,lemmings,vgfmri3,1,True,84,84,335,1,0.0,16.75,0,0,0,0.0,0,84
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,lemmings,vgfmri4,0,True,62,62,246,1,0.0,12.3,0,0,0,0.0,0,62
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,0.0,14.3,0,0,0,0.0,0,72
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,lemmings,vgfmri4,0,True,62,60,246,1,0.0,12.3,2639864,116032,94956,0.2813912,204924,69
+qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,lemmings,vgfmri4,1,True,72,72,286,1,0.0,14.3,7823899,35433,25874,0.78770485,96802,73
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,plaqueattack,vgfmri3,0,True,118,113,472,1,0.0,23.6,0,0,0,0.0,0,118
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,plaqueattack,vgfmri3,1,True,87,85,346,1,0.0,17.3,0,0,0,0.0,0,87
+qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,zelda,vgfmri4,0,True,71,71,282,1,0.0,14.100000000000001,0,0,0,0.0,0,71

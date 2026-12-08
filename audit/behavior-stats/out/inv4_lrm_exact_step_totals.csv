@@ -1,0 +1,194 @@
+file,model,short_model,rationale_mode,suggestion_level,game,cohort,outcome,recorded_steps,step_input_tokens,step_output_tokens,step_reasoning_tokens,step_call_cost,wait_count,reasoning_chars,n_parse_retries,n_llm_calls
+20260430_041856_564de415.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,avoidgeorge,vgfmri4,incomplete,419,6866879,2779,0,1.8167824884,163,0,0,419
+20260424_063757_982444fe.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,avoidgeorge,vgfmri4,incomplete,550,15505919,338804,332682,4.6114046068,169,1034298,6,556
+20260430_041858_7d6ecdae.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,bait,vgfmri3,incomplete,1125,20755553,7364,0,5.9704666416,0,0,0,1125
+20260424_064057_ce39e011.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri3,incomplete,1125,23768808,323853,247212,7.2771819664,0,607120,17,1142
+20260430_041858_9187006e.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,bait,vgfmri4,incomplete,1125,19397503,7441,0,5.488011403,0,0,0,1125
+20260423_052103_1679d401.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,bait,vgfmri4,completed,829,17852071,310461,255170,5.1297511114,0,666164,11,840
+20260430_041859_c6a28333.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,chase,vgfmri3,incomplete,1074,20206225,7079,0,5.8020523268,1,0,0,1074
+20260424_064427_276f2615.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri3,incomplete,1125,29244154,508883,448370,9.009253482,2,1297112,20,1145
+20260430_041900_098eec25.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,chase,vgfmri4,incomplete,1125,19563969,7456,0,5.5624941706,0,0,0,1125
+20260424_064727_85cf357f.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,chase,vgfmri4,incomplete,1125,30913208,768668,712261,9.6844418926,1,2155519,26,1151
+20260430_041901_5362d426.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,helper,vgfmri3,incomplete,1125,18753065,7390,0,5.4513107144,0,0,0,1125
+20260424_065027_d7f6b5fd.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri3,incomplete,1125,27732881,631443,537626,8.735386059,87,1719295,21,1146
+20260430_041903_833e8a4e.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,helper,vgfmri4,incomplete,1125,18676404,7313,0,5.3544463734,0,0,0,1125
+20260423_052118_5f9da45c.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,helper,vgfmri4,incomplete,1125,23966605,919245,756392,7.925766057,82,1732260,33,1158
+20260430_041904_be1506c7.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,lemmings,vgfmri3,incomplete,1125,21041780,7306,0,6.1850826158,215,0,0,1125
+20260424_065527_338e7234.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri3,incomplete,1125,29317998,596134,503599,9.213046064,157,1486111,26,1151
+20260430_041905_e9afac75.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,lemmings,vgfmri4,incomplete,1125,19686306,7399,0,5.546302872,0,0,0,1125
+20260422_180648_bb3e29c6.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,lemmings,vgfmri4,incomplete,1125,56792643,805272,743304,16.8486409836,93,2111146,27,1152
+20260430_041906_51e2010c.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,plaqueattack,vgfmri3,incomplete,1125,21041761,7281,0,6.072176173,0,0,0,1125
+20260424_065857_ee1f557a.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,plaqueattack,vgfmri3,incomplete,1125,29355732,611345,604911,9.2253949592,157,1630794,24,1149
+20260430_041908_a5be5313.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,zelda,vgfmri3,incomplete,1030,18941108,6817,0,5.4529542072,103,0,0,1030
+20260424_070157_578121de.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri3,completed,798,19044000,288672,266911,5.8879186164,1,503055,18,816
+20260430_051637_fc093f09.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,action-only,elaborate,zelda,vgfmri4,incomplete,516,8639228,3437,0,2.50650511,0,0,0,516
+20260423_052048_8be47edf.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,elaborate,zelda,vgfmri4,completed,831,21144388,450064,384987,6.3297543458,35,981674,25,856
+20260420_033521_2d0e2fd4.generative.replay.json.gz,deepseek/deepseek-v3.2,DeepSeek-V3.2,copied-reasoning,minimal,zelda,vgfmri4,completed,678,0,0,0,0.0,1,499132,7,678
+20260430_042235_e71212a8.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,avoidgeorge,vgfmri4,incomplete,275,4761260,1881,0,0.197684216,1,0,0,275
+20260429_203831_439eeb71.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,avoidgeorge,vgfmri4,incomplete,335,28699791,182575,158440,2.57683464,22,501742,14,349
+20260430_042235_634b4392.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,bait,vgfmri3,incomplete,1125,68067032,520015,512697,7.162160712,128,0,1,1126
+20260429_203832_959819c7.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri3,incomplete,1125,169365975,225498,181667,19.778861004,150,640089,12,1137
+20260430_042236_04f07cc9.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,bait,vgfmri4,incomplete,381,9416537,293808,291199,0.885173548,0,0,0,381
+20260429_203832_977af2f2.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,bait,vgfmri4,completed,968,136639921,234548,190194,15.958754036,68,596641,19,987
+20260430_042236_183bd649.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,chase,vgfmri3,incomplete,1125,65180371,673587,666084,6.904432516,6,0,0,1125
+20260429_203833_b34e1360.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri3,incomplete,1125,195918868,290303,244274,19.286820648,0,844161,15,1140
+20260430_042237_01586758.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,chase,vgfmri4,incomplete,1125,61327745,520962,513548,6.489590732,13,0,1,1126
+20260429_203834_879567c8.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,chase,vgfmri4,incomplete,1125,190590711,269681,218998,22.694687472000002,0,733292,10,1135
+20260430_042237_f1382e49.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,helper,vgfmri3,incomplete,1125,62574506,847621,840277,6.780044468,5,0,1,1126
+20260429_203834_535ffb1e.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri3,incomplete,1125,185834413,311012,260264,21.137025056,224,934477,16,1141
+20260430_042238_6d1e1365.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,helper,vgfmri4,incomplete,1125,71037752,502057,494535,7.564258284,0,0,1,1126
+20260429_203834_812a7233.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,helper,vgfmri4,incomplete,1125,210712446,404747,347709,24.481256532,210,1164391,17,1142
+20260430_042238_60380a09.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,lemmings,vgfmri3,incomplete,1125,64994417,540946,533638,6.566991072,3,0,0,1125
+20260429_203835_6553643a.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri3,incomplete,1125,203768558,279410,243736,21.855470452,12,853548,20,1145
+20260430_042238_c5a08c6d.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,lemmings,vgfmri4,incomplete,1125,51365369,708814,701421,4.987106088,290,0,0,1125
+20260429_203835_afde637d.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,lemmings,vgfmri4,incomplete,1125,223070988,414779,366479,24.327888292,176,1260157,20,1145
+20260430_042238_5f28a995.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,plaqueattack,vgfmri3,incomplete,1125,110600784,126538,119316,7.402611052,18,0,0,1125
+20260429_203835_4967161d.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,plaqueattack,vgfmri3,incomplete,1125,193974782,258072,217741,22.207859796,29,757463,14,1139
+20260430_042239_aa056d90.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,zelda,vgfmri3,incomplete,1125,62680781,450226,442721,6.02540038,0,0,1,1126
+20260425_035102_cda9b8cc.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri3,running,641,65624256,119618,89501,4.800368944,0,319211,7,648
+20260430_042239_45abb525.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,action-only,elaborate,zelda,vgfmri4,incomplete,1050,69613650,6662,0,2.095735656,0,0,0,1050
+20260429_203836_a7743d81.generative.replay.json.gz,deepseek/deepseek-v4-flash,DeepSeek V4-Flash,copied-reasoning,elaborate,zelda,vgfmri4,completed,664,90315305,175431,136884,7.91999588,3,456175,8,672
+20260430_042235_412145af.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,avoidgeorge,vgfmri4,incomplete,599,25990472,102761,99105,5.121503284,3,0,0,599
+20260425_034732_9d4d3271.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,avoidgeorge,vgfmri4,running,501,105586728,682109,572594,151.48308276,125,1895552,10,511
+20260430_042235_4d9463c6.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,bait,vgfmri3,running,879,67797947,281332,275862,44.942268992,1,0,1,880
+20260425_034751_e05749b1.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri3,running,739,117398763,370148,265816,156.4276087,0,719845,11,748
+20260430_042236_494526ad.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,bait,vgfmri4,incomplete,710,23999067,731012,721917,22.125533784,0,0,2,712
+20260425_034811_1f3a1983.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,bait,vgfmri4,completed,717,100264676,291808,207855,163.0339124,0,765593,2,719
+20260430_042236_0d6285bf.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,chase,vgfmri3,incomplete,1125,78730835,279497,272657,37.853107064,0,0,1,1126
+20260425_034832_66322ebe.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri3,running,681,137930837,425178,314951,179.8451825,1,1226319,4,685
+20260430_042236_77e3fb51.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,chase,vgfmri4,incomplete,1125,37920641,1577189,1560107,41.083087176,8,0,10,1135
+20260425_034851_be1ca4a4.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,chase,vgfmri4,running,441,103724352,551354,442760,158.06527632,0,1574150,5,446
+20260430_042237_eaab426e.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,helper,vgfmri3,running,1035,33954664,2020903,2011280,44.979364136,4,0,12,1047
+20260425_034912_958762a1.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri3,running,501,109125401,579928,464529,166.07900514,11,1753938,3,504
+20260430_042237_466ed2d8.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,helper,vgfmri4,running,898,52737754,638661,631743,44.976356884,0,0,1,899
+20260425_034932_f49bb7c5.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,helper,vgfmri4,running,553,117492713,618573,486629,179.75174158,70,1724612,6,559
+20260430_042238_7f0c9d04.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,lemmings,vgfmri3,incomplete,1125,73487905,686484,679506,42.83612794,2,0,3,1128
+20260425_143422_129f7966.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,lemmings,vgfmri3,running,141,10249686,121589,109078,3.8521366,44,390121,0,141
+20260430_042238_c71a35fa.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,lemmings,vgfmri4,incomplete,1125,73762255,442271,435378,33.511359368,1,0,2,1127
+20260425_143452_15910ed4.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,lemmings,vgfmri4,running,141,9530936,110482,101482,4.9757122,25,351883,1,142
+20260430_042238_0b3b4648.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,plaqueattack,vgfmri3,incomplete,1125,29396563,2184119,2176911,34.214144128,7,0,5,1130
+20260425_143431_0d26f2e0.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,plaqueattack,vgfmri3,running,151,6311461,98932,94357,1.8577289000000001,16,225252,5,156
+20260430_042239_f3a3a152.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri3,incomplete,1009,26236020,1428517,1419161,27.052931128,3,0,9,1018
+20260425_143442_f28cc615.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,zelda,vgfmri3,running,301,18651698,86587,77795,8.71434164,0,248717,3,304
+20260430_042239_646cd8c3.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,action-only,elaborate,zelda,vgfmri4,incomplete,817,20179270,1156645,1151054,19.841388112,8,0,7,824
+20260425_143502_f3fcc3b5.generative.replay.json.gz,deepseek/deepseek-v4-pro,DeepSeek V4-Pro,copied-reasoning,elaborate,zelda,vgfmri4,running,2,850,726,596,0.0040066,0,2374,2,2
+20260430_041856_b7cba637.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,avoidgeorge,vgfmri4,incomplete,289,6241770,1757,0,1.9270334,16,0,0,289
+20260424_063656_7ddff2ce.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,incomplete,237,14488794,847262,799758,6.52721386,5,2314658,6,243
+20260430_041857_9df31909.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,bait,vgfmri3,incomplete,1082,45746232,6566,0,14.34458074,707,0,0,1082
+20260424_063957_1446f0a0.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,bait,vgfmri3,running,451,17707890,277861,232410,6.37111932,2,637076,1,452
+20260430_041858_242892ca.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,bait,vgfmri4,incomplete,1125,47146716,6832,0,14.97712662,956,0,0,1125
+20260421_053903_4016d9c8.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,bait,vgfmri4,incomplete,261,0,0,0,0.0,0,202533,0,261
+20260430_041859_8cad732f.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,chase,vgfmri3,incomplete,1072,43806854,6473,0,13.52036518,914,0,0,1072
+20260424_064327_65d28224.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,chase,vgfmri3,incomplete,444,18867213,330653,290594,6.61441874,1,975342,0,444
+20260430_041900_f326c53a.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,chase,vgfmri4,incomplete,1125,46043628,6833,0,14.65368608,0,0,0,1125
+20260424_064627_b8a9d3ec.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,chase,vgfmri4,incomplete,1125,61709499,1300012,1150117,22.81532536,0,3035619,3,1128
+20260430_041901_595e1620.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,helper,vgfmri3,incomplete,1125,44100628,6823,0,13.96280278,0,0,0,1125
+20260424_064927_2021c472.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,helper,vgfmri3,incomplete,1125,56241896,444055,358517,18.52754818,2,1177313,0,1125
+20260430_041902_c8107a99.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,helper,vgfmri4,incomplete,1125,44420897,6854,0,14.26207688,0,0,0,1125
+20260424_065157_3d10c501.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,helper,vgfmri4,incomplete,1125,51768135,435096,296690,17.57819824,194,1004069,0,1125
+20260430_041904_8fe46b33.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,lemmings,vgfmri3,incomplete,1125,49332683,6821,0,15.46971206,1021,0,0,1125
+20260424_065427_5111c21f.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,lemmings,vgfmri3,running,631,32066225,378339,322596,11.12426366,0,966276,0,631
+20260430_041905_2d5203e9.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,lemmings,vgfmri4,incomplete,1125,46889101,6852,0,14.89258488,0,0,0,1125
+20260422_180646_c236965b.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,lemmings,vgfmri4,running,331,30521127,1551944,1458306,12.82008454,2,3069312,7,338
+20260430_041906_46c13035.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,plaqueattack,vgfmri3,incomplete,1125,47911399,6842,0,15.21914828,1044,0,0,1125
+20260424_065757_293007be.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,plaqueattack,vgfmri3,incomplete,1125,54277206,560844,462709,18.54600764,78,1319006,4,1129
+20260430_041907_e72ad753.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,zelda,vgfmri3,incomplete,1050,45141292,6386,0,14.42474104,148,0,0,1050
+20260424_070057_c4efcf42.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri3,incomplete,1125,54980931,658359,502805,19.23717542,3,1597190,0,1125
+20260430_041908_273df200.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,action-only,elaborate,zelda,vgfmri4,incomplete,1125,48221036,6832,0,15.35270378,0,0,0,1125
+20260421_162102_5395278f.generative.replay.json.gz,qwen/qwen3.5-122b-a10b,Qwen3.5-122B,copied-reasoning,elaborate,zelda,vgfmri4,incomplete,474,0,0,0,0.0,12,779935,1,474
+20260430_041856_394b9ddc.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,avoidgeorge,vgfmri4,incomplete,692,27395248,4200,0,6.83668221,0,0,0,692
+20260424_063556_9c7628b2.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,incomplete,657,29222168,711708,602997,7.908798555,112,1036639,10,667
+20260430_041857_352e0236.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,bait,vgfmri3,incomplete,1125,48488130,6898,0,12.12881439,0,0,0,1125
+20260424_063856_9d5d5676.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri3,incomplete,1125,47408605,1237969,1005648,13.158971505,4,2642270,12,1137
+20260430_041858_48a37c16.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,bait,vgfmri4,incomplete,1125,46511470,6898,0,11.71750176,0,0,0,1125
+20260423_052104_de4bf823.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,bait,vgfmri4,incomplete,1125,47032172,1550692,1205442,12.53732589,2,3244033,8,1133
+20260430_041859_7891d2b7.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,chase,vgfmri3,incomplete,1125,51514896,6914,0,13.122115425,0,0,0,1125
+20260424_064233_97a2df63.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,chase,vgfmri3,running,71,2680141,174942,162482,0.921066405,2,495667,1,72
+20260430_041900_059d55dd.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,chase,vgfmri4,incomplete,1125,45648827,6871,0,11.356194045,0,0,0,1125
+20260424_064527_9df5fd1e.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,chase,vgfmri4,incomplete,982,39570586,444603,219321,9.831416745,0,556593,1,983
+20260430_041901_4255777c.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,helper,vgfmri3,incomplete,1125,44007887,6923,0,11.074366395,379,0,0,1125
+20260424_064827_0ec8d1ec.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri3,incomplete,1125,49681810,1255102,958278,13.351511205,93,2673111,11,1136
+20260430_041901_595a7cae.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,helper,vgfmri4,incomplete,1125,44680869,6892,0,11.132583015,0,0,0,1125
+20260423_052117_5e434bda.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,helper,vgfmri4,running,1031,45704833,1686342,1400893,12.42783561,210,4478627,4,1035
+20260430_041904_0220b89e.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,lemmings,vgfmri3,incomplete,1125,49521847,6886,0,12.444657255,0,0,0,1125
+20260424_065327_8ea67273.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,lemmings,vgfmri3,running,41,671336,166607,173668,0.45015556500000004,1,387721,3,44
+20260430_041905_2a0d7c14.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,lemmings,vgfmri4,incomplete,1125,46886733,6900,0,11.808457695,0,0,0,1125
+20260422_180645_e18012b8.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,lemmings,vgfmri4,running,971,77997274,1835563,1547406,22.92690987,34,5013747,11,982
+20260430_041906_f6618fb0.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,plaqueattack,vgfmri3,incomplete,1125,48044743,6926,0,12.086282475,0,0,0,1125
+20260424_065703_09dd34be.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,plaqueattack,vgfmri3,incomplete,1125,53976136,1763064,1599700,15.55333575,27,3326863,33,1158
+20260430_041907_2545863c.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,zelda,vgfmri3,incomplete,1050,44449050,6446,0,11.093333175,0,0,0,1050
+20260424_065957_e81911a5.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri3,incomplete,1125,49585617,488207,302920,12.130003935,53,716524,4,1129
+20260430_051534_80a7a1f2.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,action-only,elaborate,zelda,vgfmri4,incomplete,148,1843494,916,0,0.46032615,0,0,0,148
+20260423_052058_6640bbc4.generative.replay.json.gz,qwen/qwen3.5-27b,Qwen3.5-27B,copied-reasoning,elaborate,zelda,vgfmri4,incomplete,890,32848591,1244562,1052444,9.42183672,8,2294683,4,894
+20260430_041856_62ecf339.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,avoidgeorge,vgfmri4,incomplete,305,7010398,2125,0,0.4183532425,0,0,0,305
+20260424_063627_e6e91619.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,running,236,11931870,126835,94551,2.380124305,0,261763,4,238
+20260430_041857_065cf4f3.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,bait,vgfmri3,incomplete,1082,46280522,7278,0,8.40883017,426,0,1,1083
+20260424_063927_a1bdcb2a.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri3,running,391,16464075,272861,259931,3.3683055625,7,561765,3,394
+20260430_041858_cf3fa59e.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,bait,vgfmri4,incomplete,1125,44579244,7592,0,7.7428215225,1116,0,3,1128
+20260421_053902_9223130c.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,bait,vgfmri4,incomplete,1125,0,0,0,0.0,50,828260,8,1125
+20260430_041859_746bbe53.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,chase,vgfmri3,incomplete,1072,43793132,7230,0,7.2593345625,858,0,4,1076
+20260424_064257_9764316c.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri3,incomplete,1125,57795545,275767,205397,12.139055902499999,0,624283,1,1126
+20260430_041900_65015963.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,chase,vgfmri4,incomplete,1125,45495867,7643,0,8.1170206775,18,0,0,1125
+20260424_064557_0a2dd591.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,chase,vgfmri4,incomplete,1125,63145433,996128,699910,13.9261429325,3,1905037,6,1131
+20260430_041901_ef6b60dc.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,helper,vgfmri3,incomplete,1125,44029137,7566,0,8.2535257325,748,0,3,1128
+20260424_064857_04f8d8e7.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri3,incomplete,1125,52301880,456197,392947,10.97450329,22,968460,10,1135
+20260430_041902_4421b09b.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,helper,vgfmri4,incomplete,1125,44478105,7527,0,8.2402312625,107,0,1,1126
+20260424_065133_b2ad5990.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,helper,vgfmri4,incomplete,1125,54105022,189971,156391,11.3613184875,0,520074,2,1127
+20260430_041904_d980b988.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,lemmings,vgfmri3,incomplete,1125,49241830,7585,0,8.886333645,845,0,1,1126
+20260424_065357_66c519c3.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,lemmings,vgfmri3,running,448,26143469,550549,479864,5.9668642275,1,1255717,11,457
+20260430_041905_9e145461.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,lemmings,vgfmri4,incomplete,1125,46721379,7565,0,8.9651689325,610,0,0,1125
+20260422_180646_1f0ef718.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,lemmings,vgfmri4,running,476,31853943,336658,290566,4.9775137825,1,649726,46,493
+20260430_041906_91443225.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,plaqueattack,vgfmri3,incomplete,1125,48043208,7542,0,8.9802991325,27,0,0,1125
+20260424_065727_517f86d6.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,plaqueattack,vgfmri3,running,521,24987926,356235,289934,5.0870056025,52,898549,4,525
+20260430_041907_284bfaca.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,zelda,vgfmri3,incomplete,1050,44502909,7083,0,8.6806659925,380,0,2,1052
+20260424_070027_74719ea3.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,zelda,vgfmri3,running,318,12061785,185763,157376,2.216707245,0,339731,5,321
+20260430_041908_10b28315.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,action-only,elaborate,zelda,vgfmri4,incomplete,1050,44630821,7043,0,7.8815646275,36,0,3,1053
+20260421_162101_a5f24e4c.generative.replay.json.gz,qwen/qwen3.5-35b-a3b,Qwen3.5-35B,copied-reasoning,elaborate,zelda,vgfmri4,incomplete,271,0,0,0,0.0,0,128936,1,271
+20260430_041856_9be1b5ec.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,avoidgeorge,vgfmri4,incomplete,566,20686614,3827,0,9.049377525,0,0,0,566
+20260424_063727_e8f36c03.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,incomplete,342,16090655,228146,170531,8.5472894,0,542583,0,342
+20260430_041857_6b9614a3.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,bait,vgfmri3,incomplete,1125,49071521,7527,0,23.290991090000002,0,0,0,1125
+20260424_064027_43e2ffe8.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri3,incomplete,1125,50819370,392860,309739,25.57269827,2,966386,0,1125
+20260430_041858_46f14899.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,bait,vgfmri4,incomplete,1125,44475163,7497,0,19.87389447,1093,0,0,1125
+20260421_053903_098cc6b0.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,bait,vgfmri4,completed,1103,0,0,0,0.0,1,570234,3,1103
+20260430_041859_1d9c732c.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,chase,vgfmri3,incomplete,1125,51757736,7543,0,24.59632106,0,0,0,1125
+20260424_064357_0cfa62dd.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri3,incomplete,1125,54977291,336595,249609,27.77634037,0,723309,0,1125
+20260430_041900_f14f2f38.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,chase,vgfmri4,incomplete,1125,47425290,7528,0,22.211191955,0,0,0,1125
+20260424_064657_29a13e27.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,chase,vgfmri4,incomplete,1125,58033339,730085,529464,30.35282861,12,1445598,1,1126
+20260430_041901_2a9570aa.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,helper,vgfmri3,incomplete,1125,44005623,7528,0,20.44028638,203,0,0,1125
+20260424_064957_cc629059.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri3,incomplete,1125,50769003,547531,382414,25.99213676,16,1169485,2,1127
+20260430_041903_e3fdfbe8.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,helper,vgfmri4,incomplete,1125,44581781,7551,0,21.102519355,0,0,0,1125
+20260424_065227_8af59d2e.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,helper,vgfmri4,incomplete,1125,53237217,632409,452879,27.94323839,263,1257980,2,1127
+20260430_041904_912a7e90.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,lemmings,vgfmri3,incomplete,1125,49229235,7508,0,23.326113695,0,0,0,1125
+20260424_065457_bb82a898.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri3,incomplete,1125,55316583,893026,645826,29.50274732,81,1858732,3,1128
+20260430_041905_b94709c7.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,lemmings,vgfmri4,incomplete,1125,48726760,7530,0,22.47673023,0,0,0,1125
+20260422_180648_99c1471d.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,lemmings,vgfmri4,incomplete,1041,87415142,401587,332260,43.73872134,174,839077,5,1046
+20260430_041906_252b33f8.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,plaqueattack,vgfmri3,incomplete,553,19609631,3741,0,8.543100075,0,0,1,554
+20260424_065827_a4c63e91.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,plaqueattack,vgfmri3,incomplete,1125,52005068,463976,345650,25.80184292,727,998778,2,1127
+20260430_041908_63b6d59b.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,zelda,vgfmri3,incomplete,1125,48883711,7536,0,22.88006579,0,0,0,1125
+20260424_070127_ece18b39.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri3,completed,955,42762065,338446,265690,21.59657882,10,513760,4,959
+20260430_041908_3d9e802b.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,action-only,elaborate,zelda,vgfmri4,incomplete,1125,49337372,7550,0,23.1898035,0,0,0,1125
+20260421_162103_a8ad89ba.generative.replay.json.gz,qwen/qwen3.5-397b-a17b,Qwen3.5-397B,copied-reasoning,elaborate,zelda,vgfmri4,incomplete,597,0,0,0,0.0,4,649901,3,597
+20260419_144700_ef97c0fe.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,avoidgeorge,vgfmri4,incomplete,675,0,0,0,0.0,0,0,1,675
+20260424_063527_8939dfde.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,avoidgeorge,vgfmri4,running,108,5040940,216630,191058,0.5365885,1,340643,10,116
+20260419_144701_97890e0a.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,bait,vgfmri3,incomplete,675,0,0,0,0.0,0,0,0,675
+20260424_063827_c71e0eab.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,bait,vgfmri3,running,163,8221588,451645,348702,0.8843257,0,341945,25,186
+20260419_040652_ff882e98.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,bait,vgfmri4,incomplete,675,0,0,0,0.0,0,0,0,675
+20260419_040701_accd237a.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,bait,vgfmri4,running,131,0,0,0,0.0,0,309520,10,131
+20260419_040705_760a49bd.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,chase,vgfmri3,incomplete,675,0,0,0,0.0,0,0,0,675
+20260419_040715_73438a53.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,chase,vgfmri3,running,131,0,0,0,0.0,0,237787,8,131
+20260419_144701_8d875576.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,chase,vgfmri4,incomplete,675,0,0,0,0.0,0,0,0,675
+20260424_064457_d96c0882.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,chase,vgfmri4,running,660,42917001,992199,739415,4.4306849,0,1939374,23,681
+20260419_144702_1e110de2.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,helper,vgfmri3,incomplete,675,0,0,0,0.0,0,0,0,675
+20260424_064757_6e8b8a16.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,helper,vgfmri3,running,52,2183308,128986,97304,0.2376787,0,191722,6,56
+20260419_144703_dda44dc0.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,helper,vgfmri4,incomplete,675,0,0,0,0.0,0,0,0,675
+20260424_065057_2e8364b3.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,helper,vgfmri4,running,11,42127,8763,6447,0.00552715,0,24399,2,11
+20260419_144704_412e00f5.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,lemmings,vgfmri3,incomplete,675,0,0,0,0.0,0,0,1,675
+20260424_065303_67aec77a.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,lemmings,vgfmri3,running,24,637152,141867,115343,0.08499525,0,82479,9,31
+20260419_144704_52ff5294.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,lemmings,vgfmri4,incomplete,675,0,0,0,0.0,0,0,0,675
+20260422_180644_2c70cb87.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,lemmings,vgfmri4,running,447,48023968,677953,556962,4.8947769,3,1003155,46,492
+20260419_040735_74553525.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,plaqueattack,vgfmri3,incomplete,675,0,0,0,0.0,10,0,0,675
+20260419_040744_cd5883ea.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,plaqueattack,vgfmri3,running,61,0,0,0,0.0,0,170201,10,61
+20260419_144705_b1bdec5a.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,zelda,vgfmri3,incomplete,675,0,0,0,0.0,0,0,0,675
+20260424_065927_cb475c24.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,zelda,vgfmri3,running,26,327270,81558,86781,0.0449607,0,54117,6,30
+20260419_040720_27c98cd2.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,action-only,elaborate,zelda,vgfmri4,incomplete,675,0,0,0,0.0,0,0,0,675
+20260419_040730_744a0906.generative.replay.json.gz,qwen/qwen3.5-9b,Qwen3.5-9B,copied-reasoning,elaborate,zelda,vgfmri4,running,141,0,0,0,0.0,3,529451,8,141

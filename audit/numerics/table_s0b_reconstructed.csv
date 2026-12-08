@@ -1,0 +1,8 @@
+game,paper_total,paper_no_win,paper_pct,all_lvls_total,all_lvls_no_win,all_lvls_pct,lvl08_reached_total,lvl08_reached_no_win,lvl08_reached_pct,lvl08_avail_total,lvl08_avail_no_win_incl_missing,lvl08_avail_pct
+avoidgeorge,189,70,37.0,189,70,37.0,189,70,37.0,189,70,37.0
+bait,312,69,22.1,312,69,22.1,288,60,20.8,288,60,20.8
+chase,309,143,46.3,309,143,46.3,285,139,48.8,288,142,49.3
+helper,309,66,21.4,309,66,21.4,285,56,19.6,288,59,20.5
+lemmings,306,66,21.6,306,66,21.6,282,58,20.6,288,64,22.2
+plaqueattack,120,17,14.2,120,17,14.2,96,8,8.3,99,11,11.1
+zelda,312,23,7.4,312,23,7.4,288,19,6.6,288,19,6.6

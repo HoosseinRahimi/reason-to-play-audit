@@ -1,0 +1,34 @@
+385 chunks, 385 to do
+20/20 done, 363 queued, 76s
+40/39 done, 345 queued, 122s
+FAILED data/behavior/human/sub-10/bait_vgfmri3/elaborate.human.replay.json.gz rc 1
+60/59 done, 325 queued, 285s
+80/78 done, 305 queued, 448s
+100/97 done, 286 queued, 607s
+120/116 done, 268 queued, 705s
+FAILED data/behavior/human/sub-04/chase_vgfmri3/elaborate.human.replay.json.gz rc 1
+140/136 done, 247 queued, 892s
+FAILED data/behavior/human/sub-08/helper_vgfmri3/elaborate.human.replay.json.gz rc 1
+160/156 done, 227 queued, 1056s
+FAILED data/behavior/human/sub-11/helper_vgfmri3/elaborate.human.replay.json.gz rc 1
+180/176 done, 207 queued, 1275s
+200/195 done, 188 queued, 1471s
+220/214 done, 169 queued, 1678s
+FAILED data/behavior/human/sub-19/helper_vgfmri4/elaborate.human.replay.json.gz rc 1
+240/234 done, 149 queued, 1916s
+260/253 done, 130 queued, 2196s
+FAILED data/behavior/human/sub-17/helper_vgfmri4/elaborate.human.replay.json.gz rc 1
+FAILED data/behavior/human/sub-22/helper_vgfmri4/elaborate.human.replay.json.gz rc 1
+280/274 done, 109 queued, 2534s
+FAILED data/behavior/human/sub-32/helper_vgfmri4/elaborate.human.replay.json.gz rc 1
+FAILED data/behavior/human/sub-16/helper_vgfmri4/elaborate.human.replay.json.gz rc 1
+FAILED data/behavior/human/sub-30/helper_vgfmri4/elaborate.human.replay.json.gz rc 1
+FAILED data/behavior/human/sub-12/helper_vgfmri4/elaborate.human.replay.json.gz rc 1
+300/297 done, 86 queued, 2833s
+320/316 done, 66 queued, 2916s
+340/335 done, 48 queued, 3093s
+360/354 done, 28 queued, 3233s
+FAILED data/behavior/human/sub-09/bait_vgfmri3/elaborate.human.replay.json.gz rc 1
+380/374 done, 9 queued, 3463s
+FAILED data/behavior/human/sub-24/bait_vgfmri4/elaborate.human.replay.json.gz rc 1
+all chunks finished 3548.2863013744354

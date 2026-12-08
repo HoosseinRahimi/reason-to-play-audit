@@ -1,0 +1,53 @@
+=== LRM Copied-Reasoning/Elaborate Crashes & Outcomes ===
+                                                                    recorded_steps                final_level           api_budget                 max_tokens                   wall_active_s                     
+                                                                             count   sum     mean       count sum  mean      count     sum    mean      count     sum      mean         count        sum      mean
+short_model       outcome    crash_reason                                                                                                                                                                         
+DeepSeek V4-Flash completed  NaN                                                 2  1632   816.00           2  18  9.00          2   360.0  180.00          2   32768  16384.00             2   59152.03  29576.02
+                  incomplete NaN                                                 9  9335  1037.22           9  39  4.33          9  1620.0  180.00          9  147456  16384.00             9  348446.47  38716.27
+                  running    NaN                                                 1   641   641.00           1   0  0.00          1   180.0  180.00          1   16384  16384.00             1   28333.72  28333.72
+DeepSeek V4-Pro   completed  NaN                                                 1   717   717.00           1   9  9.00          1   180.0  180.00          1   16384  16384.00             1   25162.86  25162.86
+                  running    api_budget_exhausted                                2  1234   617.00           2   0  0.00          2   360.0  180.00          2   32768  16384.00             2   64402.10  32201.05
+                             consecutive_saturated_retries_exceeded              2   741   370.50           2   0  0.00          2   540.0  270.00          2   81920  40960.00             2   24363.83  12181.92
+                             NaN                                                 7  2177   311.00           7   0  0.00          7  1980.0  282.86          7  311296  44470.86             7  103919.89  14845.70
+DeepSeek-V3.2     completed  NaN                                                 3  2458   819.33           3  27  9.00          3   135.0   45.00          3   49152  16384.00             3   12398.56   4132.85
+                  incomplete NaN                                                 9  9550  1061.11           9  40  4.44          9   405.0   45.00          9  155648  17294.22             9  164827.10  18314.12
+Qwen3.5-122B      incomplete NaN                                                 9  7041   782.33           9  28  3.11          9   405.0   45.00          9  139264  15473.78             9   67920.10   7546.68
+                  running    NaN                                                 3  1413   471.00           3   0  0.00          3   135.0   45.00          3   40960  13653.33             3   10120.42   3373.47
+Qwen3.5-27B       incomplete NaN                                                 8  8154  1019.25           8  41  5.12          8   360.0   45.00          8  180224  22528.00             8  134427.82  16803.48
+                  running    NaN                                                 4  2114   528.50           4   0  0.00          4   180.0   45.00          4   57344  14336.00             4    2962.77    740.69
+Qwen3.5-35B       incomplete NaN                                                 6  5896   982.67           6  23  3.83          6   270.0   45.00          6   90112  15018.67             6   39168.78   6528.13
+                  running    consecutive_saturated_retries_exceeded              3  1002   334.00           3   0  0.00          3   135.0   45.00          3   49152  16384.00             3    8547.09   2849.03
+                             parse_retry_budget_exhausted                        1   476   476.00           1   0  0.00          1    45.0   45.00          1    8192   8192.00             1       0.00      0.00
+                             NaN                                                 2   912   456.00           2   0  0.00          2    90.0   45.00          2   32768  16384.00             2    8066.28   4033.14
+Qwen3.5-397B      completed  NaN                                                 2  2058  1029.00           2  18  9.00          2    90.0   45.00          2   32768  16384.00             2   10572.12   5286.06
+                  incomplete NaN                                                10  9855   985.50          10  39  3.90         10   450.0   45.00         10  147456  14745.60            10  109216.20  10921.62
+Qwen3.5-9B        running    consecutive_saturated_retries_exceeded              7  1044   149.14           7   0  0.00          7   315.0   45.00          7  114688  16384.00             7   23779.70   3397.10
+                             parse_retry_budget_exhausted                        1   447   447.00           1   0  0.00          1    45.0   45.00          1    8192   8192.00             1       0.00      0.00
+                             NaN                                                 4   464   116.00           4   0  0.00          0     0.0     NaN          4   16384   4096.00             4       0.00      0.00
+
+=== Action-Only Solve Rates vs Reasoning Tokens ===
+      short_model  ao_solved_of_108  ao_solve_rate  ao_runs  ao_recorded_steps  ao_out_tok_M  ao_reas_tok_M  ao_crashes
+    DeepSeek-V3.2                19          0.176       12              12039         0.079          0.000           0
+  DeepSeek V4-Pro                33          0.306       12              11572         8.588          8.516           3
+DeepSeek V4-Flash                26          0.241       12              11831         5.193          5.115           0
+       Qwen3.5-9B                17          0.157       12               8100         0.057          0.000           0
+      Qwen3.5-27B                19          0.176       12              12015         0.074          0.000           0
+      Qwen3.5-35B                14          0.130       12              12434         0.084          0.000           0
+     Qwen3.5-122B                17          0.157       12              12493         0.076          0.000           0
+     Qwen3.5-397B                20          0.185       12              12369         0.083          0.000           0
+
+=== Human Reference Discovery Medians (IQR) ===
+  keypress_frames (PC)    : n=711, med=52.00 (Q1=30.50, Q3=83.00), mean=62.66
+  engine_frames           : n=711, med=272.00 (Q1=187.00, Q3=422.50), mean=344.99
+  engine_frames / 4       : n=711, med=68.00 (Q1=46.75, Q3=105.62), mean=86.25
+  keydown_onsets          : n=711, med=6.00 (Q1=6.00, Q3=6.00), mean=7.28
+  actions_logged          : n=711, med=52.00 (Q1=30.50, Q3=83.00), mean=62.66
+  episodes_to_win         : n=711, med=1.00 (Q1=1.00, Q3=1.00), mean=1.21
+  real_wall_s             : n=711, med=14.21 (Q1=8.67, Q3=21.79), mean=17.09
+
+=== Total Environment Interactions Across Dataset ===
+  human   : rows= 1713, episodes=  6652, sum(episode_steps)=    312783
+  llm     : rows=  442, episodes=  1130, sum(episode_steps)=     69361
+  empa1   : rows=  162, episodes=  2231, sum(episode_steps)=    194400
+  ez      : rows=   99, episodes= 94758, sum(episode_steps)=   7362928
+  ddqn    : rows=  472, episodes=170546, sum(episode_steps)=  45356622

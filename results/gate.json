@@ -1,0 +1,150 @@
+{
+ "command": "results_gate.py results/gate_records.jsonl --metric emd --better lower --trivial 3.39 --out results/gate.json",
+ "status": "passed",
+ "try_out": false,
+ "gate_version": 2,
+ "checked_rows": 22,
+ "plan_line": "Results check on the small test: PASSED on 22 run(s)",
+ "metrics": [
+  "emd"
+ ],
+ "rows": [
+  {
+   "arm": "rebuilt",
+   "seed": "DDQN",
+   "emd": 3.389506
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "DeepSeek V4-Flash",
+   "emd": 0.330639
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "DeepSeek V4-Pro",
+   "emd": 0.302327
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "DeepSeek-V3.2",
+   "emd": 0.370609
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "EMPA",
+   "emd": 0.508197
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "EfficientZero",
+   "emd": 3.24494
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "Qwen3.5-122B",
+   "emd": 0.340499
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "Qwen3.5-27B",
+   "emd": 0.413247
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "Qwen3.5-35B",
+   "emd": 0.398181
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "Qwen3.5-397B",
+   "emd": 0.378056
+  },
+  {
+   "arm": "rebuilt",
+   "seed": "Qwen3.5-9B",
+   "emd": 0.307795
+  },
+  {
+   "arm": "released",
+   "seed": "DDQN",
+   "emd": 3.065446
+  },
+  {
+   "arm": "released",
+   "seed": "DeepSeek V4-Flash",
+   "emd": 0.646665
+  },
+  {
+   "arm": "released",
+   "seed": "DeepSeek V4-Pro",
+   "emd": 0.280663
+  },
+  {
+   "arm": "released",
+   "seed": "DeepSeek-V3.2",
+   "emd": 0.348944
+  },
+  {
+   "arm": "released",
+   "seed": "EMPA",
+   "emd": 0.486532
+  },
+  {
+   "arm": "released",
+   "seed": "EfficientZero",
+   "emd": 3.223276
+  },
+  {
+   "arm": "released",
+   "seed": "Qwen3.5-122B",
+   "emd": 0.318835
+  },
+  {
+   "arm": "released",
+   "seed": "Qwen3.5-27B",
+   "emd": 0.391583
+  },
+  {
+   "arm": "released",
+   "seed": "Qwen3.5-35B",
+   "emd": 0.376516
+  },
+  {
+   "arm": "released",
+   "seed": "Qwen3.5-397B",
+   "emd": 0.356391
+  },
+  {
+   "arm": "released",
+   "seed": "Qwen3.5-9B",
+   "emd": 0.286131
+  }
+ ],
+ "units_with_more_than_one_record": 0,
+ "unit_records": [],
+ "left_out_by_choice": [],
+ "statements": [],
+ "problems": [],
+ "missing": [],
+ "notes": [],
+ "trivial_is_zero": null,
+ "direction": [
+  "DIRECTION: emd (lower is better) against --trivial 3.39: better: rebuilt 0.9076, released 0.8892. A diagnostic, not a verdict"
+ ],
+ "unequal_rows": null,
+ "varies_by_design": [],
+ "acknowledged": [],
+ "replay": [],
+ "not_checked": [
+  "--untrained",
+  "--pred",
+  "--valid",
+  "--moved/--loss",
+  "--zero-share",
+  "--kl",
+  "--update-fraction",
+  "--replay",
+  "--item (which rows each run scores: only their number was compared)"
+ ],
+ "gate": "GATE PASSED: no problem found in 22 row(s). emd: rebuilt 0.9076, released 0.8892 against --trivial 3.39. A score that is not named here was not checked. Put this table in the README."
+}

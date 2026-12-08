@@ -1,0 +1,81 @@
+EZ warmup rows (level>8) present in table: True
+                agent  n_instances  game_cohorts  subjects  reached_rows  solved_levels  available_denominator  solve_rate_available  solve_rate_reached  solved_after_blocked_censoring
+0               Human          192            12      32.0          1713           1303                   1728                 0.754               0.761                             711
+1                DDQN           88             6       NaN           472            225                    792                 0.284               0.477                             155
+2       EfficientZero           11            11       NaN            67             50                     99                 0.505               0.746                              33
+3                EMPA           18            12       NaN           162            104                    162                 0.642               0.642                              82
+4       DeepSeek-V3.2           12            12       NaN            76             70                    108                 0.648               0.921                              70
+5     DeepSeek V4-Pro           12            12       NaN            49             44                    108                 0.407               0.898                              44
+6   DeepSeek V4-Flash           13            12       NaN            80             70                    117                 0.598               0.875                              70
+7          Qwen3.5-9B           12            12       NaN            21             12                    108                 0.111               0.571                              12
+8         Qwen3.5-27B           12            12       NaN            61             51                    108                 0.472               0.836                              51
+9         Qwen3.5-35B           12            12       NaN            48             38                    108                 0.352               0.792                              38
+10       Qwen3.5-122B           12            12       NaN            48             38                    108                 0.352               0.792                              38
+11       Qwen3.5-397B           12            12       NaN            67             59                    108                 0.546               0.881                              59
+Empty DataFrame
+Columns: []
+Index: []
+                                                            agent      n  median      q1      q3  exec_emd_log1p  exec_emd_vs_human_truncated2wins
+0                                                           Human   2311    32.0   23.00   47.00             NaN                               NaN
+1                                                            DDQN   7670   189.0  105.00  398.00           2.034                             1.750
+2                                                   EfficientZero  32379    39.0   27.00   60.00           0.366                             0.176
+3                                                            EMPA   1761    34.0   24.00   57.00           0.274                             0.238
+4                                                   DeepSeek-V3.2     68    51.0   34.50   74.50           0.565                             0.284
+5                                                 DeepSeek V4-Pro     38    45.0   30.00   57.00           0.368                             0.165
+6                                               DeepSeek V4-Flash     70    64.5   51.00  113.50           0.883                             0.599
+7                                                      Qwen3.5-9B      8    44.5   24.75   85.75           0.493                             0.385
+8                                                     Qwen3.5-27B     51    50.0   32.00   63.00           0.494                             0.210
+9                                                     Qwen3.5-35B     36    63.0   36.00   72.50           0.640                             0.357
+10                                                   Qwen3.5-122B     37    53.0   31.00   79.00           0.538                             0.254
+11                                                   Qwen3.5-397B     61    51.0   36.00   75.00           0.538                             0.257
+12  Human (truncated after 2 consecutive wins; paper 2.4 wording)    938    43.0   28.25   62.00             NaN                               NaN
+                agent  EMD_PC_nowarm  EMD_PC_warm  n_agent  n_human  EMD_PC_ln  EMD_PC_log10  EMD_PC_raw_steps  EMD_noCens  EMD_macro_per_game_cohort  n_game_cohorts_macro  EMD_common_cells  n_cells  n_human_in_cells
+0                DDQN          3.065        3.065      155      711      3.111         1.351          4058.148       3.145                      3.309                     6             3.070       14               250
+1       EfficientZero          2.365        3.223       33      711      3.266         1.418         13228.454       2.903                      3.437                     7             3.259       33               343
+2                EMPA          0.487        0.487       82      711      0.517         0.224            47.327       0.502                      0.927                    12             0.538       57               495
+3       DeepSeek-V3.2          0.349        0.349       70      711      0.378         0.164            23.017       0.248                      0.704                    12             0.335       70               648
+4     DeepSeek V4-Pro          0.281        0.281       44      711      0.309         0.134            11.400       0.319                      0.549                     8             0.316       44               431
+5   DeepSeek V4-Flash          0.647        0.647       70      711      0.682         0.296            40.743       0.383                      0.873                    11             0.680       64               630
+6          Qwen3.5-9B          0.286        0.286       12      711      0.315         0.137            11.700       0.342                      0.606                     4             0.306       12               183
+7         Qwen3.5-27B          0.392        0.392       51      711      0.422         0.183            23.891       0.217                      0.652                    10             0.367       51               552
+8         Qwen3.5-35B          0.377        0.377       38      711      0.407         0.177            17.329       0.265                      0.743                    11             0.471       38               477
+9        Qwen3.5-122B          0.319        0.319       38      711      0.346         0.150            33.934       0.215                      0.857                    11             0.490       38               473
+10       Qwen3.5-397B          0.356        0.356       59      711      0.386         0.168            16.233       0.168                      0.668                    11             0.384       59               586
+                agent    EMD  ci_lo  ci_hi  valid_resamples
+0                DDQN  3.065  2.706  3.468             2000
+1       EfficientZero  3.223  2.320  4.630             2000
+2                EMPA  0.487  0.306  0.777             2000
+3       DeepSeek-V3.2  0.349  0.166  0.728             2000
+4     DeepSeek V4-Pro  0.281  0.125  0.569             2000
+5   DeepSeek V4-Flash  0.647  0.350  1.051             2000
+6          Qwen3.5-9B  0.286  0.189  0.658             2000
+7         Qwen3.5-27B  0.392  0.183  0.740             2000
+8         Qwen3.5-35B  0.377  0.194  0.696             2000
+9        Qwen3.5-122B  0.319  0.140  0.728             2000
+10       Qwen3.5-397B  0.356  0.157  0.687             2000
+                  llm      reference  diff_point  ci_lo  ci_hi  excludes_0  p_llm_better
+0       DeepSeek-V3.2           DDQN      -2.717 -3.028 -2.314        True         1.000
+1     DeepSeek V4-Pro           DDQN      -2.785 -3.090 -2.437        True         1.000
+2   DeepSeek V4-Flash           DDQN      -2.419 -2.784 -2.006        True         1.000
+3          Qwen3.5-9B           DDQN      -2.779 -3.043 -2.365        True         1.000
+4         Qwen3.5-27B           DDQN      -2.674 -2.989 -2.329        True         1.000
+5         Qwen3.5-35B           DDQN      -2.689 -2.988 -2.344        True         1.000
+6        Qwen3.5-122B           DDQN      -2.747 -3.057 -2.304        True         1.000
+7        Qwen3.5-397B           DDQN      -2.709 -3.031 -2.370        True         1.000
+8       DeepSeek-V3.2  EfficientZero      -2.874 -4.175 -1.913        True         1.000
+9     DeepSeek V4-Pro  EfficientZero      -2.943 -4.233 -2.005        True         1.000
+10  DeepSeek V4-Flash  EfficientZero      -2.577 -3.944 -1.618        True         1.000
+11         Qwen3.5-9B  EfficientZero      -2.937 -4.201 -1.941        True         1.000
+12        Qwen3.5-27B  EfficientZero      -2.832 -4.186 -1.906        True         1.000
+13        Qwen3.5-35B  EfficientZero      -2.847 -4.165 -1.897        True         1.000
+14       Qwen3.5-122B  EfficientZero      -2.904 -4.250 -1.900        True         1.000
+15       Qwen3.5-397B  EfficientZero      -2.867 -4.190 -1.937        True         1.000
+16      DeepSeek-V3.2           EMPA      -0.138 -0.253  0.121       False         0.848
+17    DeepSeek V4-Pro           EMPA      -0.206 -0.319 -0.024        True         0.986
+18  DeepSeek V4-Flash           EMPA       0.160 -0.056  0.432       False         0.080
+19         Qwen3.5-9B           EMPA      -0.200 -0.254  0.071       False         0.912
+20        Qwen3.5-27B           EMPA      -0.095 -0.222  0.073       False         0.866
+21        Qwen3.5-35B           EMPA      -0.110 -0.221  0.061       False         0.898
+22       Qwen3.5-122B           EMPA      -0.168 -0.319  0.151       False         0.824
+23       Qwen3.5-397B           EMPA      -0.130 -0.248  0.039       False         0.930
+V4-Pro rank under PC: 1 of 8

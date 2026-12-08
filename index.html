@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reason to Play (arXiv 2605.08019) — Reproduction &amp; Deep Audit</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --verified: #15803d;
+      --verified-bg: #dcfce7;
+      --falsified: #b91c1c;
+      --falsified-bg: #fee2e2;
+      --inconclusive: #b45309;
+      --inconclusive-bg: #fef3c7;
+      --info: #1d4ed8;
+      --info-bg: #dbeafe;
+      --neutral: #475569;
+      --neutral-bg: #f1f5f9;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 28px 20px 60px; }
+    header { margin-bottom: 20px; }
+    h1 { font-size: 1.68rem; margin: 0 0 6px; }
+    .sub { color: var(--muted); font-size: 0.95rem; margin: 0; }
+    .verdict-banner {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-left: 5px solid var(--falsified);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 16px 0 18px;
+    }
+    .verdict-banner strong.title { color: var(--falsified); font-size: 1.02rem; }
+    .verdict-banner p { margin: 6px 0 0; font-size: 0.92rem; color: var(--text); }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .links a {
+      text-decoration: none;
+      color: var(--accent);
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 18px 0; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; margin-top: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .v-yes { color: var(--verified); background: var(--verified-bg); }
+    .v-no { color: var(--falsified); background: var(--falsified-bg); }
+    .v-inc { color: var(--inconclusive); background: var(--inconclusive-bg); }
+    .v-info { color: var(--info); background: var(--info-bg); }
+    .v-neu { color: var(--neutral); background: var(--neutral-bg); }
+    .lead-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #0f766e;
+      background: #ccfbf1;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-left: 4px;
+      white-space: nowrap;
+    }
+    .card h3 { margin: 8px 0 6px; font-size: 1.0rem; }
+    .card p, .card ul { margin: 0; color: var(--muted); font-size: 0.89rem; }
+    .card ul { padding-left: 18px; margin-top: 6px; }
+    .card li { margin-bottom: 4px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-top: 18px;
+    }
+    section h2 { margin: 0 0 10px; font-size: 1.15rem; }
+    section p.lead { margin: 0 0 12px; color: var(--muted); font-size: 0.9rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; overflow-x: auto; display: block; }
+    th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 600; white-space: nowrap; }
+    td.nowrap { white-space: nowrap; }
+    tr.highlight { background: #fef2f2; }
+    figure { margin: 12px 0 0; }
+    figure img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; }
+    figcaption { color: var(--muted); font-size: 0.84rem; margin-top: 8px; }
+    code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 0.84em; }
+    a { color: var(--accent); }
+    .pending-box {
+      background: #fffbeb;
+      border: 1px dashed #f59e0b;
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+    }
+    .takeaway-box {
+      background: #f1f5f9;
+      border: 2px dashed #94a3b8;
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    ul.compact { margin: 6px 0 0; padding-left: 18px; font-size: 0.89rem; color: var(--muted); }
+    ul.compact li { margin-bottom: 5px; }
+    .oneliner { font-size: 1.08rem; font-weight: 600; margin: 14px 0 12px; padding: 12px 16px; background: #fef2f2; border-left: 5px solid var(--falsified); border-radius: 8px; }
+    .hero { margin: 0 0 6px; }
+    .hero img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+    .holds { margin-top: 14px; }
+    .holds table { display: table; }
+    .repro pre { background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 8px; overflow-x: auto; font-size: 0.85rem; margin: 8px 0; }
+    .repro .cmt { color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Reason to Play (arXiv:2605.08019) — Behavioural Reproduction &amp; Deep Audit</h1>
+      <p class="sub">
+        2-minute overview of the trace-level reproduction and deep audit of <code>csbotos/reason-to-play@0c674c3</code> &amp; <code>botcs/reason-to-play-src@d94b686</code> for the NeurIPS 2026 ML Intern Reproduction Challenge.
+      </p>
+      <div class="links">
+        <a href="REPORT.md">Full Report (REPORT.md)</a>
+        <a href="FALSIFICATION.md">Falsification Dossier (FALSIFICATION.md)</a>
+        <a href="audit/AUDIT_REPORT.md">Consolidated Audit (audit/AUDIT_REPORT.md)</a>
+        <a href="reproduce.sh">Runner (reproduce.sh)</a>
+        <a href="requirements.txt">Environment (requirements.txt)</a>
+        <a href="results/rebuilt/discovery_emd.csv">Rebuilt EMDs CSV</a>
+        <a href="audit/behavior-stats/out/inv5_metrics_summary.csv">Failure-Aware Metrics CSV</a>
+      </div>
+    </header>
+
+    <p class="oneliner">The paper's main behavioural ordering (LRMs closer to humans than deep RL) reproduces, but its DeepSeek V4-Flash number (discovery EMD <code>0.65</code>) comes from a data-export defect in the released CSV: rebuilt from the raw gameplay traces it is <span style="color: var(--falsified)">0.33</span>. Four further headline claims are unsupported or weaker than stated, and two descriptive statements are falsified.</p>
+
+    <figure class="hero">
+      <img src="figures/hero_v4flash.png" alt="Hero figure. Left: V4-Flash discovery steps per level in the released CSV vs. the raw traces; levels before the checkpoint-resume level are doubled. Right: discovery EMD to humans, paper/released CSV vs. rebuilt from traces, with 95% CIs; V4-Flash moves from 0.65 to 0.33." />
+      <figcaption>Left: released-CSV vs. raw-trace discovery steps for V4-Flash (levels before the resume point are doubled in the CSV; each point is one solved level, 64 in total; the legend <code>n</code> counts solved levels by position relative to the checkpoint-resume level, and 33 of the 37 pre-resume levels are exactly 2&times;). Right: discovery EMD to humans per agent, paper/released value vs. value rebuilt from traces (lower = more human-like; 95% cluster-bootstrap CIs). Script: <a href="scripts/plot_hero.py"><code>scripts/plot_hero.py</code></a>.</figcaption>
+    </figure>
+
+    <section class="holds">
+      <h2>What holds / what doesn't</h2>
+      <table>
+        <thead><tr><th>Claim</th><th>Result</th><th>Evidence</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>LRMs are closer to humans than DDQN / EfficientZero (behavioural ordering)</td>
+            <td><span class="badge v-yes">VERIFIED</span> on the paper's metric: 16/16 Holm-corrected comparisons <code>p &lt; 0.001</code>; 7/8 under failure-aware metrics</td>
+            <td><a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a>, <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
+          </tr>
+          <tr class="highlight">
+            <td>DeepSeek V4-Flash is the least human-like LRM (EMD <code>0.65</code>)</td>
+            <td><span class="badge v-no">FALSIFIED</span> the released CSV doubles pre-resume levels and merges episodes; from raw traces EMD is <code>0.331</code> (3rd of 8)</td>
+            <td><a href="FALSIFICATION.md"><code>FALSIFICATION.md</code></a>, <a href="scripts/check_lrm_steps.py"><code>check_lrm_steps.py</code></a>, <a href="figures/v4_flash_released_vs_trace.png">detail figure</a></td>
+          </tr>
+          <tr>
+            <td>"Most LRMs" are more human-like than the symbolic EMPA agent</td>
+            <td><span class="badge v-inc">NOT SUPPORTED</span> 8/8 point estimates are lower, but 0/8 are significant after Holm correction; on failure-aware metrics EMPA beats 6/8 LRMs</td>
+            <td><a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a>, <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
+          </tr>
+          <tr>
+            <td>DeepSeek V4-Pro is the most human-like LRM</td>
+            <td><span class="badge v-inc">NOT ROBUST</span> rank 1 on the paper's metric, but 95% rank interval <code>[1, 7]</code>; ranked 8/8 when step clocks are matched; loses #1 if Chase, Lemmings or Plaque Attack is dropped</td>
+            <td><a href="audit/behavior-stats/out/inv5_bootstrap_ranks.csv"><code>inv5_bootstrap_ranks.csv</code></a>, <a href="audit/behavior-stats/out/inv6_leave_one_game_out.csv"><code>inv6_leave_one_game_out.csv</code></a></td>
+          </tr>
+          <tr>
+            <td>LRM representations predict brain activity "an order of magnitude better" than RL agents (abstract, §4.1)</td>
+            <td><span class="badge v-inc">SMALLER THAN IT LOOKS</span> the prediction advantage reproduces, but a 75-number game-state summary with no neural network beats EfficientZero/DDQN by 5–12× on the paper's metric; Qwen-9B keeps about 2× over it (n = 21). The paper itself calls the encoding &ldquo;representational alignment&rdquo; (§4.2), so reading it as evidence of human-like cognition goes beyond the data</td>
+            <td><a href="audit/refit/FINDINGS.md"><code>audit/refit/FINDINGS.md</code></a></td>
+          </tr>
+          <tr>
+            <td>Reasoning ablation isolates the effect of reasoning ("one variable", "uniform collapse")</td>
+            <td><span class="badge v-inc">CONFOUNDED</span> 7 variables differ; V4 models still generated reasoning tokens on 19–26% of <code>action-only</code> steps; the &ldquo;uniform collapse&rdquo; description is falsified (Qwen-9B improves); the causal claim is unsupported</td>
+            <td><a href="audit/ablation-claims/FINDINGS.md"><code>audit/ablation-claims/FINDINGS.md</code></a>, <a href="FALSIFICATION.md"><code>FALSIFICATION.md</code></a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="repro">
+      <h2>Reproduce in one command</h2>
+<pre><span class="cmt"># locally, from this folder: ~20 s smoke test, or the full rebuild (~1.5 GB download, ~65 min on 2 vCPU)</span>
+SMOKE=1 ./reproduce.sh
+./reproduce.sh
+
+<span class="cmt"># on Modal CPU (no GPU): 8 cores / 32 GiB, ~26 min, ~$0.28; needs `pip install modal &amp;&amp; modal setup`</span>
+modal run modal_app.py</pre>
+      <p class="lead">Details and the verified Modal re-run: <a href="README.md">README &sect;6</a>, <a href="modal_run/VERIFY.md"><code>modal_run/VERIFY.md</code></a>.</p>
+      <figure>
+        <img src="figures/discovery_curriculum_combined_rebuilt.png" alt="Corrected curriculum plot: learning-efficiency densities, EMD-vs-human insets and capability curves for all agents, rebuilt from traces." />
+        <figcaption>Corrected Figure-3-style curriculum plot, rebuilt from raw traces with the upstream plotting code (<a href="figures/discovery_curriculum_combined_rebuilt.pdf">PDF</a>).</figcaption>
+      </figure>
+    </section>
+
+
+    <div class="verdict-banner">
+      <strong class="title">VERDICT: FALSIFIED (partial, precisely scoped)</strong>
+      <p>
+        Table S0 / §3.1 <strong>DeepSeek V4-Flash</strong> results come from a data-export defect in <code>retained-episode-table.csv</code> (discovery EMD <code>0.65</code> &rarr; <strong><code>0.331</code></strong> from raw traces; spreads to §3.2, Figs S5/S7/S9/S11 and Table S0a; Fig S23 is probably affected but could not be verified). Two secondary statements (<em>"dramatic and uniform collapse"</em> in C.4; <em>"holding the evaluation protocol constant"</em> in §2) are also <strong>falsified</strong>. The paper's main behavioural ordering (LRMs closer to humans than deep RL) is <strong>verified</strong> on the paper's metric.
+        <br /><strong>Demonstrating scripts:</strong> <a href="scripts/check_lrm_steps.py"><code>scripts/check_lrm_steps.py</code></a> · <a href="audit/ablation-claims/ablation_metrics.py"><code>audit/ablation-claims/ablation_metrics.py</code></a> · <a href="audit/ablation-claims/audit_lrm_replays.py"><code>audit/ablation-claims/audit_lrm_replays.py</code></a>
+      </p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <span class="badge v-yes">VERIFIED (PAPER METRIC)</span>
+        <h3>LRMs beat DDQN &amp; EfficientZero</h3>
+        <p>All 8 LRMs beat DDQN (<code>3.390</code>) and EZ+warmup (<code>3.245</code>) across 16/16 Holm-corrected comparisons (<code>p &lt; 0.001</code>). Under failure-aware metrics 7/8 hold in point estimates (Holm-significant for 6/8 vs DDQN and 2/8 vs EZ); Qwen-9B (11% solved) ties EZ (<code>0.98</code> vs <code>0.96</code>).</p>
+      </div>
+      <div class="card">
+        <span class="badge v-no">FALSIFIED (SCOPED)</span>
+        <h3>V4-Flash defect &amp; secondary claims</h3>
+        <p>V4-Flash EMD is <code>0.331</code> (3rd of 8), not <code>0.65</code> (worst). Defect spreads to §3.2, Figs S5/S7/S9/S11 and Table S0a (Fig S23 unverified). Also falsified: <em>"uniform collapse"</em> (Qwen-9B improves) &amp; <em>"holding the evaluation protocol constant"</em>.</p>
+      </div>
+      <div class="card">
+        <span class="badge v-inc">INCONCLUSIVE / OVERCLAIM</span>
+        <h3>EMPA, V4-Pro, Ablation &amp; Brain</h3>
+        <p>0/8 LRMs beat EMPA after Holm correction (EMPA beats 6/8 on failure-aware). V4-Pro rank CI is <code>[1, 7]</code> (8/8 on matched frames). Reasoning ablation shifts 7 variables; V4 leaked thinking. fMRI prediction holds (<code>r&approx;0.07–0.10</code>) but a simple game-state summary matches most of the gap to RL agents; the cognitive interpretation goes beyond the data.</p>
+      </div>
+    </div>
+
+    <section>
+      <h2>1. Claim Verification Matrix (12 Key Claims from Consolidated Audit)</h2>
+      <p class="lead">Authoritative statuses from <a href="audit/AUDIT_REPORT.md"><code>audit/AUDIT_REPORT.md</code></a>. <span class="lead-tag">lead-checked</span> marks rows independently re-verified by the lead against paper text or primary files.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Claim</th>
+            <th>Original</th>
+            <th>Reproduced / Observed</th>
+            <th>Status</th>
+            <th>Evidence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="nowrap"><strong>B1</strong></td>
+            <td>Every LRM discovery EMD closer to humans than DDQN/EZ (§3.1)</td>
+            <td>LRMs 0.28–0.65; DDQN 3.07; EZ 3.22</td>
+            <td>Traces: LRMs 0.30–0.41; DDQN 3.39; EZ 3.25 (16/16 Holm p&lt;0.001). Failure-aware: 7/8 (Qwen-9B 0.98 vs EZ 0.96)</td>
+            <td><span class="badge v-yes">VERIFIED</span> <span class="badge v-neu">METHOD. LIMIT</span></td>
+            <td><a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a>; <a href="audit/behavior-stats/out/inv5_metrics_summary.csv"><code>inv5_metrics</code></a></td>
+          </tr>
+          <tr>
+            <td class="nowrap"><strong>B2</strong></td>
+            <td>7/8 LRMs beat EMPA (0.49) (§3.1)</td>
+            <td>7/8</td>
+            <td>8/8 point estimates below EMPA (0.508), <strong>0/8</strong> Holm-significant; failure-aware: EMPA beats 6/8</td>
+            <td><span class="badge v-inc">INCONCLUSIVE</span></td>
+            <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a></td>
+          </tr>
+          <tr class="highlight">
+            <td class="nowrap"><strong>B3</strong></td>
+            <td>V4-Flash discovery EMD 0.65, least human-like (§3.1, S0a)</td>
+            <td>0.65</td>
+            <td><strong>0.331 [0.14, 0.77]</strong> from traces (3rd best); paper cells match defective CSV</td>
+            <td><span class="badge v-no">FALSIFIED</span><span class="lead-tag">lead-checked</span></td>
+            <td><a href="scripts/check_lrm_steps.py"><code>check_lrm_steps.py</code></a>; <a href="scripts/check_audit_claims.py"><code>check_audit_claims.py</code></a></td>
+          </tr>
+          <tr class="highlight">
+            <td class="nowrap"><strong>B4</strong></td>
+            <td>V4-Flash defect limited to Table S0</td>
+            <td>—</td>
+            <td>Also §3.2 exec EMD (0.96&rarr;0.63), Fig S5 (60&rarr;59%), S9, S11, <strong>Fig S23 not verified</strong> (plotted x=0.646 implies EMD 0.549, not the Fig 3 value 0.647; its EMD variant is unreproduced)</td>
+            <td><span class="badge v-no">FALSIFIED (spread)</span></td>
+            <td><a href="audit/numerics/06_extract_pdf_figure_coords.py"><code>06_extract_pdf</code></a>; <a href="audit/numerics/05_audit_paper_sweep.log"><code>05_sweep.log</code></a></td>
+          </tr>
+          <tr>
+            <td class="nowrap"><strong>B6</strong></td>
+            <td>V4-Pro most human-like LRM (§3.1, Fig 3)</td>
+            <td>rank 1</td>
+            <td>Rank 1 (CI [1, 7]); drops to <strong>8/8</strong> matched engine frames (&tau;=&minus;0.64), <strong>7/8</strong> uncensored</td>
+            <td><span class="badge v-inc">INCONCLUSIVE</span></td>
+            <td><a href="audit/behavior-stats/out/inv5_bootstrap_ranks.csv"><code>inv5_ranks.csv</code></a>; <a href="audit/behavior-stats/out/inv6_leave_one_game_out.csv"><code>inv6_logo.csv</code></a></td>
+          </tr>
+          <tr>
+            <td class="nowrap"><strong>N4–N5</strong></td>
+            <td>Table S0a solve rates &amp; EZ/Human rows (p. 31)</td>
+            <td>9B 50%, Pro 85%, EZ 80%, Hum 76%</td>
+            <td>Undisclosed reached-only macro-7, uncensored, levels &gt;8 kept (EZ warmup 9–12, Human 9–11)</td>
+            <td><span class="badge v-info">REPORTING ERROR</span></td>
+            <td><a href="audit/numerics/solve_rates_all_definitions.csv"><code>solve_rates_all_definitions.csv</code></a></td>
+          </tr>
+          <tr class="highlight">
+            <td class="nowrap"><strong>N15</strong></td>
+            <td>Evaluation protocol held constant across LRMs (&ldquo;holding the evaluation protocol constant&rdquo;, §2)</td>
+            <td>constant</td>
+            <td><code>max_tokens</code> &isin; {4k..65k}; <code>api_budget</code> $45–$360/None; 9 git hashes; 12/12 Qwen-9B and 11/12 V4-Pro runs never completed; 11/12 Flash resumed</td>
+            <td><span class="badge v-no">FALSIFIED</span><span class="lead-tag">lead-checked</span></td>
+            <td><a href="audit/ablation-claims/lrm_runs_summary.csv"><code>lrm_runs_summary.csv</code></a></td>
+          </tr>
+          <tr>
+            <td class="nowrap"><strong>A1–A2</strong></td>
+            <td>Action-only differs in 1 var &amp; disables thinking (§2.4, C.4)</td>
+            <td>1 var; 0 reas</td>
+            <td>7 vars differ; V4-Flash (5.1M) &amp; V4-Pro (11.4M) kept thinking on 19–26% of steps</td>
+            <td><span class="badge v-neu">METHOD. LIMIT</span> <span class="badge v-info">REPORTING</span><span class="lead-tag">lead-checked</span></td>
+            <td><a href="audit/ablation-claims/FINDINGS.md"><code>ablation/FINDINGS.md</code></a></td>
+          </tr>
+          <tr class="highlight">
+            <td class="nowrap"><strong>A3</strong></td>
+            <td>"Dramatic and uniform collapse" without reasoning (C.4)</td>
+            <td>uniform</td>
+            <td>Qwen-9B <em>improves</em> (11.1&rarr;15.7%); action-only &ge; copied-reasoning on 31/96 pairs</td>
+            <td><span class="badge v-no">FALSIFIED</span></td>
+            <td><a href="audit/ablation-claims/ablation_metrics.csv"><code>ablation_metrics.csv</code></a></td>
+          </tr>
+          <tr>
+            <td class="nowrap"><strong>E1–E3</strong></td>
+            <td>EZ binary sprites, 12-level schedule, per-game Hyperband (B.4)</td>
+            <td>binary, 12 lvls, tuned</td>
+            <td>Released Train.logs: RGB [3,96,96], 13 levels [9..12,0..8], identical hparams; 0 vgfmri3 ckpts</td>
+            <td><span class="badge v-info">REPORTING / NOT REPRO.</span><span class="lead-tag">lead-checked</span></td>
+            <td><a href="audit/neural-ez/ez_ddqn_architecture.json"><code>ez_ddqn_architecture.json</code></a></td>
+          </tr>
+          <tr>
+            <td class="nowrap"><strong>R1, R6–R7</strong></td>
+            <td>LRM encoding r&approx;0.07–0.10 vs RL &lt;0.015, &ldquo;an order of magnitude better&rdquo; (§4.1)</td>
+            <td>as stated</td>
+            <td>Visual 0.041–0.072, Early Visual 0.060–0.103 (EZ&lt;0.015); test-leakage layer selection, no noise ceiling/simple baselines</td>
+            <td><span class="badge v-yes">VERIFIED (CSV)</span> <span class="badge v-neu">INTERPRETATION</span></td>
+            <td><a href="audit/neural-ez/headline_group_scores.csv"><code>headline_group_scores.csv</code></a>; <a href="audit/neural-ez/layer_selection_sensitivity.csv"><code>layer_sens.csv</code></a></td>
+          </tr>
+          <tr>
+            <td class="nowrap"><strong>M2, A6</strong></td>
+            <td>fMRI results reproduce from raw BOLD; 2&times;2 reasoning factorial</td>
+            <td>—</td>
+            <td>M2: one-subject Modal pilot reproduces the authors' per-ROI scores (Qwen-9B r = 0.993–0.997); full 21-subject &times; 52-layer re-fit not run. A6: 2&times;2 designed, not run</td>
+            <td><span class="badge v-yes">VERIFIED (1 subject)</span> <span class="badge v-neu">NOT TESTED (full, A6)</span></td>
+            <td><a href="audit/ablation-claims/factorial_cost_estimates.csv"><code>factorial_cost_estimates.csv</code></a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. Corrected Behavioural Numbers (Paper vs. Released CSV vs. Raw Traces)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Agent</th>
+            <th>Paper (§3.1)</th>
+            <th>Released CSV (95% CI)</th>
+            <th>Rebuilt from Traces (95% CI)</th>
+            <th>Rebuilt Solve Rate</th>
+            <th>Exec Median (Paper / Rebuilt)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Human</td><td>—</td><td>— (n=711)</td><td>— (n=711)</td><td>1303/1728 (75.4%)</td><td>32 / 32 (23–47)</td></tr>
+          <tr><td>DDQN</td><td>3.07</td><td>3.065 [2.71, 3.47]</td><td><strong>3.390 [3.01, 3.82]</strong></td><td>294/792 (37.1%; sampled 225)</td><td>189 / 189</td></tr>
+          <tr><td>EfficientZero (+warm)</td><td>3.22</td><td>3.223 [2.32, 4.63]</td><td>3.245 [2.33, 4.65]</td><td>50/99 (50.5%)</td><td>40 / 39 <em>(no warm: 2.386)</em></td></tr>
+          <tr><td>EMPA (EMPA1)</td><td>0.49</td><td>0.487 [0.31, 0.78]</td><td>0.508 [0.31, 0.84]</td><td>104/162 (64.2%)</td><td>34 / 34</td></tr>
+          <tr><td>DeepSeek V4-Pro</td><td>0.28</td><td>0.281 [0.13, 0.57]</td><td>0.302 [0.13, 0.63]</td><td>44/108 (40.7%)</td><td>45–88 / 45.0</td></tr>
+          <tr class="highlight"><td><strong>DeepSeek V4-Flash</strong></td><td><strong>0.65</strong></td><td><strong>0.647 [0.35, 1.05]</strong></td><td><strong>0.331 [0.14, 0.77]</strong></td><td>64/108 (59.3%; rel 70/117)</td><td>45–88 / 57.0 (rel 64.5)</td></tr>
+          <tr><td>DeepSeek-V3.2</td><td>&lt; 0.49</td><td>0.349 [0.17, 0.73]</td><td>0.371 [0.17, 0.77]</td><td>70/108 (64.8%)</td><td>45–88 / 51.0</td></tr>
+          <tr><td>Qwen3.5-9B</td><td>&lt; 0.49</td><td>0.286 [0.19, 0.66]</td><td>0.308 [0.19, 0.71]</td><td>12/108 (11.1%)</td><td>45–88 / 44.5 (n=8)</td></tr>
+          <tr><td>Qwen3.5-27B</td><td>&lt; 0.49</td><td>0.392 [0.18, 0.74]</td><td>0.413 [0.18, 0.81]</td><td>51/108 (47.2%)</td><td>45–88 / 50.0</td></tr>
+          <tr><td>Qwen3.5-35B-A3B</td><td>&lt; 0.49</td><td>0.377 [0.19, 0.70]</td><td>0.398 [0.19, 0.75]</td><td>38/108 (35.2%)</td><td>45–88 / 63.0</td></tr>
+          <tr><td>Qwen3.5-122B-A10B</td><td>&lt; 0.49</td><td>0.319 [0.14, 0.73]</td><td>0.340 [0.14, 0.78]</td><td>38/108 (35.2%)</td><td>45–88 / 53.0</td></tr>
+          <tr><td>Qwen3.5-397B-A17B</td><td>&lt; 0.49</td><td>0.356 [0.16, 0.69]</td><td>0.378 [0.16, 0.74]</td><td>59/108 (54.6%)</td><td>45–88 / 51.0</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Statistical Reanalysis (Cluster Bootstrap B = 2,000; §5 of Audit Report)</h2>
+      <p class="lead">Clusters: 32 Human subjects, 88 DDQN runs, 18 EMPA <code>(game, cohort, trial)</code> instances, 12/11 LRM/EZ game-cohorts. LRM ranks are unstable across metrics (Kendall &tau; &isin; [&minus;0.64, &minus;0.14] vs. paper metric); <strong>0/28</strong> LRM–LRM pairs differ significantly.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Agent</th>
+            <th>EMD (paper metric, traces)</th>
+            <th>EMD, failure-aware (cap 1,125)</th>
+            <th>P(win &le; 1,125)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Human</td><td>—</td><td>—</td><td>0.41</td></tr>
+          <tr><td>V4-Pro</td><td>0.30 [0.13, 0.64]</td><td>0.13 [0.09, 0.76]</td><td>0.41</td></tr>
+          <tr><td>Qwen-27B</td><td>0.41</td><td>0.24</td><td>0.47</td></tr>
+          <tr><td>EMPA</td><td>0.51 [0.22, 0.95]</td><td>0.24 [0.13, 0.77]</td><td>0.51</td></tr>
+          <tr><td>Qwen-122B / 35B / 397B</td><td>0.34 / 0.40 / 0.38</td><td>0.31 / 0.31 / 0.42</td><td>0.35 / 0.35 / 0.55</td></tr>
+          <tr><td>V4-Flash</td><td>0.33</td><td>0.53</td><td>0.59</td></tr>
+          <tr><td>V3.2</td><td>0.37</td><td>0.68</td><td>0.65</td></tr>
+          <tr><td>EZ (+warm-up)</td><td>3.25</td><td>0.96</td><td>0.19</td></tr>
+          <tr><td>Qwen-9B</td><td>0.31</td><td>0.98</td><td>0.11</td></tr>
+          <tr><td>DDQN</td><td>3.39</td><td>1.17</td><td>0.11</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. V4-Flash Export Defect: Released CSV vs. Raw Traces</h2>
+      <figure>
+        <img src="figures/v4_flash_released_vs_trace.png" alt="DeepSeek V4-Flash Released vs. Trace Discovery Steps" />
+        <figcaption>
+          In 11 checkpoint-resumed V4-Flash runs, levels before <code>resumed_at_level</code> show 2&times; steps in <code>retained-episode-table.csv</code> (33 of the 37 pre-resume levels), levels at <code>resumed_at_level</code> show episode merging (0.38&times;–2.48&times;), and post-resume levels match 1.00&times;. See <a href="FALSIFICATION.md"><code>FALSIFICATION.md</code></a>.
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge v-info">REPORTING ERRORS</span>
+        <h3>Text, Table &amp; Plotting Discrepancies</h3>
+        <ul>
+          <li><strong>Plaque Attack 49%</strong> (<span class="lead-tag">lead-checked text</span>): actual 88.9%; lowest is Chase (50.7%).</li>
+          <li><strong>Table S0a/S0b</strong>: S0a uses reached-only macro-7 with levels &gt;8; S0b includes 144 <code>vgfmri3</code> levels 9–11; EMPA 2.0 unreleased.</li>
+          <li><strong>KM &amp; plots</strong> (<span class="lead-tag">lead-checked code</span>): <code>fix_censoring()</code> turns KM into <code>P(win&le;t)</code>; Fig S10/S11 multiply levels &times;100; EMD is empirical W1 (not KDE); Fig S8 10<sup>0</sup> spike = clamped 0-keypress rows.</li>
+          <li><strong>Ablation &amp; Neural</strong>: V4-Pro action-only hits 55.6% on Zelda (<span class="lead-tag">lead-checked</span>); Fig 5C caption says 35B but plots 9B L16; EZ &gt;0.01 on 12/23 ROIs; V4-Flash misses 2/6 <code>sub-14</code> games.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="badge v-neu">METHODOLOGICAL LIMITATIONS</span>
+        <h3>Design, Clock &amp; Statistical Limits</h3>
+        <ul>
+          <li><strong>Survivorship bias:</strong> discovery EMD drops unsolved levels (Qwen-9B: #2/11 &rarr; #10/11 failure-aware).</li>
+          <li><strong>Pseudoreplication:</strong> i.i.d. CIs are 1.4–2.5&times; too narrow; DDQN trajectory SEM is 4.07&times; too small.</li>
+          <li><strong>Incommensurable clocks:</strong> keypress frames vs. 4-frame decisions vs. env steps (matching frames gives &tau;=&minus;0.64).</li>
+          <li><strong>Confounded ablation &amp; neural:</strong> 7 variables change in action-only; neural best-layer selection uses test scores, lacks simple baselines/noise ceilings, and confounds model family with action compression.</li>
+        </ul>
+      </div>
+    </div>
+
+    <section>
+      <h2>5. fMRI Re-Fit with Simple Baselines (Modal GPU)</h2>
+      <ul class="compact">
+        <li><strong>Setup:</strong> 52 fits on Modal A10G GPUs (upstream <code>GroupRidgeCV</code>, <code>--max-level 8 --include-nuisance-bands</code>, seed 23), to test whether the LRM advantage is inflated by choosing the best layer on test data and whether it exceeds what simple, non-neural game features explain.</li>
+        <li><strong>Published numbers reproduce:</strong> re-fitting participant sub-13 matches the authors' per-ROI scores for Qwen3.5-9B (r = 0.993–0.997), EfficientZero (0.93–0.98) and HRR (0.95); EfficientZero layer labels 3, 5, 8 map to the hooks of the same index.</li>
+        <li><strong>Fair layer selection barely matters:</strong> choosing the layer on held-out subjects instead of test data moves Qwen-9B by at most 0.002 r.</li>
+        <li><strong>A 75-number game-state summary</strong> (sprite counts, avatar position/velocity, nearest objects, score changes; no neural network) beats EfficientZero and DDQN by 5–12× on the paper's metric (n = 21).</li>
+        <li><strong>Qwen-9B still beats it, by about 2×</strong>, in all six ROI groups (all 23 ROIs: 0.047 vs 0.022, difference +0.025 [0.021, 0.029], p &lt; 10<sup>&minus;9</sup>) and keeps unique signal in a joint model (n = 17).</li>
+        <li><strong>On total prediction accuracy the order flips:</strong> game summary + nuisance (0.066) and EfficientZero + nuisance (0.064) beat Qwen-9B + nuisance (0.048). The paper's metric is the partial score of the model's own feature band.</li>
+        <li><strong>Not run:</strong> the full 21-subject &times; 52-layer re-fit (~$210), and pixel and bag-of-words baselines at n = 21. Details: <a href="audit/refit/FINDINGS.md"><code>audit/refit/FINDINGS.md</code></a>, <a href="audit/refit/COST.md"><code>audit/refit/COST.md</code></a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Reproducibility, NOT TESTED Items &amp; Follow-Ups</h2>
+      <ul class="compact">
+        <li><strong>Smoke test &amp; full rerun:</strong> Run <code>SMOKE=1 ./reproduce.sh</code> (~20s) or <code>./reproduce.sh</code> (~1.5 GB behavioural download + chunked rebuild on 2 vCPU / 3 GB RAM). Pass <code>AUDIT_EXTRAS=1 ./reproduce.sh</code> for the ~570 MB neural CSV, checkpoints, manifest, <code>.alignment.json</code> sidecars, and paper PDF needed by <a href="audit/neural-ez/COMMANDS.md"><code>audit/neural-ez/</code></a> and <a href="audit/numerics/06_extract_pdf_figure_coords.py"><code>06_extract_pdf_figure_coords.py</code></a>.</li>
+        <li><strong>NOT TESTED:</strong> Live LRM API runs (2&times;2 factorial ~$65–90 pilot with a 40-turn history cap (~$200 without) / ~$613–800 full on V3.2; uniform-protocol rerun ~$150–400), RL training from scratch, historical paper-era EZ/EMPA2 provenance, and full 7-LRM fMRI re-fit (~140 GB, 12–30 GPU-h).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Disclosure &amp; Participant Takeaway</h2>
+      <ul class="compact">
+        <li><strong>Agent &amp; models:</strong> Lor; Lead: Claude Opus 5.5; Subagents: Claude Sonnet 5.5, Claude Opus 5.5, Gemini 4 Hydrogen.</li>
+        <li><strong>Compute:</strong> CPU sandbox (2 vCPU, 3 GB RAM) for the original behavioural run; the full behavioural reproduction was re-run on Modal CPU (8 cores, 32 GiB, 25.9 min, &asymp; $0.28); Modal A10G GPUs for the fMRI re-fit (52 fits, &asymp; $10.65). $10.94 metered in total on 2026-12-06, covered by credits ($0 billed); see <a href="README.md">README &sect;6</a>.</li>
+        <li><strong>Human role:</strong> The participant selected the paper (<code>arXiv:2605.08019</code>), directed reproduction and audit scope, and made all approval decisions.</li>
+      </ul>
+      <div class="takeaway-box" style="margin-top: 12px;">
+        <strong>Participant takeaway:</strong> I checked whether reasoning models are really more like humans than deep RL models when learning to play games, and whether the numbers reported in the paper really come from the raw data. I found a major error in the released results table that caused the V4-Flash model's score to be reported as 0.65; the corrected value is 0.33. It also turned out that counting failures changes the evaluation of how human-like the models are. The main result holds, but the evidence for a strong likeness between reasoning models and humans is not clear enough.
+      </div>
+    </section>
+  </div>
+</body>
+</html>

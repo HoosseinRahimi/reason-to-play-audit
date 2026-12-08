@@ -1,0 +1,169 @@
+band,label,model,rule,group,n_subjects,mean_r,ci95_lo,ci95_hi
+main,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Early Visual,21,0.099908,0.08661,0.113055
+main,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Visual,21,0.06693,0.057875,0.076843
+main,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Parietal,21,0.041896,0.034828,0.04843
+main,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Motor,21,0.032592,0.026281,0.039029
+main,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Frontal,21,0.024593,0.0199,0.029506
+main,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Striatal,21,0.022148,0.015327,0.029238
+main,Qwen-9B (best-on-test),qwen35_9b,best_on_test,All 23 ROIs,21,0.047808,0.041961,0.053581
+main,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Early Visual,21,0.105541,0.093692,0.117134
+main,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Visual,21,0.072992,0.064154,0.082497
+main,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Parietal,21,0.050521,0.043935,0.056617
+main,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Motor,21,0.037694,0.03173,0.043897
+main,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Frontal,21,0.031184,0.02655,0.036094
+main,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Striatal,21,0.02753,0.021253,0.034099
+main,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,All 23 ROIs,21,0.054149,0.048495,0.059794
+main,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Early Visual,21,0.099908,0.08661,0.113055
+main,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Visual,21,0.066299,0.057231,0.07635
+main,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Parietal,21,0.040774,0.033782,0.047205
+main,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Motor,21,0.032592,0.026281,0.039029
+main,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Frontal,21,0.023013,0.018346,0.02792
+main,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Striatal,21,0.022148,0.015327,0.029238
+main,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,All 23 ROIs,21,0.047132,0.041267,0.052904
+main,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Early Visual,21,0.101061,0.088617,0.113042
+main,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Visual,21,0.067455,0.058172,0.07745
+main,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Parietal,21,0.043284,0.036597,0.049687
+main,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Motor,21,0.031874,0.025518,0.038412
+main,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Frontal,21,0.026125,0.02116,0.031233
+main,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Striatal,21,0.022591,0.01618,0.029309
+main,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,All 23 ROIs,21,0.048561,0.042536,0.054613
+main,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Early Visual,21,0.094714,0.082154,0.106874
+main,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Visual,21,0.065711,0.056263,0.076245
+main,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Parietal,21,0.040536,0.033226,0.047268
+main,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Motor,21,0.030485,0.02403,0.037053
+main,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Frontal,21,0.024153,0.019407,0.029143
+main,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Striatal,21,0.019651,0.013618,0.025952
+main,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,All 23 ROIs,21,0.04595,0.03992,0.052072
+main,Qwen-9B (median layer),qwen35_9b,median_layer,Early Visual,21,0.081643,0.070915,0.092271
+main,Qwen-9B (median layer),qwen35_9b,median_layer,Visual,21,0.054659,0.046259,0.064198
+main,Qwen-9B (median layer),qwen35_9b,median_layer,Parietal,21,0.032784,0.02698,0.038428
+main,Qwen-9B (median layer),qwen35_9b,median_layer,Motor,21,0.02546,0.019552,0.0314
+main,Qwen-9B (median layer),qwen35_9b,median_layer,Frontal,21,0.020461,0.016308,0.024829
+main,Qwen-9B (median layer),qwen35_9b,median_layer,Striatal,21,0.016407,0.01176,0.021265
+main,Qwen-9B (median layer),qwen35_9b,median_layer,All 23 ROIs,21,0.038536,0.033345,0.043911
+main,Base: GameSummary,base_gamestate_summary,single,Early Visual,21,0.066494,0.055459,0.07676
+main,Base: GameSummary,base_gamestate_summary,single,Visual,21,0.024089,0.019852,0.028368
+main,Base: GameSummary,base_gamestate_summary,single,Parietal,21,0.020236,0.015849,0.024924
+main,Base: GameSummary,base_gamestate_summary,single,Motor,21,0.012785,0.009548,0.016114
+main,Base: GameSummary,base_gamestate_summary,single,Frontal,21,0.008166,0.005222,0.011152
+main,Base: GameSummary,base_gamestate_summary,single,Striatal,21,0.009715,0.006977,0.012604
+main,Base: GameSummary,base_gamestate_summary,single,All 23 ROIs,21,0.022272,0.018478,0.025877
+main,EZ (best-on-test),ez,best_on_test,Early Visual,21,0.01275,0.009176,0.016587
+main,EZ (best-on-test),ez,best_on_test,Visual,21,0.004121,0.002295,0.005895
+main,EZ (best-on-test),ez,best_on_test,Parietal,21,0.003907,0.001601,0.006299
+main,EZ (best-on-test),ez,best_on_test,Motor,21,0.003883,0.001812,0.005893
+main,EZ (best-on-test),ez,best_on_test,Frontal,21,0.002689,0.001638,0.003825
+main,EZ (best-on-test),ez,best_on_test,Striatal,21,0.002314,0.000517,0.004165
+main,EZ (best-on-test),ez,best_on_test,All 23 ROIs,21,0.004699,0.00336,0.00608
+main,EZ (nested LOSO),ez,nested_loso,Early Visual,21,0.012322,0.00899,0.015901
+main,EZ (nested LOSO),ez,nested_loso,Visual,21,0.001991,0.000408,0.003637
+main,EZ (nested LOSO),ez,nested_loso,Parietal,21,0.002595,0.000177,0.005031
+main,EZ (nested LOSO),ez,nested_loso,Motor,21,0.002512,0.000366,0.004573
+main,EZ (nested LOSO),ez,nested_loso,Frontal,21,0.001299,0.000523,0.002078
+main,EZ (nested LOSO),ez,nested_loso,Striatal,21,0.001652,-9e-05,0.003483
+main,EZ (nested LOSO),ez,nested_loso,All 23 ROIs,21,0.003354,0.002083,0.004654
+main,DDQN (best-on-test),ddqn,best_on_test,Early Visual,21,0.008822,0.004468,0.013046
+main,DDQN (best-on-test),ddqn,best_on_test,Visual,21,0.003001,0.001116,0.004982
+main,DDQN (best-on-test),ddqn,best_on_test,Parietal,21,0.003174,0.001352,0.005035
+main,DDQN (best-on-test),ddqn,best_on_test,Motor,21,0.001465,0.000164,0.002808
+main,DDQN (best-on-test),ddqn,best_on_test,Frontal,21,0.001491,-0.000245,0.003273
+main,DDQN (best-on-test),ddqn,best_on_test,Striatal,21,0.001186,-7.2e-05,0.002444
+main,DDQN (best-on-test),ddqn,best_on_test,All 23 ROIs,21,0.003037,0.001999,0.004121
+main,DDQN (nested LOSO),ddqn,nested_loso,Early Visual,21,0.008822,0.004468,0.013046
+main,DDQN (nested LOSO),ddqn,nested_loso,Visual,21,0.002294,0.0006,0.003966
+main,DDQN (nested LOSO),ddqn,nested_loso,Parietal,21,0.003174,0.001352,0.005035
+main,DDQN (nested LOSO),ddqn,nested_loso,Motor,21,-0.000325,-0.001432,0.000827
+main,DDQN (nested LOSO),ddqn,nested_loso,Frontal,21,0.000862,-0.000815,0.002657
+main,DDQN (nested LOSO),ddqn,nested_loso,Striatal,21,0.001186,-7.2e-05,0.002444
+main,DDQN (nested LOSO),ddqn,nested_loso,All 23 ROIs,21,0.002435,0.001501,0.003406
+main,HRR,hrr,single,Early Visual,21,0.008515,0.005639,0.011575
+main,HRR,hrr,single,Visual,21,0.005506,0.003783,0.007484
+main,HRR,hrr,single,Parietal,21,0.002802,0.00091,0.004769
+main,HRR,hrr,single,Motor,21,0.001313,0.000251,0.00239
+main,HRR,hrr,single,Frontal,21,0.00248,0.001561,0.003463
+main,HRR,hrr,single,Striatal,21,0.001914,0.000371,0.00363
+main,HRR,hrr,single,All 23 ROIs,21,0.003729,0.002755,0.004764
+full,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Early Visual,21,0.111281,0.096957,0.12541
+full,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Visual,21,0.066638,0.057642,0.07683
+full,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Parietal,21,0.042905,0.036622,0.048573
+full,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Motor,21,0.032344,0.026591,0.038373
+full,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Frontal,21,0.023586,0.019028,0.028447
+full,Qwen-9B (best-on-test),qwen35_9b,best_on_test,Striatal,21,0.022306,0.015101,0.029964
+full,Qwen-9B (best-on-test),qwen35_9b,best_on_test,All 23 ROIs,21,0.049155,0.043267,0.054887
+full,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Early Visual,21,0.115887,0.102204,0.129426
+full,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Visual,21,0.072304,0.063052,0.082666
+full,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Parietal,21,0.050659,0.044563,0.05634
+full,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Motor,21,0.036982,0.031289,0.042913
+full,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Frontal,21,0.029415,0.024847,0.034254
+full,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,Striatal,21,0.027483,0.020743,0.034695
+full,Qwen-9B (per-subj best),qwen35_9b,per_subj_best,All 23 ROIs,21,0.05486,0.048918,0.060739
+full,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Early Visual,21,0.111026,0.096544,0.125284
+full,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Visual,21,0.065636,0.056512,0.076133
+full,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Parietal,21,0.041341,0.03528,0.046845
+full,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Motor,21,0.032264,0.026489,0.038328
+full,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Frontal,21,0.023085,0.018573,0.027964
+full,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,Striatal,21,0.021579,0.014363,0.029273
+full,Qwen-9B (nested LOSO),qwen35_9b,nested_loso,All 23 ROIs,21,0.048446,0.042475,0.05428
+full,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Early Visual,21,0.110923,0.096639,0.125223
+full,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Visual,21,0.068288,0.058531,0.079002
+full,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Parietal,21,0.04389,0.037359,0.049964
+full,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Motor,21,0.031778,0.025528,0.038204
+full,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Frontal,21,0.024621,0.019521,0.029896
+full,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,Striatal,21,0.023221,0.016306,0.030448
+full,Qwen-9B (nested LOPO),qwen35_9b,nested_lopo,All 23 ROIs,21,0.049845,0.043478,0.056078
+full,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Early Visual,21,0.107228,0.09335,0.12075
+full,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Visual,21,0.065397,0.056177,0.075861
+full,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Parietal,21,0.041843,0.035319,0.04773
+full,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Motor,21,0.030197,0.023838,0.036476
+full,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Frontal,21,0.023134,0.018712,0.027822
+full,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,Striatal,21,0.01999,0.013473,0.026697
+full,Qwen-9B (L16 fixed),qwen35_9b,fixed_mid,All 23 ROIs,21,0.047499,0.041422,0.053465
+full,Qwen-9B (median layer),qwen35_9b,median_layer,Early Visual,21,0.096217,0.083987,0.108664
+full,Qwen-9B (median layer),qwen35_9b,median_layer,Visual,21,0.056675,0.048123,0.066612
+full,Qwen-9B (median layer),qwen35_9b,median_layer,Parietal,21,0.036617,0.031325,0.041582
+full,Qwen-9B (median layer),qwen35_9b,median_layer,Motor,21,0.026972,0.02171,0.032171
+full,Qwen-9B (median layer),qwen35_9b,median_layer,Frontal,21,0.020261,0.016135,0.024522
+full,Qwen-9B (median layer),qwen35_9b,median_layer,Striatal,21,0.018316,0.012522,0.02434
+full,Qwen-9B (median layer),qwen35_9b,median_layer,All 23 ROIs,21,0.041927,0.036643,0.047239
+full,Base: GameSummary,base_gamestate_summary,single,Early Visual,21,0.156617,0.141302,0.173383
+full,Base: GameSummary,base_gamestate_summary,single,Visual,21,0.071217,0.062382,0.080264
+full,Base: GameSummary,base_gamestate_summary,single,Parietal,21,0.063092,0.054539,0.072216
+full,Base: GameSummary,base_gamestate_summary,single,Motor,21,0.054477,0.045144,0.064232
+full,Base: GameSummary,base_gamestate_summary,single,Frontal,21,0.030065,0.023121,0.037467
+full,Base: GameSummary,base_gamestate_summary,single,Striatal,21,0.040136,0.028915,0.052594
+full,Base: GameSummary,base_gamestate_summary,single,All 23 ROIs,21,0.066383,0.058762,0.074342
+full,EZ (best-on-test),ez,best_on_test,Early Visual,21,0.155981,0.142142,0.17172
+full,EZ (best-on-test),ez,best_on_test,Visual,21,0.071901,0.063756,0.080491
+full,EZ (best-on-test),ez,best_on_test,Parietal,21,0.062039,0.053503,0.071146
+full,EZ (best-on-test),ez,best_on_test,Motor,21,0.053289,0.044833,0.062417
+full,EZ (best-on-test),ez,best_on_test,Frontal,21,0.030371,0.024084,0.037272
+full,EZ (best-on-test),ez,best_on_test,Striatal,21,0.037964,0.027006,0.0502
+full,EZ (best-on-test),ez,best_on_test,All 23 ROIs,21,0.065937,0.059034,0.073349
+full,EZ (nested LOSO),ez,nested_loso,Early Visual,21,0.151318,0.138658,0.165788
+full,EZ (nested LOSO),ez,nested_loso,Visual,21,0.069864,0.062041,0.078028
+full,EZ (nested LOSO),ez,nested_loso,Parietal,21,0.059644,0.051485,0.068106
+full,EZ (nested LOSO),ez,nested_loso,Motor,21,0.052269,0.043846,0.061418
+full,EZ (nested LOSO),ez,nested_loso,Frontal,21,0.029797,0.023577,0.036567
+full,EZ (nested LOSO),ez,nested_loso,Striatal,21,0.035685,0.025222,0.047549
+full,EZ (nested LOSO),ez,nested_loso,All 23 ROIs,21,0.063969,0.057448,0.070889
+full,DDQN (best-on-test),ddqn,best_on_test,Early Visual,21,0.155895,0.142266,0.170962
+full,DDQN (best-on-test),ddqn,best_on_test,Visual,21,0.069904,0.061634,0.078458
+full,DDQN (best-on-test),ddqn,best_on_test,Parietal,21,0.060544,0.051861,0.069665
+full,DDQN (best-on-test),ddqn,best_on_test,Motor,21,0.051295,0.042845,0.060543
+full,DDQN (best-on-test),ddqn,best_on_test,Frontal,21,0.028724,0.022607,0.035561
+full,DDQN (best-on-test),ddqn,best_on_test,Striatal,21,0.037104,0.026078,0.049488
+full,DDQN (best-on-test),ddqn,best_on_test,All 23 ROIs,21,0.064452,0.057746,0.071789
+full,DDQN (nested LOSO),ddqn,nested_loso,Early Visual,21,0.155895,0.142266,0.170962
+full,DDQN (nested LOSO),ddqn,nested_loso,Visual,21,0.068541,0.059741,0.077811
+full,DDQN (nested LOSO),ddqn,nested_loso,Parietal,21,0.059762,0.051058,0.068942
+full,DDQN (nested LOSO),ddqn,nested_loso,Motor,21,0.050876,0.042489,0.059824
+full,DDQN (nested LOSO),ddqn,nested_loso,Frontal,21,0.02849,0.022305,0.03539
+full,DDQN (nested LOSO),ddqn,nested_loso,Striatal,21,0.037104,0.026078,0.049488
+full,DDQN (nested LOSO),ddqn,nested_loso,All 23 ROIs,21,0.063896,0.056928,0.071376
+full,HRR,hrr,single,Early Visual,21,0.160296,0.145699,0.176017
+full,HRR,hrr,single,Visual,21,0.068011,0.059205,0.077155
+full,HRR,hrr,single,Parietal,21,0.062002,0.052894,0.071263
+full,HRR,hrr,single,Motor,21,0.049818,0.041277,0.058655
+full,HRR,hrr,single,Frontal,21,0.028081,0.021611,0.035094
+full,HRR,hrr,single,Striatal,21,0.035232,0.025143,0.0467
+full,HRR,hrr,single,All 23 ROIs,21,0.064308,0.057268,0.071635

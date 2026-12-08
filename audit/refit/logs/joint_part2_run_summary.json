@@ -1,0 +1,100 @@
+[
+  {
+    "subject": "sub-22",
+    "download_seconds": 9.55,
+    "total_seconds": 636.11,
+    "n_valid_volumes": 1401,
+    "wb_means": {
+      "full": 0.017152639105916023,
+      "qwen": 0.014957335777580738,
+      "gamestate": 0.005763045512139797,
+      "no_qwen": 0.009775279089808464,
+      "no_gamestate": 0.017247360199689865,
+      "nuis_only": 0.008996090851724148
+    }
+  },
+  {
+    "subject": "sub-23",
+    "download_seconds": 6.17,
+    "total_seconds": 451.78,
+    "n_valid_volumes": 1331,
+    "wb_means": {
+      "full": 0.012571291998028755,
+      "qwen": 0.01393355242908001,
+      "gamestate": -0.0008175498805940151,
+      "no_qwen": 0.005759165156632662,
+      "no_gamestate": 0.0143058430403471,
+      "nuis_only": 0.007457935716956854
+    }
+  },
+  {
+    "subject": "sub-24",
+    "download_seconds": 10.64,
+    "total_seconds": 642.75,
+    "n_valid_volumes": 1386,
+    "wb_means": {
+      "full": 0.02215571328997612,
+      "qwen": 0.02096705324947834,
+      "gamestate": 0.008624047972261906,
+      "no_qwen": 0.011799640022218227,
+      "no_gamestate": 0.020783299580216408,
+      "nuis_only": 0.008810240775346756
+    }
+  },
+  {
+    "subject": "sub-25",
+    "download_seconds": 16.71,
+    "total_seconds": 576.71,
+    "n_valid_volumes": 1349,
+    "wb_means": {
+      "full": 0.034877173602581024,
+      "qwen": 0.03685764595866203,
+      "gamestate": 0.01058474276214838,
+      "no_qwen": 0.012890583835542202,
+      "no_gamestate": 0.03433820232748985,
+      "nuis_only": 0.009733609855175018
+    }
+  },
+  {
+    "subject": "sub-26",
+    "download_seconds": 17.19,
+    "total_seconds": 620.64,
+    "n_valid_volumes": 1393,
+    "wb_means": {
+      "full": 0.016515813767910004,
+      "qwen": 0.014311891980469227,
+      "gamestate": 0.0056855883449316025,
+      "no_qwen": 0.008600951172411442,
+      "no_gamestate": 0.015523060224950314,
+      "nuis_only": 0.006726877298206091
+    }
+  },
+  {
+    "subject": "sub-27",
+    "download_seconds": 18.87,
+    "total_seconds": 620.76,
+    "n_valid_volumes": 1397,
+    "wb_means": {
+      "full": 0.021795006468892097,
+      "qwen": 0.023289401084184647,
+      "gamestate": 0.0048627653159201145,
+      "no_qwen": 0.008634083904325962,
+      "no_gamestate": 0.0224116463214159,
+      "nuis_only": 0.008782047778367996
+    }
+  },
+  {
+    "subject": "sub-28",
+    "download_seconds": 17.38,
+    "total_seconds": 617.48,
+    "n_valid_volumes": 1360,
+    "wb_means": {
+      "full": 0.026579057797789574,
+      "qwen": 0.025485964491963387,
+      "gamestate": 0.011518724262714386,
+      "no_qwen": 0.011674122884869576,
+      "no_gamestate": 0.02512749843299389,
+      "nuis_only": 0.008111276663839817
+    }
+  }
+]

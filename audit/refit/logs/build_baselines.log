@@ -1,0 +1,21 @@
+[sub-12] wrote audit/refit/data/baselines/sub-12/simple_baselines.npz (0.61 MB) in 84.6s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-13] already exists, skipping
+[sub-14] wrote audit/refit/data/baselines/sub-14/simple_baselines.npz (0.65 MB) in 77.7s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-15] wrote audit/refit/data/baselines/sub-15/simple_baselines.npz (0.63 MB) in 76.9s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-16] wrote audit/refit/data/baselines/sub-16/simple_baselines.npz (0.64 MB) in 76.6s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-17] wrote audit/refit/data/baselines/sub-17/simple_baselines.npz (0.64 MB) in 77.7s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-18] wrote audit/refit/data/baselines/sub-18/simple_baselines.npz (0.66 MB) in 76.4s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-19] wrote audit/refit/data/baselines/sub-19/simple_baselines.npz (0.66 MB) in 75.2s; zero_rows={'base_nuisance_reward': 1, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-20] wrote audit/refit/data/baselines/sub-20/simple_baselines.npz (0.63 MB) in 77.8s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-21] wrote audit/refit/data/baselines/sub-21/simple_baselines.npz (0.64 MB) in 78.6s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-22] wrote audit/refit/data/baselines/sub-22/simple_baselines.npz (0.67 MB) in 76.1s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-23] wrote audit/refit/data/baselines/sub-23/simple_baselines.npz (0.65 MB) in 77.9s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-24] wrote audit/refit/data/baselines/sub-24/simple_baselines.npz (0.64 MB) in 80.1s; zero_rows={'base_nuisance_reward': 1, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-25] wrote audit/refit/data/baselines/sub-25/simple_baselines.npz (0.64 MB) in 79.0s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-26] wrote audit/refit/data/baselines/sub-26/simple_baselines.npz (0.67 MB) in 77.6s; zero_rows={'base_nuisance_reward': 1, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-27] wrote audit/refit/data/baselines/sub-27/simple_baselines.npz (0.63 MB) in 78.1s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-28] wrote audit/refit/data/baselines/sub-28/simple_baselines.npz (0.64 MB) in 76.9s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-29] wrote audit/refit/data/baselines/sub-29/simple_baselines.npz (0.65 MB) in 77.1s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-30] wrote audit/refit/data/baselines/sub-30/simple_baselines.npz (0.64 MB) in 79.4s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-31] wrote audit/refit/data/baselines/sub-31/simple_baselines.npz (0.64 MB) in 78.7s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}
+[sub-32] wrote audit/refit/data/baselines/sub-32/simple_baselines.npz (0.63 MB) in 78.4s; zero_rows={'base_nuisance_reward': 0, 'base_gamestate_summary': 0, 'base_sprite_grid': 0, 'base_bow_text': 0}

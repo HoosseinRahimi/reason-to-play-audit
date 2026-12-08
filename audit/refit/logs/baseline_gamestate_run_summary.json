@@ -1,0 +1,142 @@
+[
+  {
+    "subject": "sub-12",
+    "download_seconds": 9.78,
+    "total_seconds": 542.01,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-14",
+    "download_seconds": 16.31,
+    "total_seconds": 518.02,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-15",
+    "download_seconds": 9.15,
+    "total_seconds": 497.16,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-16",
+    "download_seconds": 9.16,
+    "total_seconds": 525.19,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-17",
+    "download_seconds": 9.28,
+    "total_seconds": 562.8,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-18",
+    "download_seconds": 7.78,
+    "total_seconds": 399.71,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-19",
+    "download_seconds": 16.59,
+    "total_seconds": 397.23,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-20",
+    "download_seconds": 15.96,
+    "total_seconds": 555.07,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-21",
+    "download_seconds": 8.23,
+    "total_seconds": 526.95,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-22",
+    "download_seconds": 16.51,
+    "total_seconds": 525.45,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-23",
+    "download_seconds": 13.96,
+    "total_seconds": 413.26,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-24",
+    "download_seconds": 8.5,
+    "total_seconds": 586.08,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-25",
+    "download_seconds": 7.87,
+    "total_seconds": 528.97,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-26",
+    "download_seconds": 15.27,
+    "total_seconds": 516.53,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-27",
+    "download_seconds": 8.0,
+    "total_seconds": 538.59,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-28",
+    "download_seconds": 8.25,
+    "total_seconds": 544.61,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-29",
+    "download_seconds": 8.03,
+    "total_seconds": 519.24,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-30",
+    "download_seconds": 14.68,
+    "total_seconds": 523.43,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-31",
+    "download_seconds": 8.07,
+    "total_seconds": 530.91,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-32",
+    "download_seconds": 14.98,
+    "total_seconds": 552.41,
+    "n_jobs": 1,
+    "gpu_name": "NVIDIA A10"
+  }
+]

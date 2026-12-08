@@ -1,0 +1,9 @@
+{
+  "returncode": 0,
+  "wall_seconds": 1556.8,
+  "cpus_requested": 8,
+  "memory_gib_requested": 32,
+  "cpu_count_visible": 24,
+  "python": "3.12.16",
+  "started_unix": 1796573732.9125803
+}

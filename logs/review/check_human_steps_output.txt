@@ -1,0 +1,38 @@
+Found 192 elaborate human replay files.
+
+=== 1. RAW HUMAN PLAYS SUMMARY ===
+Total plays across files (incl. run_id=0 and levels>8): 6994
+Non-practice plays (all levels): 6994, 0-step: 334, 0-step wins: 172
+Non-practice plays (levels 0..8, analysis scope): 6652
+0-keypress-step episodes (levels 0..8): 281
+  by outcome: {'win': 139, 'incomplete': 112, 'avatar_died': 26, 'loss': 4}
+  0-step wins (win=True): 139
+  0-step (total / wins) by game_cohort:
+    avoidgeorge_vgfmri4: total=13, wins=0
+    bait_vgfmri3: total=32, wins=21
+    bait_vgfmri4: total=11, wins=0
+    chase_vgfmri3: total=32, wins=13
+    chase_vgfmri4: total=11, wins=0
+    helper_vgfmri3: total=40, wins=30
+    helper_vgfmri4: total=18, wins=10
+    lemmings_vgfmri3: total=24, wins=19
+    lemmings_vgfmri4: total=41, wins=27
+    plaqueattack_vgfmri3: total=13, wins=4
+    zelda_vgfmri3: total=35, wins=15
+    zelda_vgfmri4: total=11, wins=0
+  0-step wins frame count: min=47, median=152, max=515
+  0-step non-wins frame count: min=1, median=28, max=600
+  0-step plays with non-WAIT action_log: 129/281 (wins: 85/139)
+  0-step plays with nonzero keystate:    129/281 (wins: 85/139)
+  0-step subjects (32): {'sub-01': 134, 'sub-02': 12, 'sub-03': 2, 'sub-04': 7, 'sub-05': 2, 'sub-06': 3, 'sub-07': 3, 'sub-08': 3, 'sub-09': 2, 'sub-10': 2, 'sub-11': 6, 'sub-12': 6, 'sub-13': 4, 'sub-14': 4, 'sub-15': 10, 'sub-16': 2, 'sub-17': 4, 'sub-18': 2, 'sub-19': 2, 'sub-20': 9, 'sub-21': 8, 'sub-22': 1, 'sub-23': 13, 'sub-24': 3, 'sub-25': 9, 'sub-26': 1, 'sub-27': 2, 'sub-28': 3, 'sub-29': 7, 'sub-30': 8, 'sub-31': 5, 'sub-32': 2}
+
+=== 2. COMPARISON WITH RELEASED CSV (levels 0..8) ===
+Released human rows (lvl 0..8): 1713 (plus 144 lvl > 8 rows)
+Released human episodes (lvl 0..8): 6652 (raw=6652)
+Released min episode step (lvl 0..8): 1
+Released episodes with steps == 0: 0
+Released episodes with steps == 1: 328 (wins: 149)
+Cell key match: raw=1713, rel=1713, sym_diff=0
+For raw 0-step episodes (n=281), released CSV step counts: {1: 281}
+For raw 0-step WIN episodes (n=139), released CSV step counts: {1: 139}
+Episodes with raw > 0 where released != raw: 0

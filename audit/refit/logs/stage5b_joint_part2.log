@@ -1,0 +1,142 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-mz2sA8ZODmFgdWSpwWbqK5
+✓ Created objects.
+├── ✓ Uploaded 
+│   audit/refit/scripts/modal_refit.py
+├── ✓ Created Function fit_subject.
+└── ✓ Created Function fit_joint_subject.
+
+[1AFetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 10 files:  10%|█         | 1/10 [00:00<00:01,  7.02it/s]
+[1AFetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 10 files:  10%|█         | 1/10 [00:00<00:01,  6.10it/s]
+[1AFetching 10 files:  50%|█████     | 5/10 [00:00<00:00,  9.86it/s]
+[1AFetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]
+[1AFetching 10 files:  50%|█████     | 5/10 [00:00<00:00, 13.05it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 10 files:  10%|█         | 1/10 [00:00<00:01,  7.34it/s]
+[1AFetching 10 files:  70%|███████   | 7/10 [00:00<00:00, 12.35it/s]
+[1AFetching 10 files:  50%|█████     | 5/10 [00:00<00:00, 16.10it/s]
+[1AFetching 10 files:  80%|████████  | 8/10 [00:00<00:00, 18.10it/s]
+[1AFetching 10 files:  90%|█████████ | 9/10 [00:02<00:00,  2.59it/s]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:03<00:00,  2.36it/s]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:03<00:00,  2.77it/s]
+
+[1AFetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]
+[1AFetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]
+[1AFetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 10 files:  10%|█         | 1/10 [00:00<00:02,  4.12it/s]
+[1AFetching 10 files:  10%|█         | 1/10 [00:00<00:02,  3.87it/s]
+[1AFetching 10 files:  90%|█████████ | 9/10 [00:06<00:01,  1.13s/it]
+[1AFetching 10 files:  10%|█         | 1/10 [00:00<00:01,  4.56it/s]
+[1AFetching 10 files:  20%|██        | 2/10 [00:00<00:01,  5.69it/s]
+[1AFetching 10 files:  30%|███       | 3/10 [00:00<00:00,  9.33it/s]
+[1AFetching 10 files:  30%|███       | 3/10 [00:00<00:01,  6.96it/s]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:06<00:00,  1.06it/s]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:06<00:00,  1.45it/s]
+
+[1AFetching 10 files:  40%|████      | 4/10 [00:00<00:00,  7.82it/s]
+[1AFetching 10 files:  40%|████      | 4/10 [00:00<00:00,  7.47it/s]
+[1AFetching 10 files:  50%|█████     | 5/10 [00:01<00:01,  4.51it/s]
+[1AFetching 10 files:  50%|█████     | 5/10 [00:01<00:01,  4.51it/s]
+[1AFetching 10 files:  50%|█████     | 5/10 [00:01<00:01,  4.14it/s]
+[1AFetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]
+[1AFetching 10 files:  70%|███████   | 7/10 [00:01<00:00,  5.88it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 10 files:  10%|█         | 1/10 [00:00<00:02,  4.09it/s]
+[1AFetching 10 files:  70%|███████   | 7/10 [00:01<00:00,  4.92it/s]
+[1AFetching 10 files:  70%|███████   | 7/10 [00:01<00:00,  4.91it/s]
+[1AFetching 10 files:  20%|██        | 2/10 [00:00<00:01,  5.73it/s]
+[1AFetching 10 files:  40%|████      | 4/10 [00:00<00:00,  7.70it/s]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:07<00:00,  1.17s/it]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:07<00:00,  1.29it/s]
+
+[1AFetching 10 files:  50%|█████     | 5/10 [00:01<00:01,  4.42it/s]
+[1AFetching 10 files:  70%|███████   | 7/10 [00:01<00:00,  5.62it/s]
+[1AFetching 10 files:  90%|█████████ | 9/10 [00:05<00:00,  1.11it/s]
+[1AFetching 10 files:  90%|█████████ | 9/10 [00:07<00:01,  1.32s/it]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:08<00:00,  1.19s/it]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:08<00:00,  1.24it/s]
+
+[1AFetching 10 files:  90%|█████████ | 9/10 [00:08<00:01,  1.45s/it]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:08<00:00,  1.21s/it]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:08<00:00,  1.15it/s]
+
+[1AFetching 10 files:  90%|█████████ | 9/10 [00:08<00:01,  1.65s/it]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:09<00:00,  1.33s/it]
+[1AFetching 10 files: 100%|██████████| 10/10 [00:09<00:00,  1.10it/s]
+
+[1AFetching 10 files: 100%|██████████| 10/10 [00:09<00:00,  1.76s/it]Fetching 10 files: 100%|██████████| 10/10 [00:09<00:00,  1.00it/s]
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 913 < 1252). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:393: UserWarning: torch.linalg.svd: During SVD computation with the selected cusolver driver, batches 0 failed to converge. A more accurate method will be used to compute the SVD as a fallback. Check doc at https://pytorch.org/docs/stable/generated/torch.linalg.svd.html (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/linalg/BatchLinearAlgebraLib.cpp:691.)
+  U, eigenvalues, Vt = backend.svd(Xtrain, full_matrices=False)
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 926 < 1264). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 907 < 1248). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 909 < 1248). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 925 < 1264). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 903 < 1244). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:393: UserWarning: torch.linalg.svd: During SVD computation with the selected cusolver driver, batches 0 failed to converge. A more accurate method will be used to compute the SVD as a fallback. Check doc at https://pytorch.org/docs/stable/generated/torch.linalg.svd.html (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/linalg/BatchLinearAlgebraLib.cpp:691.)
+  U, eigenvalues, Vt = backend.svd(Xtrain, full_matrices=False)
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 932 < 1272). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:393: UserWarning: torch.linalg.svd: During SVD computation with the selected cusolver driver, batches 0 failed to converge. A more accurate method will be used to compute the SVD as a fallback. Check doc at https://pytorch.org/docs/stable/generated/torch.linalg.svd.html (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/linalg/BatchLinearAlgebraLib.cpp:691.)
+  U, eigenvalues, Vt = backend.svd(Xtrain, full_matrices=False)
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:393: UserWarning: torch.linalg.svd: During SVD computation with the selected cusolver driver, batches 0 failed to converge. A more accurate method will be used to compute the SVD as a fallback. Check doc at https://pytorch.org/docs/stable/generated/torch.linalg.svd.html (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/linalg/BatchLinearAlgebraLib.cpp:691.)
+  U, eigenvalues, Vt = backend.svd(Xtrain, full_matrices=False)
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:393: UserWarning: torch.linalg.svd: During SVD computation with the selected cusolver driver, batches 0 failed to converge. A more accurate method will be used to compute the SVD as a fallback. Check doc at https://pytorch.org/docs/stable/generated/torch.linalg.svd.html (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/linalg/BatchLinearAlgebraLib.cpp:691.)
+  U, eigenvalues, Vt = backend.svd(Xtrain, full_matrices=False)
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:393: UserWarning: torch.linalg.svd: During SVD computation with the selected cusolver driver, batches 0 failed to converge. A more accurate method will be used to compute the SVD as a fallback. Check doc at https://pytorch.org/docs/stable/generated/torch.linalg.svd.html (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/linalg/BatchLinearAlgebraLib.cpp:691.)
+  U, eigenvalues, Vt = backend.svd(Xtrain, full_matrices=False)
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:393: UserWarning: torch.linalg.svd: During SVD computation with the selected cusolver driver, batches 0 failed to converge. A more accurate method will be used to compute the SVD as a fallback. Check doc at https://pytorch.org/docs/stable/generated/torch.linalg.svd.html (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/linalg/BatchLinearAlgebraLib.cpp:691.)
+  U, eigenvalues, Vt = backend.svd(Xtrain, full_matrices=False)
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 876 < 1220). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 884 < 1224). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 934 < 1272). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 924 < 1264). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 907 < 1248). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 929 < 1268). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 930 < 1268). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 873 < 1216). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 905 < 1244). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 937 < 1276). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 910 < 1252). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 942 < 1280). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 932 < 1272). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+/usr/local/lib/python3.12/site-packages/himalaya/ridge/_random_search.py:140: UserWarning: Solving banded ridge is slower than solving multiple-kernel ridge when n_samples < n_features (here 936 < 1276). Using linear kernels in himalaya.kernel_ridge.MultipleKernelRidgeCV or himalaya.kernel_ridge.solve_multiple_kernel_ridge_random_search would be faster. Use warn=False to silence this warning.
+  warnings.warn(
+[sub-23] JOINT done in 451.8s (dl=6.2s): full=0.01257, qwen=0.01393, gamestate=-0.00082
+[sub-25] JOINT done in 576.7s (dl=16.7s): full=0.03488, qwen=0.03686, gamestate=0.01058
+[sub-28] JOINT done in 617.5s (dl=17.4s): full=0.02658, qwen=0.02549, gamestate=0.01152
+[sub-26] JOINT done in 620.6s (dl=17.2s): full=0.01652, qwen=0.01431, gamestate=0.00569
+[sub-27] JOINT done in 620.8s (dl=18.9s): full=0.02180, qwen=0.02329, gamestate=0.00486
+[sub-22] JOINT done in 636.1s (dl=9.5s): full=0.01715, qwen=0.01496, gamestate=0.00576
+[sub-24] JOINT done in 642.7s (dl=10.6s): full=0.02216, qwen=0.02097, gamestate=0.00862
+Wrote audit/refit/results/joint_part2_roi.csv (6426 rows)
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-mz2sA8ZODmFgdWSpwWbqK5

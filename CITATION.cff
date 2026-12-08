@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this audit, please cite it together with the original paper and dataset."
+title: "Reproduction and audit of 'Reason to Play' (arXiv 2605.08019)"
+type: software
+authors:
+  - family-names: "Rahimi"
+    given-names: "Hossein"
+date-released: "2026-12"
+license: MIT
+repository-code: "https://github.com/HoosseinRahimi/reason-to-play-audit"
+references:
+  - type: article
+    title: "Reason to Play"
+    notes: "Original paper audited here (arXiv 2605.08019); see arxiv.org/abs/2605.08019 for the author list."
+    url: "https://arxiv.org/abs/2605.08019"
+    identifiers:
+      - type: other
+        value: "arXiv:2605.08019"
+  - type: dataset
+    title: "reason-to-play (released gameplay traces and results; revision 0c674c3)"
+    url: "https://huggingface.co/datasets/csbotos/reason-to-play"
+    license: MIT
+  - type: software
+    title: "reason-to-play-src (original analysis code; commit d94b686)"
+    url: "https://github.com/botcs/reason-to-play-src"
+    license: MIT

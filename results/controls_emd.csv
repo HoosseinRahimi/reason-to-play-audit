@@ -1,0 +1,8 @@
+,DDQN,EfficientZero,EMPA,DeepSeek-V3.2,DeepSeek V4-Pro,DeepSeek V4-Flash,Qwen3.5-9B,Qwen3.5-27B,Qwen3.5-35B,Qwen3.5-122B,Qwen3.5-397B
+A released table (as shipped),3.065,3.223,0.487,0.349,0.281,0.647,0.286,0.392,0.377,0.319,0.356
+"B released, Flash zelda-v3 duplicate instance 93n9qn3u dropped",3.065,3.223,0.487,0.349,0.281,0.695,0.286,0.392,0.377,0.319,0.356
+"C released, Flash replaced by rebuilt Flash",3.065,3.223,0.487,0.349,0.281,0.309,0.286,0.392,0.377,0.319,0.356
+"D rebuilt, humans from released table",3.368,3.223,0.487,0.349,0.281,0.309,0.286,0.392,0.377,0.319,0.356
+"E rebuilt, DDQN from released (sampled) table",3.087,3.245,0.508,0.371,0.302,0.331,0.308,0.413,0.398,0.34,0.378
+F rebuilt LRM/EZ/EMPA + released humans + released DDQN,3.065,3.223,0.487,0.349,0.281,0.309,0.286,0.392,0.377,0.319,0.356
+"G rebuilt (as built, EZ with warmup)",3.39,3.245,0.508,0.371,0.302,0.331,0.308,0.413,0.398,0.34,0.378

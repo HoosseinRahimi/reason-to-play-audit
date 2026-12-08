@@ -1,0 +1,30 @@
+[
+  {
+    "subject": "sub-13",
+    "download_seconds": 15.55,
+    "total_seconds": 2215.21,
+    "n_jobs": 4,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-13",
+    "download_seconds": 15.34,
+    "total_seconds": 1960.34,
+    "n_jobs": 4,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-13",
+    "download_seconds": 14.46,
+    "total_seconds": 1954.5,
+    "n_jobs": 4,
+    "gpu_name": "NVIDIA A10"
+  },
+  {
+    "subject": "sub-13",
+    "download_seconds": 11.72,
+    "total_seconds": 1524.55,
+    "n_jobs": 3,
+    "gpu_name": "NVIDIA A10G"
+  }
+]
