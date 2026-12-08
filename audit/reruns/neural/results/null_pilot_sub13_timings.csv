@@ -1,0 +1,3 @@
+subject,variant,wall_seconds,n_volumes,n_valid_volumes,wb_mean_r_main,wb_mean_r_button,wb_mean_r_time,wb_mean_r_identity,wb_mean_r_full
+sub-13,allrows,493.75,1470,1470,0.0,0.016541,0.041649,0.000258,0.054496
+sub-13,qwenmask,451.0,1470,1378,0.0,0.005425,0.018689,0.000419,0.018273

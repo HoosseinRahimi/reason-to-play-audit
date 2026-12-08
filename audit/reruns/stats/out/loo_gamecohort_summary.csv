@@ -1,0 +1,13 @@
+dropped,EMD_PC|lrm_order_same,EMD_PC|order11_same,EMD_PC|ref_order_same,EMD_PC|top_lrm,EMD_PC|best_lrm_overall_vs_refs,EMD_PC|n_lrm_closer_DDQN,EMD_PC|n_lrm_closer_EZ+warmup,EMD_PC|n_lrm_closer_EMPA,EMD_PC|n_pairs_reversed_of_55,EMD_cap_1125|lrm_order_same,EMD_cap_1125|order11_same,EMD_cap_1125|ref_order_same,EMD_cap_1125|top_lrm,EMD_cap_1125|best_lrm_overall_vs_refs,EMD_cap_1125|n_lrm_closer_DDQN,EMD_cap_1125|n_lrm_closer_EZ+warmup,EMD_cap_1125|n_lrm_closer_EMPA,EMD_cap_1125|n_pairs_reversed_of_55
+avoidgeorge|vgfmri4,True,True,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,8,0,True,True,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,7,2,0
+bait|vgfmri3,False,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,8,3,True,True,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,7,2,0
+bait|vgfmri4,False,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,8,4,True,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,7,4,2
+chase|vgfmri3,False,False,False,Qwen3.5-9B,Qwen3.5-9B,8,8,8,9,True,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,1,2
+chase|vgfmri4,False,False,False,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,8,5,False,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,2,3
+helper|vgfmri3,False,False,True,Qwen3.5-122B,Qwen3.5-122B,8,8,8,5,True,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,7,3,1
+helper|vgfmri4,True,True,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,8,0,True,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,4,3
+lemmings|vgfmri3,False,False,True,DeepSeek V4-Flash,DeepSeek V4-Flash,8,8,8,4,False,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,7,2,5
+lemmings|vgfmri4,False,False,True,DeepSeek V4-Flash,DeepSeek V4-Flash,8,8,8,6,True,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,7,4,2
+plaqueattack|vgfmri3,False,False,True,Qwen3.5-122B,Qwen3.5-122B,8,8,8,5,False,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,7,3,6
+zelda|vgfmri3,False,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,8,4,False,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,2,3
+zelda|vgfmri4,False,False,True,DeepSeek V4-Pro,DeepSeek V4-Pro,8,8,8,4,False,False,True,Qwen3.5-27B,Qwen3.5-27B,8,8,1,4

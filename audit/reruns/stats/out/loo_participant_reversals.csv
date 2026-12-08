@@ -1,0 +1,3 @@
+dropped,metric,pair_full_order,agent_a,agent_b,value_a,value_b,full_value_a,full_value_b,involves_lrm_vs_ref
+sub-01,EMD_PC,Qwen3.5-9B < DeepSeek V4-Flash,DeepSeek V4-Flash,Qwen3.5-9B,0.18328528640701555,0.19163345478844845,0.3306389740990765,0.3077950980412103,False
+sub-02,EMD_cap_1125,Qwen3.5-27B < EMPA,EMPA,Qwen3.5-27B,0.2521961989363002,0.25474379992204416,0.24179785109143642,0.2359113395797176,True

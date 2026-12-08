@@ -1,0 +1,12 @@
+game,cohort,level,resumed_at_level,rel_level_to_resume,category,trace_total_steps,released_total_steps,total_ratio,trace_disc_steps,released_disc_steps,disc_ratio,trace_n_eps,released_n_eps
+avoidgeorge,vgfmri4,1,1.0,0.0,at_resume,135,135,1.0,,,,13,7
+bait,vgfmri3,5,5.0,0.0,at_resume,262,262,1.0,72.0,146.0,2.027778,4,2
+bait,vgfmri4,7,7.0,0.0,at_resume,338,338,1.0,244.0,244.0,1.0,3,2
+chase,vgfmri3,3,3.0,0.0,at_resume,688,688,1.0,317.0,120.0,0.378549,7,4
+chase,vgfmri4,3,3.0,0.0,at_resume,597,597,1.0,113.0,280.0,2.477876,5,3
+helper,vgfmri3,3,3.0,0.0,at_resume,269,269,1.0,80.0,155.0,1.9375,4,2
+helper,vgfmri4,3,3.0,0.0,at_resume,340,340,1.0,87.0,187.0,2.149425,4,2
+lemmings,vgfmri3,2,2.0,0.0,at_resume,261,261,1.0,163.0,163.0,1.0,3,2
+lemmings,vgfmri4,2,2.0,0.0,at_resume,254,254,1.0,185.0,185.0,1.0,3,2
+plaqueattack,vgfmri3,2,2.0,0.0,at_resume,274,274,1.0,170.0,170.0,1.0,3,2
+zelda,vgfmri4,6,6.0,0.0,at_resume,70,70,1.0,43.0,43.0,1.0,3,2

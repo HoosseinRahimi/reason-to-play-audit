@@ -10,7 +10,7 @@ discover game rules much more like humans than deep-RL agents, on the paper's EM
 the released episode table reproduces the paper's reported EMDs. Specific claims do not hold as written:
 the DeepSeek V4-Flash discovery EMD (0.65 in Table S0 / Section 3.1) is **0.331** when rebuilt from the
 released raw traces (64 solved levels from the traces vs 70 in the released table, which also holds a
-duplicated Zelda run; the report attributes the difference to an export defect in the released table),
+duplicated Zelda run; the report attributes the difference to an released-table discrepancy in the released table),
 which moves V4-Flash from 8th/8 to 3rd/8; "V4-Pro is the most human-like LRM" is not robust to
 bootstrap/censoring choices; "holding the evaluation protocol constant" and "dramatic and uniform collapse
 without reasoning" are contradicted by the released run metadata/results; "most LRMs" being closer to humans
@@ -18,9 +18,10 @@ than the symbolic EMPA agent is not supported (0/8 significant after correction)
 statements differ from the released training logs. The fMRI predictive numbers reproduce (a one-subject
 GPU re-fit, sub-13, matches the authors' per-ROI scores; the 21-subject Qwen/EZ/DDQN numbers and the nested layer
 selection are a re-analysis of the authors' released per-layer scores, not a re-fit, and the LRM advantage over RL agents survives nested
-selection), but a simple 75-number game-state summary (which we did re-fit for all 21 subjects) with no neural network already beats the RL agents
-5-12x and Qwen3.5-9B beats that summary by about 2x (21 subjects); on total prediction accuracy the summary
-and EfficientZero beat Qwen3.5-9B. Not run: live LRM API re-runs, RL training from scratch, and the full
+selection), but a simple 75-number game-state summary (which we did re-fit for all 21 subjects) with no neural network scores 6.6x EfficientZero and 9.1x DDQN over all 23 ROIs and
+closes about 43-44% of the Qwen3.5-9B-RL gap (21 subjects), and Qwen3.5-9B beats that summary by about 2x; the apparent reversal on total
+prediction accuracy is a row-set effect (Qwen drops 4-9% of TRs; against row-matched nuisance-only fits Qwen gains and the others do not, 10 of 21
+subjects), not a model ranking. Not run: live LRM API re-runs, RL training from scratch, and the full
 21-subject x 52-layer fMRI re-fit of Qwen/EZ/DDQN/HRR. All findings are stated as discrepancies between documents and artefacts; we make no claim about intent.
 Claim-by-claim table: [`REPORT.md`](REPORT.md) and [`audit/AUDIT_REPORT.md`](audit/AUDIT_REPORT.md);
 falsification dossier: [`FALSIFICATION.md`](FALSIFICATION.md).
@@ -36,7 +37,21 @@ After publication we corrected statements that were overstated or wrong; no verd
 5. The consistency check list has 47 checked statement rows (+ 6 test rows), not 63.
 6. The paper's `r ~ 0.07-0.10` in visual areas is consistent in direction and rough size with our group scores (Visual 0.041-0.072, Early Visual 0.060-0.103); VERIFIED means the released scores reproduce.
 7. Qwen-9B's all-ROI mean depends on the layer-selection rule: 0.0478 / 0.0541 / 0.0494 / 0.0471 (best-on-test / per-subject best / single best layer / nested LOSO).
-8. Failure-aware "7/8" is a point-estimate count (Holm-significant 6/8 vs DDQN, 2/8 vs EfficientZero); Qwen-9B is no better than EfficientZero.
+8. Failure-aware "7/8" is a point-estimate count (capped EMD H = 1125; Holm-significant 5/8 vs DDQN, 2/8 vs EfficientZero after round 2); Qwen-9B is no better than EfficientZero.
+
+### Round 2 (2026-12-08, after the referee pass and reruns)
+
+Evidence: [`audit/reruns/`](audit/reruns/README.md). Full table: [`CORRECTIONS.md`](CORRECTIONS.md). No verdict changed.
+
+1. **Holm:** 16/16 paper-metric differences vs DDQN/EZ are significant after Holm at 0.05 under a participant-preserving bootstrap (largest Holm p 0.0016 at B = 10,000); "p < 0.001" was below the resolution of B = 2,000. Paper metric vs EMPA: 0/8.
+2. **Failure-aware counts** (capped EMD, H = 1125): Holm-significant 5/8 vs DDQN (not 6/8), 2/8 vs EZ, 0/8 LRM-closer vs EMPA; EMPA is closer than 6/8 LRMs by point estimate; "7/8" is a point-estimate count.
+3. **Leave-one-out:** 8-LRM order holds in 31/32 participant drops (sub-01 swaps V4-Flash and Qwen-9B), LRM-vs-reference conclusions in 32/32; dropping sub-02 moves EMPA ahead of Qwen-27B on capped EMD; leave-one-game-cohort-out keeps the order in 2/12.
+4. **V4-Flash pre-resume levels:** 33 / 3 / 1 by discovery steps, 32 / 3 / 2 by total steps.
+5. **Full band:** the "reversal" is a row-set effect, not a model ranking (row-matched nuisance-only control, 10 of 21 participants: Qwen +0.017, GameSummary/EZ/DDQN -0.003/-0.005/-0.007); GameSummary closes 43-44% (not "most") of the Qwen-RL gap; "5-12x" is the EZ ratio.
+6. **Wording:** internal behavioural plan frozen in git, not an external registration; the 17 consistency-check items are flagged items (22 of 47 rows), not an error rate.
+7. **KM-imputed EMD (H = 4500):** V4-Pro 0.365 (not 0.328); EMPA beats 8/8 LRMs on it.
+8. **"Data-export defect"** is now "released-table discrepancy" (the exporter mechanism is a hypothesis); we could not reconcile Fig S23 with the Fig 3 EMD.
+9. **Modal ledger:** $10.65 + about $2.89 + $0.28 = $13.82 by per-resource sums; $14.01 metered on the billing summary; $0 billed.
 
 ## Links
 
@@ -81,7 +96,7 @@ committed local results (all compared metrics agree to about 1e-12).
 |---|---|
 | `CORRECTIONS.md` | Dated corrections (2026-12-08) to earlier statements, with evidence |
 | `REPORT.md` | Full written report: claim-by-claim verdict table, corrected numbers, statistics, caveats |
-| `FALSIFICATION.md` | The statements that do not hold as written: scripts, evidence and caveats for each (V4-Flash export defect, "uniform collapse", "protocol held constant") |
+| `FALSIFICATION.md` | The statements that do not hold as written: scripts, evidence and caveats for each (V4-Flash released-table discrepancy, "uniform collapse", "protocol held constant") |
 | `index.html` | Static landing page used by the HF Space |
 | `reproduce.sh`, `requirements.txt` | End-to-end pipeline and pinned environment (`SMOKE=1` for the fast path) |
 | `modal_app.py` | Runs the full pipeline on Modal CPU |

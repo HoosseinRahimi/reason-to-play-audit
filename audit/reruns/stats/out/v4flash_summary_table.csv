@@ -1,0 +1,24 @@
+table,quantity,value
+pre-resume levels,n levels (category==before_resume),37
+pre-resume levels,exactly_2x [class_by_disc_steps],33
+pre-resume levels,equal [class_by_disc_steps],3
+pre-resume levels,other [class_by_disc_steps],1
+pre-resume levels,exactly_2x [class_by_total_steps],32
+pre-resume levels,equal [class_by_total_steps],3
+pre-resume levels,other [class_by_total_steps],2
+pre-resume non-2x detail,chase/vgfmri3/L0,total 22->33 (x1.5); disc 11->22 (x2); n_eps 2->2
+pre-resume non-2x detail,chase/vgfmri3/L1,total 151->151 (x1); disc 112->112 (x1); n_eps 2->2
+pre-resume non-2x detail,chase/vgfmri3/L2,total 119->119 (x1); disc 60->60 (x1); n_eps 2->2
+pre-resume non-2x detail,lemmings/vgfmri4/L0,total 124->135 (x1.089); disc 62->73 (x1.177); n_eps 2->2
+pre-resume non-2x detail,lemmings/vgfmri4/L1,total 144->144 (x1); disc 72->72 (x1); n_eps 2->2
+at-resume levels,n levels,11
+at-resume levels,released n_eps > trace n_eps,0
+at-resume levels,released n_eps < trace n_eps,11
+at-resume levels,released n_eps == trace n_eps,0
+at-resume levels,sum trace_n_eps / released_n_eps,52 / 30
+at-resume levels,total_ratio==1 (total steps equal),11
+at-resume levels,discovery value present in both / differs / equal / missing,10 / 5 / 5 / 1
+after-resume levels,n levels / total_ratio==1 / n_eps equal / disc_ratio==1,18 / 18 / 18 / 11 (of 11 with disc)
+not-resumed,n levels (zelda/vgfmri3),7
+all,n resumed game-cohorts,11
+all,n game-cohorts,12

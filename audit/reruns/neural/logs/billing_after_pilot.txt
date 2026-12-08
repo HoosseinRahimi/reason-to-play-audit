@@ -1,0 +1,28 @@
+Tue Dec  8 10:57:52 UTC 2026
+
+  Metered Cost:                11.26
+    Ephemeral Apps:            11.20
+    Network Egress:             0.06
+  Credits:                    -11.20
+  Network Egress Allowance:    -0.06
+  Billed Cost:                 $0.00
+
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃            ┃            ┃            ┃ Interval    ┃            ┃            ┃
+┃ Object ID  ┃ Descripti… ┃ Environme… ┃ Start       ┃ Resource   ┃ Cost       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│ ap-mfAhXq… │ rtp-null-… │ main       │ 2026-12-08  │ Memory     │ 0.01780252 │
+│ ap-mfAhXq… │ rtp-null-… │ main       │ 2026-12-08  │ A10G       │ 0.27335161 │
+│ ap-mfAhXq… │ rtp-null-… │ main       │ 2026-12-08  │ CPU        │ 0.02626825 │
+│ ap-mfAhXq… │ rtp-null-… │ main       │ 2026-12-08  │ Network    │ 0.00089016 │
+│            │            │            │             │ Egress     │            │
+└────────────┴────────────┴────────────┴─────────────┴────────────┴────────────┘
+                                      Apps
+
+                              Descript                     Created    Stopped
+  App ID                      ion        State     Tasks   at         at
+ ──────────────────────────────────────────────────────────────────────────────
+  ap-mfAhXqbgDVmMcftbUn7Lf0   rtp-null   stopped   0       2026-12-   2026-12-
+                              -control                     08 10:40   08 10:57
+                                                           UTC        UTC
+

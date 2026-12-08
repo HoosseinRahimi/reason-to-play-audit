@@ -1,0 +1,47 @@
+[
+  {
+    "subject": "sub-16",
+    "download_seconds": 18.02,
+    "total_seconds": 863.65
+  },
+  {
+    "subject": "sub-17",
+    "download_seconds": 17.42,
+    "total_seconds": 881.33
+  },
+  {
+    "subject": "sub-18",
+    "download_seconds": 16.51,
+    "total_seconds": 643.63
+  },
+  {
+    "subject": "sub-19",
+    "download_seconds": 15.85,
+    "total_seconds": 595.33
+  },
+  {
+    "subject": "sub-24",
+    "download_seconds": 18.8,
+    "total_seconds": 931.77
+  },
+  {
+    "subject": "sub-25",
+    "download_seconds": 16.82,
+    "total_seconds": 815.59
+  },
+  {
+    "subject": "sub-28",
+    "download_seconds": 17.37,
+    "total_seconds": 870.9
+  },
+  {
+    "subject": "sub-30",
+    "download_seconds": 16.77,
+    "total_seconds": 847.08
+  },
+  {
+    "subject": "sub-31",
+    "download_seconds": 16.12,
+    "total_seconds": 859.14
+  }
+]

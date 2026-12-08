@@ -1,0 +1,48 @@
+
+=== leave-one-participant-out (32 drops) ===
+[EMD_PC] 8-LRM order unchanged: 31/32; 11-agent order unchanged: 31/32; ref order (EMPA/EZ/DDQN) unchanged: 32/32
+   LRMs closer than DDQN: min 8 max 8  (counts: {8: np.int64(32)})
+   LRMs closer than EZ+warmup: min 8 max 8  (counts: {8: np.int64(32)})
+   LRMs closer than EMPA: min 8 max 8  (counts: {8: np.int64(32)})
+   top LRM under drops: {'DeepSeek V4-Pro': np.int64(32)}
+[EMD_cap_1125] 8-LRM order unchanged: 32/32; 11-agent order unchanged: 31/32; ref order (EMPA/EZ/DDQN) unchanged: 32/32
+   LRMs closer than DDQN: min 8 max 8  (counts: {8: np.int64(32)})
+   LRMs closer than EZ+warmup: min 7 max 7  (counts: {7: np.int64(32)})
+   LRMs closer than EMPA: min 1 max 2  (counts: {1: np.int64(1), 2: np.int64(31)})
+   top LRM under drops: {'DeepSeek V4-Pro': np.int64(32)}
+
+=== leave-one-gamecohort-out (12 drops) ===
+[EMD_PC] 8-LRM order unchanged: 2/12; 11-agent order unchanged: 2/12; ref order (EMPA/EZ/DDQN) unchanged: 10/12
+   LRMs closer than DDQN: min 8 max 8  (counts: {8: np.int64(12)})
+   LRMs closer than EZ+warmup: min 8 max 8  (counts: {8: np.int64(12)})
+   LRMs closer than EMPA: min 8 max 8  (counts: {8: np.int64(12)})
+   top LRM under drops: {'DeepSeek V4-Pro': np.int64(7), 'Qwen3.5-122B': np.int64(2), 'DeepSeek V4-Flash': np.int64(2), 'Qwen3.5-9B': np.int64(1)}
+[EMD_cap_1125] 8-LRM order unchanged: 7/12; 11-agent order unchanged: 2/12; ref order (EMPA/EZ/DDQN) unchanged: 12/12
+   LRMs closer than DDQN: min 8 max 8  (counts: {8: np.int64(12)})
+   LRMs closer than EZ+warmup: min 7 max 8  (counts: {7: np.int64(7), 8: np.int64(5)})
+   LRMs closer than EMPA: min 1 max 4  (counts: {1: np.int64(2), 2: np.int64(5), 3: np.int64(2), 4: np.int64(3)})
+   top LRM under drops: {'DeepSeek V4-Pro': np.int64(11), 'Qwen3.5-27B': np.int64(1)}
+
+=== leave-one-game-out (7 drops) ===
+[EMD_PC] 8-LRM order unchanged: 1/7; 11-agent order unchanged: 1/7; ref order (EMPA/EZ/DDQN) unchanged: 6/7
+   LRMs closer than DDQN: min 8 max 8  (counts: {8: np.int64(7)})
+   LRMs closer than EZ+warmup: min 8 max 8  (counts: {8: np.int64(7)})
+   LRMs closer than EMPA: min 8 max 8  (counts: {8: np.int64(7)})
+   top LRM under drops: {'DeepSeek V4-Pro': np.int64(4), 'DeepSeek V4-Flash': np.int64(2), 'Qwen3.5-122B': np.int64(1)}
+[EMD_cap_1125] 8-LRM order unchanged: 2/7; 11-agent order unchanged: 1/7; ref order (EMPA/EZ/DDQN) unchanged: 6/7
+   LRMs closer than DDQN: min 8 max 8  (counts: {8: np.int64(7)})
+   LRMs closer than EZ+warmup: min 7 max 8  (counts: {7: np.int64(5), 8: np.int64(2)})
+   LRMs closer than EMPA: min 2 max 4  (counts: {2: np.int64(3), 3: np.int64(2), 4: np.int64(2)})
+   top LRM under drops: {'DeepSeek V4-Pro': np.int64(4), 'Qwen3.5-27B': np.int64(2), 'Qwen3.5-35B': np.int64(1)}
+                      agent  EMD_PC  EMD_cap_1125
+0                      DDQN  3.3895        1.1676
+1   EfficientZero (+warmup)  3.2449        0.9626
+2                      EMPA  0.5082        0.2418
+3             DeepSeek-V3.2  0.3706        0.6786
+4           DeepSeek V4-Pro  0.3023        0.1284
+5         DeepSeek V4-Flash  0.3306        0.5344
+6                Qwen3.5-9B  0.3078        0.9822
+7               Qwen3.5-27B  0.4132        0.2359
+8               Qwen3.5-35B  0.3982        0.3136
+9              Qwen3.5-122B  0.3405        0.3108
+10             Qwen3.5-397B  0.3781        0.4179

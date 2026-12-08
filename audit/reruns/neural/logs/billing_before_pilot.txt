@@ -1,0 +1,19 @@
+Tue Dec  8 10:40:14 UTC 2026
+
+  Metered Cost:                10.93
+    Ephemeral Apps:            10.87
+    Network Egress:             0.06
+  Network Egress Allowance:    -0.06
+  Credits:                    -10.87
+  Billed Cost:                 $0.00
+
+┏━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━┓
+┃ Object ID ┃ Description ┃ Environment ┃ Interval Start ┃ Resource ┃ Cost ┃
+┡━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━┩
+└───────────┴─────────────┴─────────────┴────────────────┴──────────┴──────┘
+                                      Apps
+
+                              Descripti                   Created    Stopped
+  App ID                      on          State   Tasks   at         at
+ ──────────────────────────────────────────────────────────────────────────────
+

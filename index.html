@@ -157,16 +157,16 @@
       </div>
     </header>
 
-    <p class="oneliner">The paper's main behavioural ordering (LRMs closer to humans than deep RL) reproduces, but its DeepSeek V4-Flash number (discovery EMD <code>0.65</code>) comes from a data-export defect in the released CSV: rebuilt from the raw gameplay traces it is <span style="color: var(--falsified)">0.33</span>. Four further headline claims are unsupported or weaker than stated, and two descriptive statements are falsified.</p>
+    <p class="oneliner">The paper's main behavioural ordering (LRMs closer to humans than deep RL) reproduces, but its DeepSeek V4-Flash number (discovery EMD <code>0.65</code>) is a released-table discrepancy tied to checkpoint-resumed runs (the released CSV differs from the replays; the exporter mechanism is a hypothesis): rebuilt from the raw gameplay traces it is <span style="color: var(--falsified)">0.33</span>. Four further headline claims are unsupported or weaker than stated, and two descriptive statements are falsified.</p>
 
     <figure class="hero">
       <img src="figures/hero_v4flash.png" alt="Hero figure. Left: V4-Flash discovery steps per level in the released CSV vs. the raw traces; levels before the checkpoint-resume level are doubled. Right: discovery EMD to humans, paper/released CSV vs. rebuilt from traces, with 95% CIs; V4-Flash moves from 0.65 to 0.33." />
-      <figcaption>Left: released-CSV vs. raw-trace discovery steps for V4-Flash (levels before the resume point are doubled in the CSV; each point is one solved level, 64 in total; the legend <code>n</code> counts solved levels by position relative to the checkpoint-resume level, and 33 of the 37 pre-resume levels are exactly 2&times;). Right: discovery EMD to humans per agent, paper/released value vs. value rebuilt from traces (lower = more human-like; 95% cluster-bootstrap CIs). Script: <a href="scripts/plot_hero.py"><code>scripts/plot_hero.py</code></a>.</figcaption>
+      <figcaption>Left: released-CSV vs. raw-trace discovery steps for V4-Flash (levels before the resume point are doubled in the CSV; each point is one solved level, 64 in total; the legend <code>n</code> counts solved levels by position relative to the checkpoint-resume level, and 33 of the 37 pre-resume levels are exactly 2&times; by discovery steps, 32 of 37 by total steps). Right: discovery EMD to humans per agent, paper/released value vs. value rebuilt from traces (lower = more human-like; 95% cluster-bootstrap CIs). Script: <a href="scripts/plot_hero.py"><code>scripts/plot_hero.py</code></a>.</figcaption>
     </figure>
 
     <section id="corrections" class="holds">
       <h2>Corrections (dated 2026-12-08)</h2>
-      <p>After publication we re-checked this page against the evidence files; no verdict changed. Corrected: (1) the neural re-fit: only the sub-13 pilot, the game-state baseline (n = 21) and the joint model (n = 17) were re-fitted; the Qwen-9B/EZ/DDQN/HRR 21-participant numbers and nested layer selection are re-analysed from the authors' released scores; (2) the EMPA CI is <code>0.508 [0.22, 0.95]</code> with 18 clusters (was <code>[0.31, 0.84]</code> with 3; the released-table EMPA CI has no corrected value); (3) an unsourced rerun cost estimate was withdrawn; (4) V4-Pro is 5th of 8 LRMs on solve rate and 7th of 8 on uncensored EMD; (5) the R1 range is consistent in direction and rough size only; (6) failure-aware 7/8 is a point-estimate count (Holm: 6/8 vs DDQN, 2/8 vs EZ) and Qwen-9B is no better than EZ. Full list with evidence: <a href="CORRECTIONS.md"><code>CORRECTIONS.md</code></a>.</p>
+      <p>After publication we re-checked this page against the evidence files; no verdict changed. Corrected: (1) the neural re-fit: only the sub-13 pilot, the game-state baseline (n = 21) and the joint model (n = 17) were re-fitted; the Qwen-9B/EZ/DDQN/HRR 21-participant numbers and nested layer selection are re-analysed from the authors' released scores; (2) the EMPA CI is <code>0.508 [0.22, 0.95]</code> with 18 clusters (was <code>[0.31, 0.84]</code> with 3; the released-table EMPA CI has no corrected value); (3) an unsourced rerun cost estimate was withdrawn; (4) V4-Pro is 5th of 8 LRMs on solve rate and 7th of 8 on uncensored EMD; (5) the R1 range is consistent in direction and rough size only; (6) failure-aware 7/8 is a point-estimate count (Holm: 5/8 vs DDQN after the round-2 correction, 2/8 vs EZ) and Qwen-9B is no better than EZ. <strong>Round 2 (2026-12-08, after the referee pass and reruns):</strong> 16/16 paper-metric differences are significant after Holm at 0.05 under a participant-preserving bootstrap (largest Holm p 0.0016 at B = 10,000); capped-EMD Holm counts are 5/8 vs DDQN, 2/8 vs EZ, 0/8 vs EMPA (EMPA closer than 6/8 by point estimate); leave-one-participant-out keeps the 8-LRM order in 31/32 drops and the LRM-vs-reference conclusions in 32/32; V4-Flash pre-resume levels are 33/3/1 by discovery steps and 32/3/2 by total steps; the full-band &ldquo;reversal&rdquo; is a row-set effect, not a ranking (row-matched nuisance-only control, n = 10 of 21), and the game-state summary closes 43&ndash;44% of the gap; &ldquo;data-export defect&rdquo; is now &ldquo;released-table discrepancy&rdquo; (mechanism a hypothesis); KM-imputed EMD for V4-Pro is 0.365; Modal total $14.01 metered ($0 billed). Full list with evidence: <a href="CORRECTIONS.md"><code>CORRECTIONS.md</code></a>.</p>
     </section>
 
     <section class="holds">
@@ -176,8 +176,8 @@
         <tbody>
           <tr>
             <td>LRMs are closer to humans than DDQN / EfficientZero (behavioural ordering)</td>
-            <td><span class="badge v-yes">VERIFIED</span> on the paper's metric: 16/16 Holm-corrected comparisons <code>p &lt; 0.001</code>; under failure-aware metrics 7/8 in point estimates, Holm-significant only 6/8 vs DDQN and 2/8 vs EZ</td>
-            <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a> (Holm tests), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling), <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
+            <td><span class="badge v-yes">VERIFIED</span> on the paper's metric: 16/16 differences significant after Holm at 0.05 (participant-preserving bootstrap; largest Holm p 0.0016 at B = 10,000); under capped EMD (H = 1125) 8/8 closer than DDQN and 7/8 than EZ by point estimate, Holm-significant only 5/8 vs DDQN and 2/8 vs EZ</td>
+            <td><a href="audit/reruns/stats/out/headline_contrasts_schemeA.csv"><code>headline_contrasts_schemeA.csv</code></a> (crossed-bootstrap Holm tests, B = 10,000), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling), <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
           </tr>
           <tr class="highlight">
             <td>DeepSeek V4-Flash is the least human-like LRM (EMD <code>0.65</code>)</td>
@@ -186,8 +186,8 @@
           </tr>
           <tr>
             <td>"Most LRMs" are more human-like than the symbolic EMPA agent</td>
-            <td><span class="badge v-inc">NOT SUPPORTED</span> 8/8 point estimates are lower, but 0/8 are significant after Holm correction; on failure-aware metrics EMPA beats 6/8 LRMs</td>
-            <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a> (Holm tests), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling), <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
+            <td><span class="badge v-inc">NOT SUPPORTED</span> 8/8 point estimates are lower, but 0/8 are significant after Holm correction; on capped EMD (H = 1125) EMPA is closer than 6/8 LRMs by point estimate (0/8 LRM-closer significant)</td>
+            <td><a href="audit/reruns/stats/out/headline_contrasts_schemeA.csv"><code>headline_contrasts_schemeA.csv</code></a> (crossed-bootstrap Holm tests, B = 10,000), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling), <a href="audit/AUDIT_REPORT.md"><code>AUDIT_REPORT.md</code></a></td>
           </tr>
           <tr>
             <td>DeepSeek V4-Pro is the most human-like LRM</td>
@@ -196,7 +196,7 @@
           </tr>
           <tr>
             <td>LRM representations predict brain activity "an order of magnitude better" than RL agents (abstract, §4.1)</td>
-            <td><span class="badge v-inc">SMALLER THAN IT LOOKS</span> the released scores reproduce (one participant re-fitted) and the Qwen-9B-over-RL advantage holds in our re-analysis of the released scores (n = 21, not re-fitted); but a 75-number game-state summary with no neural network (re-fitted by us for all 21 participants) beats EfficientZero/DDQN by 5–12× on the paper's metric; Qwen-9B keeps about 2× over it. The paper itself calls the encoding &ldquo;representational alignment&rdquo; (§4.2), so reading it as evidence of human-like cognition goes beyond the data</td>
+            <td><span class="badge v-inc">SMALLER THAN IT LOOKS</span> the released scores reproduce (one participant re-fitted) and the Qwen-9B-over-RL advantage holds in our re-analysis of the released scores (n = 21, not re-fitted); but a 75-number game-state summary with no neural network (re-fitted by us for all 21 participants) scores 6.6× EfficientZero and 9.1× DDQN over all 23 ROIs (5.1–12.1× EZ by group) and closes 43–44% of the Qwen-9B–RL gap on the paper's band = main score; Qwen-9B keeps about 2× over it. The paper itself calls the encoding &ldquo;representational alignment&rdquo; (§4.2), so reading it as evidence of human-like cognition goes beyond the data</td>
             <td><a href="audit/refit/FINDINGS.md"><code>audit/refit/FINDINGS.md</code></a></td>
           </tr>
           <tr>
@@ -227,7 +227,7 @@ modal run modal_app.py</pre>
     <div class="verdict-banner">
       <strong class="title">VERDICT: FALSIFIED (partial, precisely scoped)</strong>
       <p>
-        Table S0 / §3.1 <strong>DeepSeek V4-Flash</strong> results come from a data-export defect in <code>retained-episode-table.csv</code> (discovery EMD <code>0.65</code> &rarr; <strong><code>0.331</code></strong> from raw traces; spreads to §3.2, Figs S5/S7/S9/S11 and Table S0a; Fig S23 is probably affected but could not be verified). Two secondary statements (<em>"dramatic and uniform collapse"</em> in C.4; <em>"holding the evaluation protocol constant"</em> in §2) are also <strong>falsified</strong>. The paper's main behavioural ordering (LRMs closer to humans than deep RL) is <strong>verified</strong> on the paper's metric.
+        Table S0 / §3.1 <strong>DeepSeek V4-Flash</strong> results come from a released-table discrepancy in <code>retained-episode-table.csv</code> tied to checkpoint-resumed runs (the exporter mechanism is a hypothesis) (discovery EMD <code>0.65</code> &rarr; <strong><code>0.331</code></strong> from raw traces; spreads to §3.2, Figs S5/S7/S9/S11 and Table S0a; Fig S23 is probably affected but could not be verified). Two secondary statements (<em>"dramatic and uniform collapse"</em> in C.4; <em>"holding the evaluation protocol constant"</em> in §2) are also <strong>falsified</strong>. The paper's main behavioural ordering (LRMs closer to humans than deep RL) is <strong>verified</strong> on the paper's metric.
         <br /><strong>Demonstrating scripts:</strong> <a href="scripts/check_lrm_steps.py"><code>scripts/check_lrm_steps.py</code></a> · <a href="audit/ablation-claims/ablation_metrics.py"><code>audit/ablation-claims/ablation_metrics.py</code></a> · <a href="audit/ablation-claims/audit_lrm_replays.py"><code>audit/ablation-claims/audit_lrm_replays.py</code></a>
       </p>
     </div>
@@ -236,17 +236,17 @@ modal run modal_app.py</pre>
       <div class="card">
         <span class="badge v-yes">VERIFIED (PAPER METRIC)</span>
         <h3>LRMs beat DDQN &amp; EfficientZero</h3>
-        <p>All 8 LRMs beat DDQN (<code>3.390</code>) and EZ+warmup (<code>3.245</code>) across 16/16 Holm-corrected comparisons (<code>p &lt; 0.001</code>). Under failure-aware metrics 7/8 hold in point estimates (Holm-significant for 6/8 vs DDQN and 2/8 vs EZ); Qwen-9B (11% solved) is no better than EZ (<code>0.98</code> vs <code>0.96</code>).</p>
+        <p>All 8 LRMs beat DDQN (<code>3.390</code>) and EZ+warmup (<code>3.245</code>) across 16/16 comparisons significant after Holm at 0.05 (participant-preserving bootstrap; largest Holm p 0.0016 at B = 10,000). Under capped EMD (H = 1125) 8/8 are closer than DDQN and 7/8 than EZ by point estimate (Holm-significant for 5/8 vs DDQN and 2/8 vs EZ); Qwen-9B (11% solved) is no better than EZ (<code>0.98</code> vs <code>0.96</code>).</p>
       </div>
       <div class="card">
         <span class="badge v-no">FALSIFIED (SCOPED)</span>
-        <h3>V4-Flash defect &amp; secondary claims</h3>
-        <p>V4-Flash EMD is <code>0.331</code> (3rd of 8), not <code>0.65</code> (worst). Defect spreads to §3.2, Figs S5/S7/S9/S11 and Table S0a (Fig S23 unverified). Also falsified: <em>"uniform collapse"</em> (Qwen-9B improves) &amp; <em>"holding the evaluation protocol constant"</em>.</p>
+        <h3>V4-Flash discrepancy &amp; secondary claims</h3>
+        <p>V4-Flash EMD is <code>0.331</code> (3rd of 8), not <code>0.65</code> (worst). The discrepancy spreads to §3.2, Figs S5/S7/S9/S11 and Table S0a (Fig S23 unverified). Also falsified: <em>"uniform collapse"</em> (Qwen-9B improves) &amp; <em>"holding the evaluation protocol constant"</em>.</p>
       </div>
       <div class="card">
         <span class="badge v-inc">INCONCLUSIVE / OVERCLAIM</span>
         <h3>EMPA, V4-Pro, Ablation &amp; Brain</h3>
-        <p>0/8 LRMs beat EMPA after Holm correction (EMPA beats 6/8 on failure-aware). V4-Pro rank CI is <code>[1, 7]</code> (8/8 on matched frames). Reasoning ablation shifts 7 variables; V4 leaked thinking. fMRI prediction holds (released scores reproduce; group scores 0.04–0.10, consistent in direction and rough size with the paper's <code>r&approx;0.07–0.10</code>) but a simple game-state summary matches most of the gap to RL agents; the cognitive interpretation goes beyond the data.</p>
+        <p>0/8 LRMs beat EMPA after Holm correction (on capped EMD H = 1125 EMPA is closer than 6/8 by point estimate). V4-Pro rank CI is <code>[1, 7]</code> (8/8 on matched frames). Reasoning ablation shifts 7 variables; V4 leaked thinking. fMRI prediction holds (released scores reproduce; group scores 0.04–0.10, consistent in direction and rough size with the paper's <code>r&approx;0.07–0.10</code>) but a privileged game-state summary closes about 43–44% of the gap to RL agents, the full-band &ldquo;reversal&rdquo; is a row-set effect, not a ranking, and the cognitive interpretation goes beyond the data.</p>
       </div>
     </div>
 
@@ -269,15 +269,15 @@ modal run modal_app.py</pre>
             <td class="nowrap"><strong>B1</strong></td>
             <td>Every LRM discovery EMD closer to humans than DDQN/EZ (§3.1)</td>
             <td>LRMs 0.28–0.65; DDQN 3.07; EZ 3.22</td>
-            <td>Traces: LRMs 0.30–0.41; DDQN 3.39; EZ 3.25 (16/16 Holm p&lt;0.001). Failure-aware: 7/8 in point estimates (Qwen-9B 0.98 is no better than EZ 0.96); Holm-significant 6/8 vs DDQN, 2/8 vs EZ</td>
+            <td>Traces: LRMs 0.30–0.41; DDQN 3.39; EZ 3.25 (16/16 significant after Holm at 0.05; largest Holm p 0.0016 at B = 10,000). Capped EMD H = 1125: 8/8 closer than DDQN, 7/8 than EZ by point estimate (Qwen-9B 0.98 is no better than EZ 0.96); Holm-significant 5/8 vs DDQN, 2/8 vs EZ</td>
             <td><span class="badge v-yes">VERIFIED</span> <span class="badge v-neu">METHOD. LIMIT</span></td>
-            <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a> (Holm tests), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling); <a href="audit/behavior-stats/out/inv5_metrics_summary.csv"><code>inv5_metrics</code></a></td>
+            <td><a href="audit/reruns/stats/out/headline_contrasts_schemeA.csv"><code>headline_contrasts_schemeA.csv</code></a> (crossed-bootstrap Holm tests, B = 10,000), <a href="results/rebuilt/bootstrap_diff.csv"><code>bootstrap_diff.csv</code></a> (point differences; EMPA rows use the too-narrow 3-cluster EMPA resampling); <a href="audit/behavior-stats/out/inv5_metrics_summary.csv"><code>inv5_metrics</code></a></td>
           </tr>
           <tr>
             <td class="nowrap"><strong>B2</strong></td>
             <td>7/8 LRMs beat EMPA (0.49) (§3.1)</td>
             <td>7/8</td>
-            <td>8/8 point estimates below EMPA (0.508), <strong>0/8</strong> Holm-significant; failure-aware: EMPA beats 6/8</td>
+            <td>8/8 point estimates below EMPA (0.508), <strong>0/8</strong> Holm-significant; capped EMD H = 1125: EMPA closer than 6/8 by point estimate</td>
             <td><span class="badge v-inc">INCONCLUSIVE</span></td>
             <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a></td>
           </tr>
@@ -285,15 +285,15 @@ modal run modal_app.py</pre>
             <td class="nowrap"><strong>B3</strong></td>
             <td>V4-Flash discovery EMD 0.65, least human-like (§3.1, S0a)</td>
             <td>0.65</td>
-            <td><strong>0.331 [0.14, 0.77]</strong> from traces (3rd best); paper cells match defective CSV</td>
+            <td><strong>0.331 [0.14, 0.77]</strong> from traces (3rd best); paper cells match discrepant released CSV</td>
             <td><span class="badge v-no">FALSIFIED</span><span class="lead-tag">lead-checked</span></td>
             <td><a href="scripts/check_lrm_steps.py"><code>check_lrm_steps.py</code></a>; <a href="scripts/check_audit_claims.py"><code>check_audit_claims.py</code></a></td>
           </tr>
           <tr class="highlight">
             <td class="nowrap"><strong>B4</strong></td>
-            <td>V4-Flash defect limited to Table S0</td>
+            <td>V4-Flash discrepancy limited to Table S0</td>
             <td>—</td>
-            <td>Also §3.2 exec EMD (0.96&rarr;0.63), Fig S5 (60&rarr;59%), S9, S11, <strong>Fig S23 not verified</strong> (plotted x=0.646 implies EMD 0.549, not the Fig 3 value 0.647; its EMD variant is unreproduced)</td>
+            <td>Also §3.2 exec EMD (0.96&rarr;0.63), Fig S5 (60&rarr;59%), S9, S11, <strong>Fig S23 not verified</strong> (plotted x=0.646 implies EMD 0.549, not the Fig 3 value 0.647; we could not reconcile S23 with the Fig 3 EMD)</td>
             <td><span class="badge v-no">FALSIFIED (spread)</span></td>
             <td><a href="audit/numerics/06_extract_pdf_figure_coords.py"><code>06_extract_pdf</code></a>; <a href="audit/numerics/05_audit_paper_sweep.log"><code>05_sweep.log</code></a></td>
           </tr>
@@ -397,7 +397,7 @@ modal run modal_app.py</pre>
 
     <section>
       <h2>3. Statistical Reanalysis (Cluster Bootstrap B = 2,000; §5 of Audit Report)</h2>
-      <p class="lead">Clusters: 32 Human subjects, 88 DDQN runs, 18 EMPA <code>(game, cohort, trial)</code> instances, 12/11 LRM/EZ game-cohorts. LRM ranks are unstable across metrics (Kendall &tau; &isin; [&minus;0.64, &minus;0.14] vs. paper metric); <strong>0/28</strong> LRM–LRM pairs differ significantly.</p>
+      <p class="lead">Clusters: 32 Human subjects, 88 DDQN runs, 18 EMPA <code>(game, cohort, trial)</code> instances, 12/11 LRM/EZ game-cohorts. LRM ranks change with clock and metric (Kendall &tau; = &minus;0.64 for the clock change alone, p = 0.031; failure-aware native-clock variants &minus;0.29 to 0, none significant); <strong>0/28</strong> LRM–LRM pairs differ significantly.</p>
       <table>
         <thead>
           <tr>
@@ -423,11 +423,11 @@ modal run modal_app.py</pre>
     </section>
 
     <section>
-      <h2>4. V4-Flash Export Defect: Released CSV vs. Raw Traces</h2>
+      <h2>4. V4-Flash Released-Table Discrepancy: Released CSV vs. Raw Traces</h2>
       <figure>
         <img src="figures/v4_flash_released_vs_trace.png" alt="DeepSeek V4-Flash Released vs. Trace Discovery Steps" />
         <figcaption>
-          In 11 checkpoint-resumed V4-Flash runs, levels before <code>resumed_at_level</code> show 2&times; steps in <code>retained-episode-table.csv</code> (33 of the 37 pre-resume levels), levels at <code>resumed_at_level</code> show episode merging (0.38&times;–2.48&times;), and post-resume levels match 1.00&times;. See <a href="FALSIFICATION.md"><code>FALSIFICATION.md</code></a>.
+          In 11 checkpoint-resumed V4-Flash runs, levels before <code>resumed_at_level</code> show 2&times; steps in <code>retained-episode-table.csv</code> (33 of the 37 pre-resume levels by discovery steps; 32 of 37 by total steps), levels at <code>resumed_at_level</code> show episode merging (0.38&times;–2.48&times;), and post-resume levels match 1.00&times;. See <a href="FALSIFICATION.md"><code>FALSIFICATION.md</code></a>.
         </figcaption>
       </figure>
     </section>
@@ -462,9 +462,9 @@ modal run modal_app.py</pre>
         <li><strong>What was re-analysed, not re-fitted (corrected 2026-12-08):</strong> the Qwen-9B, EfficientZero, DDQN and HRR numbers in the 21-subject comparison, the nested layer selection and every Qwen/EZ/DDQN-vs-baseline comparison below come from the authors' released per-layer scores in <code>master_encoding_data.csv</code>. Purpose: to test whether the LRM advantage is inflated by choosing the best layer on test data and whether it exceeds what simple, non-neural game features explain.</li>
         <li><strong>Released scores reproduce for the one participant we re-fit:</strong> re-fitting participant sub-13 matches the authors' per-ROI scores for Qwen3.5-9B (r = 0.993–0.997), EfficientZero (0.93–0.98) and HRR (0.95); EfficientZero layer labels 3, 5, 8 map to the hooks of the same index.</li>
         <li><strong>Fair layer selection barely matters:</strong> choosing the layer on held-out subjects instead of test data moves Qwen-9B by at most 0.002 r (re-analysis of released scores).</li>
-        <li><strong>A 75-number game-state summary</strong> (sprite counts, avatar position/velocity, nearest objects, score changes; no neural network) beats EfficientZero and DDQN by 5–12× on the paper's metric (n = 21).</li>
-        <li><strong>Qwen-9B still beats it, by about 2×</strong>, in all six ROI groups (all 23 ROIs: 0.047 vs 0.022, difference +0.025 [0.021, 0.029], p &lt; 10<sup>&minus;9</sup>) and keeps unique signal in a joint model (n = 17).</li>
-        <li><strong>On total prediction accuracy the order flips:</strong> game summary + nuisance (0.066) and EfficientZero + nuisance (0.064) beat Qwen-9B + nuisance (0.048). The paper's metric is the partial score of the model's own feature band.</li>
+        <li><strong>A privileged simple game-state summary closes part of the gap:</strong> 75 hand-built numbers from the engine state (sprite counts by semantic role, event counts, avatar dynamics, score and score change, the pressed key; no neural network) score 0.0223 over all 23 ROIs on the main-band score, against 0.0034 (EfficientZero), 0.0024 (DDQN) and 0.0471 (Qwen-9B); 6.6&times; EZ (5.1&ndash;12.1&times; by group; the &ldquo;5&ndash;12&times;&rdquo; range is EZ only) and 9.1&times; DDQN (6.4&ndash;10.5&times; in five groups). It closes 43% (vs EZ) and 44% (vs DDQN) of the Qwen&ndash;RL gap (31&ndash;63% by group), not &ldquo;most&rdquo; of it. It is privileged information, so a sufficiency check, not a like-for-like competitor.</li>
+        <li><strong>Qwen-9B still beats it, by about 2×</strong>, in all six ROI groups (all 23 ROIs: 0.047 vs 0.022, difference +0.025 [0.021, 0.029], p &lt; 10<sup>&minus;9</sup>) and has a positive unique band score in a joint fit (17 participants; full minus without-Qwen total r +0.024).</li>
+        <li><strong>The full-band &ldquo;reversal&rdquo; is not a model ranking:</strong> GameSummary + nuisance (0.066) and EZ + nuisance (0.064) are above Qwen-9B + nuisance (0.048), but Qwen&rsquo;s features have all-zero rows for 4&ndash;9% of TRs (dropped), so its fits are scored on a harder subset: a nuisance-only model has r = 0.070 on all rows and 0.031 on Qwen&rsquo;s rows (10 of 21 participants, new fits). Against its own row-matched nuisance-only fit Qwen-9B + nuisance gains +0.017 [+0.011, +0.022]; GameSummary, EZ and DDQN + nuisance are &minus;0.003, &minus;0.005, &minus;0.007 below theirs (EZ/DDQN compare released unseeded fits with a seeded control). Read total prediction as metric sensitivity, not a ranking. band = main is the correlation of BOLD with the main band&rsquo;s share of one joint fit, not a partial correlation (<a href="audit/reruns/neural/EQUATIONS.md"><code>EQUATIONS.md</code></a>, <a href="audit/reruns/neural/NUISANCE_CONTROL.md"><code>NUISANCE_CONTROL.md</code></a>).</li>
         <li><strong>Not run:</strong> the full 21-subject &times; 52-layer re-fit of Qwen/EZ/DDQN/HRR (~$210), and pixel and bag-of-words baselines at n = 21 (screened on sub-13 only). Details: <a href="audit/refit/FINDINGS.md"><code>audit/refit/FINDINGS.md</code></a>, <a href="audit/refit/COST.md"><code>audit/refit/COST.md</code></a>.</li>
       </ul>
     </section>
@@ -481,7 +481,7 @@ modal run modal_app.py</pre>
       <h2>7. Disclosure &amp; Participant Takeaway</h2>
       <ul class="compact">
         <li><strong>Agent &amp; models:</strong> Lor; Lead: Claude Opus 5.5; Subagents: Claude Sonnet 5.5, Claude Opus 5.5, Gemini 4 Hydrogen.</li>
-        <li><strong>Compute:</strong> CPU sandbox (2 vCPU, 3 GB RAM) for the original behavioural run; the full behavioural reproduction was re-run on Modal CPU (8 cores, 32 GiB, 25.9 min, &asymp; $0.28); Modal A10G GPUs for the fMRI re-fit (52 fits, &asymp; $10.65). $10.94 metered in total on 2026-12-06, covered by credits ($0 billed); see <a href="README.md">README &sect;6</a>.</li>
+        <li><strong>Compute:</strong> CPU sandbox (2 vCPU, 3 GB RAM) for the original behavioural run; the full behavioural reproduction was re-run on Modal CPU (8 cores, 32 GiB, 25.9 min, &asymp; $0.28); Modal A10G GPUs for the fMRI re-fit (52 fits, &asymp; $10.65). Modal A10G also ran the nuisance-only control (20 fits, &asymp; $2.89, 2026-12-08). Metered total on the billing summary $14.01 (13.92 apps + 0.09 egress; per-resource sums $10.65 + $2.89 + $0.28 = $13.82), covered by credits ($0 billed); see <a href="README.md">README &sect;6</a>.</li>
         <li><strong>Human role:</strong> The participant selected the paper (<code>arXiv:2605.08019</code>), directed reproduction and audit scope, and made all approval decisions.</li>
       </ul>
       <div class="takeaway-box" style="margin-top: 12px;">

@@ -1,0 +1,49 @@
+label,band,group,n,mode,median,q25,q75,min,max,n_distinct
+DDQN LOSO,full,Early Visual,63.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+DDQN LOSO,full,Frontal,105.0,2.0,2.0,0.0,2.0,0.0,2.0,3.0
+DDQN LOSO,full,Motor,84.0,1.0,1.0,1.0,2.0,0.0,2.0,3.0
+DDQN LOSO,full,Parietal,84.0,2.0,2.0,2.0,2.0,0.0,2.0,3.0
+DDQN LOSO,full,Striatal,42.0,2.0,2.0,2.0,2.0,2.0,2.0,1.0
+DDQN LOSO,full,Visual,105.0,1.0,1.0,1.0,2.0,0.0,2.0,3.0
+DDQN LOSO,main,Early Visual,63.0,2.0,2.0,2.0,2.0,2.0,2.0,1.0
+DDQN LOSO,main,Frontal,105.0,2.0,2.0,2.0,2.0,0.0,2.0,3.0
+DDQN LOSO,main,Motor,84.0,2.0,1.0,1.0,2.0,0.0,2.0,3.0
+DDQN LOSO,main,Parietal,84.0,2.0,1.5,0.75,2.0,0.0,2.0,3.0
+DDQN LOSO,main,Striatal,42.0,0.0,1.0,0.0,2.0,0.0,2.0,2.0
+DDQN LOSO,main,Visual,105.0,2.0,2.0,2.0,2.0,0.0,2.0,3.0
+EZ LOSO,full,Early Visual,63.0,1.0,1.0,1.0,5.0,1.0,8.0,4.0
+EZ LOSO,full,Frontal,105.0,7.0,8.0,7.0,8.0,7.0,10.0,3.0
+EZ LOSO,full,Motor,84.0,8.0,8.0,8.0,10.0,7.0,10.0,3.0
+EZ LOSO,full,Parietal,84.0,8.0,8.0,6.75,8.0,5.0,10.0,5.0
+EZ LOSO,full,Striatal,42.0,8.0,8.0,5.0,8.0,5.0,10.0,5.0
+EZ LOSO,full,Visual,105.0,5.0,5.0,5.0,8.0,2.0,10.0,6.0
+EZ LOSO,main,Early Visual,63.0,3.0,3.0,3.0,4.0,1.0,4.0,3.0
+EZ LOSO,main,Frontal,105.0,7.0,8.0,7.0,9.0,1.0,10.0,7.0
+EZ LOSO,main,Motor,84.0,9.0,8.5,3.0,9.0,0.0,9.0,5.0
+EZ LOSO,main,Parietal,84.0,6.0,4.0,1.0,6.0,0.0,9.0,6.0
+EZ LOSO,main,Striatal,42.0,4.0,3.5,1.0,4.0,1.0,4.0,3.0
+EZ LOSO,main,Visual,105.0,3.0,3.0,2.0,3.0,0.0,3.0,4.0
+Qwen-9B LOPO,full,Early Visual,189.0,15.0,15.0,12.0,18.0,1.0,31.0,25.0
+Qwen-9B LOPO,full,Frontal,315.0,11.0,14.0,9.5,19.0,1.0,32.0,30.0
+Qwen-9B LOPO,full,Motor,252.0,11.0,15.0,11.0,18.0,1.0,32.0,32.0
+Qwen-9B LOPO,full,Parietal,252.0,15.0,15.0,11.0,19.0,1.0,32.0,31.0
+Qwen-9B LOPO,full,Striatal,126.0,32.0,14.0,10.0,23.0,1.0,32.0,26.0
+Qwen-9B LOPO,full,Visual,315.0,15.0,15.0,12.0,18.0,1.0,32.0,30.0
+Qwen-9B LOPO,main,Early Visual,189.0,15.0,15.0,12.0,19.0,3.0,31.0,21.0
+Qwen-9B LOPO,main,Frontal,315.0,11.0,15.0,11.0,20.0,1.0,32.0,32.0
+Qwen-9B LOPO,main,Motor,252.0,15.0,15.0,11.0,19.0,1.0,32.0,31.0
+Qwen-9B LOPO,main,Parietal,252.0,12.0,15.0,11.0,19.0,1.0,32.0,30.0
+Qwen-9B LOPO,main,Striatal,126.0,11.0,15.0,11.0,23.0,1.0,32.0,26.0
+Qwen-9B LOPO,main,Visual,315.0,15.0,15.0,12.0,18.0,1.0,32.0,30.0
+Qwen-9B LOSO,full,Early Visual,63.0,15.0,15.0,15.0,15.0,12.0,15.0,2.0
+Qwen-9B LOSO,full,Frontal,105.0,11.0,11.0,11.0,16.0,11.0,16.0,4.0
+Qwen-9B LOSO,full,Motor,84.0,15.0,12.0,11.0,15.0,11.0,15.0,3.0
+Qwen-9B LOSO,full,Parietal,84.0,15.0,15.0,15.0,15.0,11.0,19.0,5.0
+Qwen-9B LOSO,full,Striatal,42.0,12.0,12.0,11.0,12.0,11.0,12.0,2.0
+Qwen-9B LOSO,full,Visual,105.0,15.0,15.0,15.0,16.0,15.0,17.0,3.0
+Qwen-9B LOSO,main,Early Visual,63.0,15.0,15.0,15.0,15.0,15.0,15.0,1.0
+Qwen-9B LOSO,main,Frontal,105.0,11.0,11.0,11.0,16.0,10.0,19.0,5.0
+Qwen-9B LOSO,main,Motor,84.0,15.0,13.5,11.75,15.0,11.0,15.0,3.0
+Qwen-9B LOSO,main,Parietal,84.0,15.0,15.0,15.0,15.0,11.0,19.0,4.0
+Qwen-9B LOSO,main,Striatal,42.0,11.0,11.5,11.0,12.0,11.0,12.0,2.0
+Qwen-9B LOSO,main,Visual,105.0,15.0,15.0,15.0,16.0,15.0,16.0,2.0

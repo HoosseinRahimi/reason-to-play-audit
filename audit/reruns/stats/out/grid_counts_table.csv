@@ -1,0 +1,127 @@
+metric,family,clock,H,reference,n_lrm_closer_point,n_sig_holm_lrm_closer,n_sig_holm_ref_closer,n_ci_excl0_lrm_closer,lrms_not_closer
+EMD_KM_1125,KM-imputed EMD,native,1125,DDQN,8,5,0,7,
+EMD_KM_1125,KM-imputed EMD,native,1125,EMPA,0,0,0,0,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_KM_1125,KM-imputed EMD,native,1125,EfficientZero (+warmup),8,2,0,3,
+EMD_KM_1125_frames,KM-imputed EMD,frames,1125,DDQN,8,2,0,2,
+EMD_KM_1125_frames,KM-imputed EMD,frames,1125,EMPA,8,2,0,5,
+EMD_KM_1125_frames,KM-imputed EMD,frames,1125,EfficientZero (+warmup),5,0,0,2,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B
+EMD_KM_1600,KM-imputed EMD,native,1600,DDQN,8,5,0,7,
+EMD_KM_1600,KM-imputed EMD,native,1600,EMPA,0,0,0,0,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_KM_1600,KM-imputed EMD,native,1600,EfficientZero (+warmup),8,2,0,2,
+EMD_KM_1600_frames,KM-imputed EMD,frames,1600,DDQN,8,2,0,2,
+EMD_KM_1600_frames,KM-imputed EMD,frames,1600,EMPA,8,2,0,3,
+EMD_KM_1600_frames,KM-imputed EMD,frames,1600,EfficientZero (+warmup),5,0,0,2,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B
+EMD_KM_300,KM-imputed EMD,native,300,DDQN,8,8,0,8,
+EMD_KM_300,KM-imputed EMD,native,300,EMPA,0,0,0,0,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_KM_300,KM-imputed EMD,native,300,EfficientZero (+warmup),8,3,0,5,
+EMD_KM_300_frames,KM-imputed EMD,frames,300,DDQN,5,0,0,1,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash
+EMD_KM_300_frames,KM-imputed EMD,frames,300,EMPA,8,8,0,8,
+EMD_KM_300_frames,KM-imputed EMD,frames,300,EfficientZero (+warmup),5,0,0,1,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash
+EMD_KM_4500,KM-imputed EMD,native,4500,DDQN,8,3,0,5,
+EMD_KM_4500,KM-imputed EMD,native,4500,EMPA,0,0,0,0,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_KM_4500,KM-imputed EMD,native,4500,EfficientZero (+warmup),7,1,0,2,Qwen3.5-9B
+EMD_KM_4500_frames,KM-imputed EMD,frames,4500,DDQN,8,2,0,2,
+EMD_KM_4500_frames,KM-imputed EMD,frames,4500,EMPA,8,2,0,2,
+EMD_KM_4500_frames,KM-imputed EMD,frames,4500,EfficientZero (+warmup),5,0,0,2,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B
+EMD_PC,paper metric (solved-only log1p EMD),native,solved-only,DDQN,8,8,0,8,
+EMD_PC,paper metric (solved-only log1p EMD),native,solved-only,EMPA,8,0,0,0,
+EMD_PC,paper metric (solved-only log1p EMD),native,solved-only,EfficientZero (+warmup),8,8,0,8,
+EMD_PC_frames,paper metric (solved-only log1p EMD),frames,solved-only,DDQN,8,8,0,8,
+EMD_PC_frames,paper metric (solved-only log1p EMD),frames,solved-only,EMPA,8,8,0,8,
+EMD_PC_frames,paper metric (solved-only log1p EMD),frames,solved-only,EfficientZero (+warmup),8,8,0,8,
+EMD_cap_1125,capped EMD,native,1125,DDQN,8,5,0,7,
+EMD_cap_1125,capped EMD,native,1125,EMPA,2,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_cap_1125,capped EMD,native,1125,EfficientZero (+warmup),7,2,0,4,Qwen3.5-9B
+EMD_cap_1125_frames,capped EMD,frames,1125,DDQN,8,2,0,2,
+EMD_cap_1125_frames,capped EMD,frames,1125,EMPA,8,2,0,5,
+EMD_cap_1125_frames,capped EMD,frames,1125,EfficientZero (+warmup),5,0,0,2,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B
+EMD_cap_1600,capped EMD,native,1600,DDQN,8,5,0,6,
+EMD_cap_1600,capped EMD,native,1600,EMPA,2,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_cap_1600,capped EMD,native,1600,EfficientZero (+warmup),7,2,0,4,Qwen3.5-9B
+EMD_cap_1600_frames,capped EMD,frames,1600,DDQN,8,2,0,3,
+EMD_cap_1600_frames,capped EMD,frames,1600,EMPA,8,2,0,4,
+EMD_cap_1600_frames,capped EMD,frames,1600,EfficientZero (+warmup),5,0,0,2,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B
+EMD_cap_300,capped EMD,native,300,DDQN,8,8,0,8,
+EMD_cap_300,capped EMD,native,300,EMPA,1,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_cap_300,capped EMD,native,300,EfficientZero (+warmup),8,5,0,5,
+EMD_cap_300_frames,capped EMD,frames,300,DDQN,6,0,0,1,DeepSeek-V3.2;DeepSeek V4-Flash
+EMD_cap_300_frames,capped EMD,frames,300,EMPA,8,8,0,8,
+EMD_cap_300_frames,capped EMD,frames,300,EfficientZero (+warmup),5,0,0,1,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash
+EMD_cap_4500,capped EMD,native,4500,DDQN,8,4,0,5,
+EMD_cap_4500,capped EMD,native,4500,EMPA,2,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_cap_4500,capped EMD,native,4500,EfficientZero (+warmup),7,0,0,4,Qwen3.5-9B
+EMD_cap_4500_frames,capped EMD,frames,4500,DDQN,7,2,0,4,Qwen3.5-9B
+EMD_cap_4500_frames,capped EMD,frames,4500,EMPA,8,1,0,2,
+EMD_cap_4500_frames,capped EMD,frames,4500,EfficientZero (+warmup),6,0,0,1,DeepSeek-V3.2;Qwen3.5-9B
+EMD_capexcl_1125,"capped EMD, never-reached excluded",native,1125,DDQN,8,8,0,8,
+EMD_capexcl_1125,"capped EMD, never-reached excluded",native,1125,EMPA,3,0,0,0,Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_capexcl_1125,"capped EMD, never-reached excluded",native,1125,EfficientZero (+warmup),8,7,0,7,
+EMD_capexcl_1125_frames,"capped EMD, never-reached excluded",frames,1125,DDQN,8,7,0,7,
+EMD_capexcl_1125_frames,"capped EMD, never-reached excluded",frames,1125,EMPA,8,8,0,8,
+EMD_capexcl_1125_frames,"capped EMD, never-reached excluded",frames,1125,EfficientZero (+warmup),8,6,0,7,
+EMD_capexcl_1600,"capped EMD, never-reached excluded",native,1600,DDQN,8,8,0,8,
+EMD_capexcl_1600,"capped EMD, never-reached excluded",native,1600,EMPA,3,0,0,0,Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_capexcl_1600,"capped EMD, never-reached excluded",native,1600,EfficientZero (+warmup),8,7,0,7,
+EMD_capexcl_1600_frames,"capped EMD, never-reached excluded",frames,1600,DDQN,8,7,0,7,
+EMD_capexcl_1600_frames,"capped EMD, never-reached excluded",frames,1600,EMPA,8,8,0,8,
+EMD_capexcl_1600_frames,"capped EMD, never-reached excluded",frames,1600,EfficientZero (+warmup),8,7,0,7,
+EMD_capexcl_300,"capped EMD, never-reached excluded",native,300,DDQN,8,8,0,8,
+EMD_capexcl_300,"capped EMD, never-reached excluded",native,300,EMPA,4,0,0,0,Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B
+EMD_capexcl_300,"capped EMD, never-reached excluded",native,300,EfficientZero (+warmup),8,8,0,8,
+EMD_capexcl_300_frames,"capped EMD, never-reached excluded",frames,300,DDQN,7,0,0,1,DeepSeek V4-Pro
+EMD_capexcl_300_frames,"capped EMD, never-reached excluded",frames,300,EMPA,8,8,0,8,
+EMD_capexcl_300_frames,"capped EMD, never-reached excluded",frames,300,EfficientZero (+warmup),8,0,0,3,
+EMD_capexcl_4500,"capped EMD, never-reached excluded",native,4500,DDQN,8,8,0,8,
+EMD_capexcl_4500,"capped EMD, never-reached excluded",native,4500,EMPA,2,0,0,0,DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+EMD_capexcl_4500,"capped EMD, never-reached excluded",native,4500,EfficientZero (+warmup),8,7,0,7,
+EMD_capexcl_4500_frames,"capped EMD, never-reached excluded",frames,4500,DDQN,8,7,0,7,
+EMD_capexcl_4500_frames,"capped EMD, never-reached excluded",frames,4500,EMPA,8,7,0,7,
+EMD_capexcl_4500_frames,"capped EMD, never-reached excluded",frames,4500,EfficientZero (+warmup),8,7,0,7,
+Pdiff_1125,|P(win<=H) gap|,native,1125,DDQN,7,3,0,4,Qwen3.5-9B
+Pdiff_1125,|P(win<=H) gap|,native,1125,EMPA,4,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-397B
+Pdiff_1125,|P(win<=H) gap|,native,1125,EfficientZero (+warmup),6,0,0,0,DeepSeek-V3.2;Qwen3.5-9B
+Pdiff_1125_frames,|P(win<=H) gap|,frames,1125,DDQN,7,4,0,4,Qwen3.5-9B
+Pdiff_1125_frames,|P(win<=H) gap|,frames,1125,EMPA,4,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-397B
+Pdiff_1125_frames,|P(win<=H) gap|,frames,1125,EfficientZero (+warmup),7,0,0,0,Qwen3.5-9B
+Pdiff_1600,|P(win<=H) gap|,native,1600,DDQN,7,2,0,4,Qwen3.5-9B
+Pdiff_1600,|P(win<=H) gap|,native,1600,EMPA,4,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-397B
+Pdiff_1600,|P(win<=H) gap|,native,1600,EfficientZero (+warmup),6,0,0,0,DeepSeek-V3.2;Qwen3.5-9B
+Pdiff_1600_frames,|P(win<=H) gap|,frames,1600,DDQN,7,2,0,4,Qwen3.5-9B
+Pdiff_1600_frames,|P(win<=H) gap|,frames,1600,EMPA,4,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-397B
+Pdiff_1600_frames,|P(win<=H) gap|,frames,1600,EfficientZero (+warmup),6,0,0,0,DeepSeek-V3.2;Qwen3.5-9B
+Pdiff_300,|P(win<=H) gap|,native,300,DDQN,8,4,0,6,
+Pdiff_300,|P(win<=H) gap|,native,300,EMPA,2,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+Pdiff_300,|P(win<=H) gap|,native,300,EfficientZero (+warmup),7,0,0,3,Qwen3.5-9B
+Pdiff_300_frames,|P(win<=H) gap|,frames,300,DDQN,7,2,0,2,DeepSeek-V3.2
+Pdiff_300_frames,|P(win<=H) gap|,frames,300,EMPA,8,0,0,2,
+Pdiff_300_frames,|P(win<=H) gap|,frames,300,EfficientZero (+warmup),4,0,0,0,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash;Qwen3.5-9B
+Pdiff_4500,|P(win<=H) gap|,native,4500,DDQN,7,2,0,3,Qwen3.5-9B
+Pdiff_4500,|P(win<=H) gap|,native,4500,EMPA,4,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-397B
+Pdiff_4500,|P(win<=H) gap|,native,4500,EfficientZero (+warmup),6,0,0,0,DeepSeek-V3.2;Qwen3.5-9B
+Pdiff_4500_frames,|P(win<=H) gap|,frames,4500,DDQN,7,2,0,3,Qwen3.5-9B
+Pdiff_4500_frames,|P(win<=H) gap|,frames,4500,EMPA,4,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-397B
+Pdiff_4500_frames,|P(win<=H) gap|,frames,4500,EfficientZero (+warmup),6,0,0,0,DeepSeek-V3.2;Qwen3.5-9B
+RMSTdiff_1125,|RMST gap|,native,1125,DDQN,8,6,0,7,
+RMSTdiff_1125,|RMST gap|,native,1125,EMPA,1,0,0,0,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+RMSTdiff_1125,|RMST gap|,native,1125,EfficientZero (+warmup),7,4,0,5,Qwen3.5-9B
+RMSTdiff_1125_frames,|RMST gap|,frames,1125,DDQN,8,2,0,2,
+RMSTdiff_1125_frames,|RMST gap|,frames,1125,EMPA,8,2,0,4,
+RMSTdiff_1125_frames,|RMST gap|,frames,1125,EfficientZero (+warmup),4,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-397B
+RMSTdiff_1600,|RMST gap|,native,1600,DDQN,8,5,0,6,
+RMSTdiff_1600,|RMST gap|,native,1600,EMPA,2,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+RMSTdiff_1600,|RMST gap|,native,1600,EfficientZero (+warmup),7,2,0,5,Qwen3.5-9B
+RMSTdiff_1600_frames,|RMST gap|,frames,1600,DDQN,8,2,0,3,
+RMSTdiff_1600_frames,|RMST gap|,frames,1600,EMPA,8,0,0,4,
+RMSTdiff_1600_frames,|RMST gap|,frames,1600,EfficientZero (+warmup),5,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B
+RMSTdiff_300,|RMST gap|,native,300,DDQN,8,8,0,8,
+RMSTdiff_300,|RMST gap|,native,300,EMPA,1,0,1,0,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-35B;Qwen3.5-122B
+RMSTdiff_300,|RMST gap|,native,300,EfficientZero (+warmup),8,5,0,6,
+RMSTdiff_300_frames,|RMST gap|,frames,300,DDQN,6,0,0,1,DeepSeek-V3.2;DeepSeek V4-Flash
+RMSTdiff_300_frames,|RMST gap|,frames,300,EMPA,8,8,0,8,
+RMSTdiff_300_frames,|RMST gap|,frames,300,EfficientZero (+warmup),1,0,0,0,DeepSeek-V3.2;DeepSeek V4-Pro;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-27B;Qwen3.5-122B;Qwen3.5-397B
+RMSTdiff_4500,|RMST gap|,native,4500,DDQN,8,5,0,6,
+RMSTdiff_4500,|RMST gap|,native,4500,EMPA,2,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B;Qwen3.5-35B;Qwen3.5-122B;Qwen3.5-397B
+RMSTdiff_4500,|RMST gap|,native,4500,EfficientZero (+warmup),7,0,0,4,Qwen3.5-9B
+RMSTdiff_4500_frames,|RMST gap|,frames,4500,DDQN,7,2,0,4,Qwen3.5-9B
+RMSTdiff_4500_frames,|RMST gap|,frames,4500,EMPA,8,0,0,0,
+RMSTdiff_4500_frames,|RMST gap|,frames,4500,EfficientZero (+warmup),5,0,0,0,DeepSeek-V3.2;DeepSeek V4-Flash;Qwen3.5-9B

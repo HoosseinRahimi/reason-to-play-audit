@@ -1,0 +1,36 @@
+Tue Dec  8 11:23:06 UTC 2026
+
+  Metered Cost:                14.01
+    Ephemeral Apps:            13.92
+    Network Egress:             0.09
+  Network Egress Allowance:    -0.09
+  Credits:                    -13.92
+  Billed Cost:                 $0.00
+
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃            ┃            ┃            ┃ Interval    ┃            ┃            ┃
+┃ Object ID  ┃ Descripti… ┃ Environme… ┃ Start       ┃ Resource   ┃ Cost       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│ ap-foVkKU… │ rtp-null-… │ main       │ 2026-12-08  │ CPU        │ 0.20993660 │
+│ ap-foVkKU… │ rtp-null-… │ main       │ 2026-12-08  │ A10G       │ 2.18352072 │
+│ ap-foVkKU… │ rtp-null-… │ main       │ 2026-12-08  │ Network    │ 0.01988289 │
+│            │            │            │             │ Egress     │            │
+│ ap-foVkKU… │ rtp-null-… │ main       │ 2026-12-08  │ Memory     │ 0.14165943 │
+│ ap-mfAhXq… │ rtp-null-… │ main       │ 2026-12-08  │ CPU        │ 0.02734805 │
+│ ap-mfAhXq… │ rtp-null-… │ main       │ 2026-12-08  │ A10G       │ 0.28465187 │
+│ ap-mfAhXq… │ rtp-null-… │ main       │ 2026-12-08  │ Network    │ 0.00089017 │
+│            │            │            │             │ Egress     │            │
+│ ap-mfAhXq… │ rtp-null-… │ main       │ 2026-12-08  │ Memory     │ 0.01853781 │
+└────────────┴────────────┴────────────┴─────────────┴────────────┴────────────┘
+                                      Apps
+
+                              Descript                     Created    Stopped
+  App ID                      ion        State     Tasks   at         at
+ ──────────────────────────────────────────────────────────────────────────────
+  ap-foVkKUPKivsyDzmjA7zUZE   rtp-null   stopped   0       2026-12-   2026-12-
+                              -control                     08 10:58   08 11:22
+                                                           UTC        UTC
+  ap-mfAhXqbgDVmMcftbUn7Lf0   rtp-null   stopped   0       2026-12-   2026-12-
+                              -control                     08 10:40   08 10:57
+                                                           UTC        UTC
+
