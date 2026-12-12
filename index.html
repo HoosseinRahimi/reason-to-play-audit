@@ -160,8 +160,8 @@
     <p class="oneliner">The paper's main behavioural ordering (LRMs closer to humans than deep RL) reproduces, but its DeepSeek V4-Flash number (discovery EMD <code>0.65</code>) is a released-table discrepancy tied to checkpoint-resumed runs (the released CSV differs from the replays; the exporter mechanism is a hypothesis): rebuilt from the raw gameplay traces it is <span style="color: var(--falsified)">0.33</span>. Four further headline claims are unsupported or weaker than stated, and two descriptive statements are falsified.</p>
 
     <figure class="hero">
-      <img src="figures/hero_v4flash.png" alt="Hero figure. Left: V4-Flash discovery steps per level in the released CSV vs. the raw traces; levels before the checkpoint-resume level are doubled. Right: discovery EMD to humans, paper/released CSV vs. rebuilt from traces, with 95% CIs; V4-Flash moves from 0.65 to 0.33." />
-      <figcaption>Left: released-CSV vs. raw-trace discovery steps for V4-Flash (levels before the resume point are doubled in the CSV; each point is one solved level, 64 in total; the legend <code>n</code> counts solved levels by position relative to the checkpoint-resume level, and 33 of the 37 pre-resume levels are exactly 2&times; by discovery steps, 32 of 37 by total steps). Right: discovery EMD to humans per agent, paper/released value vs. value rebuilt from traces (lower = more human-like; 95% cluster-bootstrap CIs). Script: <a href="scripts/plot_hero.py"><code>scripts/plot_hero.py</code></a>.</figcaption>
+      <img src="figures/hero_v4flash.png" alt="Hero figure. Left: V4-Flash discovery steps per level in the released CSV vs. the raw traces; 33 of 37 pre-resume levels have exactly twice the replay discovery steps, 3 match, and 1 has another ratio. Right: discovery EMD to humans, paper/released CSV vs. rebuilt from traces, with 95% CIs; V4-Flash moves from 0.65 to 0.33." />
+      <figcaption>Left: released-CSV vs. raw-trace discovery steps for V4-Flash. Discovery steps in the released CSV are exactly double the replay counts for 33 of 37 pre-resume levels, equal for 3, and at another ratio for 1. By total steps, 32 of 37 are exactly double. Each point is one of 64 solved levels. The legend <code>n</code> counts solved levels by position relative to the checkpoint-resume level. Right: discovery EMD to humans per agent, paper/released value vs. value rebuilt from traces (lower = more human-like; 95% cluster-bootstrap CIs). Script: <a href="scripts/plot_hero.py"><code>scripts/plot_hero.py</code></a>.</figcaption>
     </figure>
 
     <section id="corrections" class="holds">
@@ -181,7 +181,7 @@
           </tr>
           <tr class="highlight">
             <td>DeepSeek V4-Flash is the least human-like LRM (EMD <code>0.65</code>)</td>
-            <td><span class="badge v-no">FALSIFIED</span> the released CSV doubles pre-resume levels and merges episodes; from raw traces EMD is <code>0.331</code> (3rd of 8)</td>
+            <td><span class="badge v-no">FALSIFIED</span> from raw traces, discovery EMD is <code>0.331</code> (3rd of 8). Discovery steps in the released CSV are exactly double the replay counts for 33 of 37 pre-resume levels, equal for 3, and at another ratio for 1. The CSV also merges attempts at the resume level.</td>
             <td><a href="FALSIFICATION.md"><code>FALSIFICATION.md</code></a>, <a href="scripts/check_lrm_steps.py"><code>check_lrm_steps.py</code></a>, <a href="figures/v4_flash_released_vs_trace.png">detail figure</a></td>
           </tr>
           <tr>
@@ -279,7 +279,7 @@ modal run modal_app.py</pre>
             <td>7/8</td>
             <td>8/8 point estimates below EMPA (0.508), <strong>0/8</strong> Holm-significant; capped EMD H = 1125: EMPA closer than 6/8 by point estimate</td>
             <td><span class="badge v-inc">INCONCLUSIVE</span></td>
-            <td><a href="audit/behavior-stats/out/inv6_pairwise_holm.csv"><code>inv6_pairwise_holm.csv</code></a></td>
+            <td><a href="audit/reruns/stats/out/headline_contrasts_schemeA.csv"><code>headline_contrasts_schemeA.csv</code></a></td>
           </tr>
           <tr class="highlight">
             <td class="nowrap"><strong>B3</strong></td>
@@ -427,7 +427,7 @@ modal run modal_app.py</pre>
       <figure>
         <img src="figures/v4_flash_released_vs_trace.png" alt="DeepSeek V4-Flash Released vs. Trace Discovery Steps" />
         <figcaption>
-          In 11 checkpoint-resumed V4-Flash runs, levels before <code>resumed_at_level</code> show 2&times; steps in <code>retained-episode-table.csv</code> (33 of the 37 pre-resume levels by discovery steps; 32 of 37 by total steps), levels at <code>resumed_at_level</code> show episode merging (0.38&times;–2.48&times;), and post-resume levels match 1.00&times;. See <a href="FALSIFICATION.md"><code>FALSIFICATION.md</code></a>.
+          Across 11 checkpoint-resumed V4-Flash runs, <code>retained-episode-table.csv</code> gives exactly twice the replay discovery steps for 33 of 37 pre-resume levels, equal counts for 3, and another ratio for 1. By total steps, 32 of 37 are exactly double. Levels at <code>resumed_at_level</code> show episode merging (0.38&times;–2.48&times;), and post-resume levels match 1.00&times;. See <a href="FALSIFICATION.md"><code>FALSIFICATION.md</code></a>.
         </figcaption>
       </figure>
     </section>
